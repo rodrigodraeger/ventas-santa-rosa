@@ -33,6 +33,9 @@ function objetoEn(s, i) {
 }
 
 const dentro = (lat, lon) => lat > BBOX.s && lat < BBOX.n && lon > BBOX.w && lon < BBOX.e;
+// Un precio de relleno ("US$ 1", "US$ 100") no es un precio: va como null y se anota lo que figuraba
+const absurdo = (monto, moneda) => monto != null && monto < (moneda === 'USD' ? 5000 : 5000000);
+function limpiar(f) { if (absurdo(f.precio, f.moneda)) { f.precio_nota = `Figura ${f.moneda} ${f.precio}`; f.precio = null; } return f; }
 const numero = v => v == null || v === '' ? null : +String(v).replace(/\./g, '').replace(',', '.');
 
 async function zonaprop() {
@@ -133,7 +136,7 @@ async function mercadolibre() {
   // Si un portal no se puede leer (captcha, bloqueo), se avisa y sus avisos anteriores quedan como estaban
   const caidos = [];
   const leer = async (nombre, fn) => { try { return await fn(); } catch (e) { caidos.push(nombre); console.log(`NO SE PUDO LEER ${nombre}: ${e.message}`); return []; } };
-  const hoy = [...await leer('Zonaprop', zonaprop), ...await leer('MercadoLibre', mercadolibre)];
+  const hoy = [...await leer('Zonaprop', zonaprop), ...await leer('MercadoLibre', mercadolibre)].map(limpiar);
   const previos = fs.readdirSync(DIR).filter(f => /^portales-\d{4}-\d{2}-\d{2}\.json$/.test(f) && f < `portales-${FECHA}.json`).sort();
   const antes = previos.length ? JSON.parse(fs.readFileSync(path.join(DIR, previos.at(-1)), 'utf8')) : [];
   const viejo = Object.fromEntries(antes.map(f => [f.id, f]));

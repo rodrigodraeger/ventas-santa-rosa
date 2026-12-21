@@ -472,7 +472,7 @@
   "lat": -36.6257509,
   "lon": -64.2737506,
   "precision": "exacta",
-  "precio": 0,
+  "precio": null,
   "moneda": "USD",
   "sup_total": 667,
   "sup_cubierta": 371,
@@ -480,7 +480,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-villa-elvina-60639222.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 0"
  },
  {
   "id": "zp-54455684",
@@ -577,7 +578,7 @@
   "lat": -36.6253454,
   "lon": -64.27789849999999,
   "precision": "exacta",
-  "precio": 0,
+  "precio": null,
   "moneda": "USD",
   "sup_total": 44,
   "sup_cubierta": 37,
@@ -585,7 +586,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-santa-rosa-60930999.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 0"
  },
  {
   "id": "zp-60847721",
@@ -598,7 +600,7 @@
   "lat": -36.6194154,
   "lon": -64.2953556,
   "precision": "exacta",
-  "precio": 100,
+  "precio": null,
   "moneda": "USD",
   "sup_total": null,
   "sup_cubierta": null,
@@ -606,7 +608,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-santa-rosa-60847721.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 100"
  },
  {
   "id": "zp-60381449",
@@ -892,7 +895,7 @@
   "lat": -36.6331401,
   "lon": -64.2978084,
   "precision": "exacta",
-  "precio": 1,
+  "precio": null,
   "moneda": "USD",
   "sup_total": 300,
   "sup_cubierta": null,
@@ -900,7 +903,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-santa-rosa-60145838.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 1"
  },
  {
   "id": "zp-60642797",
@@ -1165,7 +1169,7 @@
   "lat": -36.6353421803,
   "lon": -64.3635576774,
   "precision": "exacta",
-  "precio": 0,
+  "precio": null,
   "moneda": "USD",
   "sup_total": 24200,
   "sup_cubierta": null,
@@ -1173,7 +1177,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-toay-60486489.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 0"
  },
  {
   "id": "zp-60639226",
@@ -1249,7 +1254,7 @@
   "lat": -36.6499939,
   "lon": -64.3436235,
   "precision": "exacta",
-  "precio": 0,
+  "precio": null,
   "moneda": "USD",
   "sup_total": 24200,
   "sup_cubierta": null,
@@ -1257,7 +1262,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-toay-60486508.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 0"
  },
  {
   "id": "zp-59474901",
@@ -1417,7 +1423,7 @@
   "lat": -36.6656492263,
   "lon": -64.3813935087,
   "precision": "exacta",
-  "precio": 0,
+  "precio": null,
   "moneda": "USD",
   "sup_total": 8930,
   "sup_cubierta": null,
@@ -1425,7 +1431,8 @@
   "estado": "disponible",
   "url": "https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60486437.html",
   "primera_vez": "2026-12-21",
-  "ultima_vez": "2026-12-21"
+  "ultima_vez": "2026-12-21",
+  "precio_nota": "Figura USD 0"
  },
  {
   "id": "zp-60486334",

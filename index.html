@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventas Santa Rosa y Toay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  :root {
+    --fondo: #F2F4F7;      /* gris frío */
+    --papel: #FFFFFF;
+    --tinta: #16202E;      /* casi negro azulado */
+    --tenue: #46505F;      /* texto secundario */
+    --azul: #0B4F9C;       /* azul cartel de calle */
+    --azul-claro: #DCE7F5;
+    --linea: #C9D0DA;
+    --radio: 6px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--fondo); color: var(--tinta); font: 15px/1.4 'Atkinson Hyperlegible', sans-serif; }
+  button, input, select { font: inherit; color: inherit; }
+
+  .barra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 12px 16px; background: var(--azul); color: #fff; }
+  .barra h1 { margin: 0; font-size: 20px; }
+  .barra p { margin: 0; font-size: 14px; }
+
+  .app { display: grid; grid-template-columns: 420px 1fr; height: calc(100% - 50px); }
+  .panel { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--linea); background: var(--papel); }
+  #mapa { min-height: 300px; }
+
+  .filtros { padding: 12px 16px; border-bottom: 1px solid var(--linea); display: grid; gap: 10px; }
+  .grupo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .grupo > span { width: 92px; color: var(--tenue); font-size: 13px; }
+  .op { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border: 1px solid var(--linea); border-radius: var(--radio); cursor: pointer; font-size: 14px; }
+  .op input { margin: 0; }
+  .op:has(input:checked) { border-color: var(--azul); background: var(--azul-claro); }
+  select, input[type=range] { accent-color: var(--azul); }
+  select { padding: 3px 6px; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--papel); }
+  #tope { width: 150px; }
+
+  .vistas { display: flex; border-bottom: 1px solid var(--linea); }
+  .vistas button { flex: 1; padding: 8px; border: 0; background: none; cursor: pointer; border-bottom: 3px solid transparent; }
+  .vistas button[aria-selected=true] { border-bottom-color: var(--azul); font-weight: 700; }
+  .resumen { padding: 8px 16px; font-size: 13px; color: var(--tenue); border-bottom: 1px solid var(--linea); }
+
+  .lista { overflow-y: auto; flex: 1; }
+  .fila { padding: 10px 16px; border-bottom: 1px solid var(--linea); cursor: pointer; }
+  .fila:hover, .fila.activa { background: var(--azul-claro); }
+  .precio { font-size: 18px; font-weight: 700; }
+  .total { font-size: 13px; color: var(--tenue); }
+  .dir { margin-top: 2px; }
+  .meta { font-size: 13px; color: var(--tenue); }
+  .etq { display: inline-block; padding: 0 6px; margin-right: 4px; border: 1px solid var(--tinta); border-radius: 4px; font-size: 12px; font-weight: 700; }
+  .etq.casa { background: var(--azul); border-color: var(--azul); color: #fff; }
+  .etq.depto { color: var(--azul); border-color: var(--azul); }
+  .etq.terreno { border-style: dashed; }
+
+  .comparar { overflow-y: auto; flex: 1; padding: 12px 16px; display: none; }
+  .comparar table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .comparar th, .comparar td { padding: 6px 4px; border-bottom: 1px solid var(--linea); text-align: right; }
+  .comparar th:first-child, .comparar td:first-child { text-align: left; }
+  .comparar h2 { font-size: 16px; margin: 4px 0 8px; }
+  .comparar p { font-size: 13px; color: var(--tenue); }
+
+  .pin { padding: 2px 6px; border-radius: 4px; font: 700 12px/1.3 'Atkinson Hyperlegible', sans-serif; white-space: nowrap; transform: translate(-50%, -100%); position: absolute; }
+  .pin::after { content: ''; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: inherit; }
+  .pin.casa { background: var(--azul); color: #fff; border: 2px solid var(--azul); }
+  .pin.depto { background: #fff; color: var(--azul); border: 2px solid var(--azul); }
+  .pin.terreno { background: #fff; color: var(--tinta); border: 2px dashed var(--tinta); }
+  .pin.aprox { opacity: .8; }
+  .pin.activo { outline: 3px solid var(--tinta); z-index: 1000; }
+  .leaflet-div-icon { background: none; border: 0; }
+  .pin .corto { display: none; }
+  .lejos .pin .largo { display: none; }
+  .lejos .pin .corto { display: inline; }
+  .lejos .pin { padding: 0 4px; font-size: 11px; }
+
+  .pop h3 { margin: 0 0 4px; font-size: 16px; }
+  .pop p { margin: 4px 0; }
+  .pop a { color: var(--azul); }
+  .leaflet-popup-content { font: 14px/1.4 'Atkinson Hyperlegible', sans-serif; width: 270px !important; }
+  .leaflet-popup-content-wrapper { border-radius: var(--radio); }
+
+  .leyenda { background: var(--papel); padding: 8px 10px; border-radius: var(--radio); border: 1px solid var(--linea); font-size: 13px; display: grid; gap: 6px; }
+  .leyenda .pin { position: static; transform: none; display: inline-block; margin-right: 6px; }
+  .leyenda .pin::after { display: none; }
+
+  @media (max-width: 800px) {
+    .app { grid-template-columns: 1fr; grid-template-rows: 55vh auto; height: auto; }
+    #mapa { order: -1; height: 55vh; }
+    .panel { border-right: 0; }
+    .lista, .comparar { overflow: visible; }
+    .barra { padding: 10px 16px; }
+  }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Casas, departamentos y terrenos en venta en Santa Rosa y Toay</h1>
+  <p>Relevado el 21 de diciembre de 2026 en Zonaprop y MercadoLibre.</p>
+</header>
+<main class="app">
+  <section class="panel">
+    <div class="filtros">
+      <div class="grupo"><span>Tipo</span>
+        <label class="op"><input type="checkbox" name="tipo" value="casa" checked>Casa</label>
+        <label class="op"><input type="checkbox" name="tipo" value="depto" checked>Depto</label>
+        <label class="op"><input type="checkbox" name="tipo" value="terreno" checked>Terreno</label>
+      </div>
+      <div class="grupo"><span>Incluir</span>
+        <label class="op"><input type="checkbox" id="verToay" checked>Toay</label>
+        <label class="op"><input type="checkbox" id="verPesos" checked>Precio en pesos</label>
+        <label class="op"><input type="checkbox" id="verSinPrecio" checked>Sin precio</label>
+      </div>
+      <div class="grupo"><span>Precio</span>
+        <span style="width:auto">hasta</span><input type="range" id="tope" min="10000" max="300000" step="5000" value="300000"><strong id="topeTxt"></strong>
+      </div>
+      <div class="grupo"><span>Ordenar por</span>
+        <select id="orden">
+          <option value="monto">Precio, de menor a mayor</option>
+          <option value="m2">Dólares por metro cuadrado</option>
+          <option value="fecha">Más nuevos primero</option>
+          <option value="metros">Cercanía a Plaza San Martín</option>
+        </select>
+      </div>
+    </div>
+    <div class="vistas" role="tablist">
+      <button role="tab" aria-selected="true" data-vista="lista">Lista</button>
+      <button role="tab" aria-selected="false" data-vista="comparar">Comparar por zona</button>
+      <button role="tab" aria-selected="false" data-vista="registro">Reservadas y retiradas</button>
+    </div>
+    <div class="resumen" id="resumen"></div>
+    <div class="lista" id="lista"></div>
+    <div class="comparar" id="comparar"></div>
+    <div class="comparar" id="registro"></div>
+  </section>
+  <div id="mapa"></div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const DATOS = [{"id":"zp-58431793","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Espectacular Casa 4 Dorm., Pileta, Quincho en Zona Céntrica Santa Rosa, La Pampa","direccion":"Lisandro de la Torre al 600","localidad":"Santa Rosa","lat":-36.6221854,"lon":-64.2829669,"precision":"exacta","precio":180000,"moneda":"USD","sup_total":400,"sup_cubierta":267,"dorm":4,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-vende-espectacular-casa-4-dorm.-pileta-quincho-en-58431793.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":713,"usd_m2":450},{"id":"zp-59791449","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Casa Quinta Sobre Av Perón, Santa Rosa. La Pampa","direccion":"Av. Perón al 2800","localidad":"Santa Rosa","lat":-36.6372503,"lon":-64.3191806,"precision":"exacta","precio":170000,"moneda":"USD","sup_total":12000,"sup_cubierta":null,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-vende-casa-quinta-sobre-av-peron-santa-rosa.-la-pampa-59791449.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3171,"usd_m2":14},{"id":"zp-58679045","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Casa en Barrio Villa Elvina","direccion":"Simon Bolivar al 500","localidad":"Santa Rosa","lat":-36.6246041081,"lon":-64.2750157847,"precision":"exacta","precio":300000,"moneda":"USD","sup_total":null,"sup_cubierta":null,"dorm":4,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-barrio-villa-elvina-58679045.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1471,"usd_m2":null},{"id":"zp-60968029","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Casa en Santa Rosa","direccion":"Duarte  al 300","localidad":"Santa Rosa","lat":-36.6081681,"lon":-64.2760025,"precision":"exacta","precio":120000,"moneda":"USD","sup_total":319,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-santa-rosa-60968029.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1875,"usd_m2":376},{"id":"zp-59433653","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CLAVERO Propiedades","titulo":"Casa Amplia de 4 Habitaciones","direccion":"C. Carlos Gardel 515","localidad":"Santa Rosa","lat":-36.6056588,"lon":-64.26789959999999,"precision":"exacta","precio":75000,"moneda":"USD","sup_total":255,"sup_cubierta":196,"dorm":4,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-amplia-de-4-habitaciones-59433653.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":2599,"usd_m2":294},{"id":"zp-56034182","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CLAVERO Propiedades","titulo":"Casa 3 Habitaciones – Raúl B Díaz Esquina Buenos Aires, Santa Rosa - La Pampa","direccion":"Raúl B Díaz y Buenos Aires","localidad":"Santa Rosa","lat":-36.6160443,"lon":-64.28472769999999,"precision":"exacta","precio":130000,"moneda":"USD","sup_total":212,"sup_cubierta":164,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-3-habitaciones-raul-b-diaz-esquina-buenos-56034182.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":706,"usd_m2":613},{"id":"zp-59791452","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Casa en Capital","direccion":"D. Gentili al 900","localidad":"Santa Rosa","lat":-36.6387593,"lon":-64.2689956,"precision":"exacta","precio":80000,"moneda":"USD","sup_total":305,"sup_cubierta":null,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-capital-59791452.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":2816,"usd_m2":262},{"id":"zp-60639210","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"YOFFE Propiedades","titulo":"Quinta en Inti Hué","direccion":"Avenida Perón al 2800","localidad":"Santa Rosa","lat":-36.637637306,"lon":-64.3197336014,"precision":"exacta","precio":220000,"moneda":"USD","sup_total":1200,"sup_cubierta":200,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-quinta-en-inti-hue-60639210.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3237,"usd_m2":183},{"id":"zp-60684967","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"YOFFE Propiedades","titulo":"Casa en Zona Centro","direccion":"General Pico  al 400","localidad":"Santa Rosa","lat":-36.6216263,"lon":-64.2939365,"precision":"exacta","precio":159000,"moneda":"USD","sup_total":187,"sup_cubierta":114,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-zona-centro-60684967.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":332,"usd_m2":850},{"id":"zp-60156133","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CLAVERO Propiedades","titulo":"Casa - Zitarrosa y Circunvalacion Ing Marzo, B° Villa Santillan Oeste, Santa Rosa.","direccion":"Zitarrosa y Circunvalación Ing Marzo","localidad":"Santa Rosa","lat":-36.632890787115265,"lon":-64.29987890999679,"precision":"exacta","precio":185000,"moneda":"USD","sup_total":292,"sup_cubierta":271,"dorm":4,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-zitarrosa-y-circunvalacion-ing-marzo-b-villa-60156133.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1627,"usd_m2":634},{"id":"zp-60932789","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Casa Quinta en Santa Rosa","direccion":"Onischuk  al 3900","localidad":"Santa Rosa","lat":-36.6431574,"lon":-64.328389,"precision":"exacta","precio":125000,"moneda":"USD","sup_total":1000,"sup_cubierta":136,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-quinta-en-santa-rosa-60932789.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":4223,"usd_m2":125},{"id":"zp-60639157","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"YOFFE Propiedades","titulo":"Casa en Villa Santillán","direccion":"Chile 1106 Esquina Lope de Vega","localidad":"Santa Rosa","lat":-36.6336405052,"lon":-64.292465027,"precision":"exacta","precio":120000,"moneda":"USD","sup_total":292,"sup_cubierta":171,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-villa-santillan-60639157.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1493,"usd_m2":411},{"id":"zp-60932837","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Casa en Santa Rosa","direccion":"E. Mitre  al 600","localidad":"Santa Rosa","lat":-36.6189362,"lon":-64.2726515,"precision":"exacta","precio":155000,"moneda":"USD","sup_total":265,"sup_cubierta":127,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-santa-rosa-60932837.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1609,"usd_m2":585},{"id":"zp-59791444","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Casa Quinta en Santa Rosa, La Pampa. Camino Toay","direccion":"Catriló al 3100","localidad":"Santa Rosa","lat":-36.6405049,"lon":-64.3208084,"precision":"exacta","precio":220000,"moneda":"USD","sup_total":2135,"sup_cubierta":299,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-vende-casa-quinta-en-santa-rosa-la-pampa.-camino-toay-59791444.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3509,"usd_m2":103},{"id":"zp-60849903","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CLAVERO Propiedades","titulo":"Casa Amplia de 2 Habitaciones + Dpto 1 Dorm. - Centeno 284","direccion":"Centeno 284","localidad":"Santa Rosa","lat":-36.6195557,"lon":-64.2991125,"precision":"exacta","precio":63000,"moneda":"USD","sup_total":107,"sup_cubierta":107,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-amplia-de-2-habitaciones-dpto-1-dorm.-centeno-60849903.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":764,"usd_m2":589},{"id":"zp-60639231","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"YOFFE Propiedades","titulo":"Casa Sobre Almirante Brown - Santa Rosa - La Pampa","direccion":"Almirante Brown  Entre Neuquén y Mendoza","localidad":"Santa Rosa","lat":-36.6106113697,"lon":-64.287446527,"precision":"exacta","precio":68000,"moneda":"USD","sup_total":300,"sup_cubierta":82,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-sobre-almirante-brown-santa-rosa-la-pampa-60639231.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1113,"usd_m2":227},{"id":"zp-59791445","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Casa Quinta 3 Dorm. Toay, La Pampa","direccion":"Vigne al 7700","localidad":"Toay","lat":-36.620922,"lon":-64.2912369,"precision":"exacta","precio":110000,"moneda":"USD","sup_total":375,"sup_cubierta":187,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-vende-casa-quinta-3-dorm.-toay-la-pampa-59791445.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":90,"usd_m2":293},{"id":"zp-59791440","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Casa Centro Santa Rosa, La Pampa, Oportunidad a Reciclar","direccion":"Garibaldi 62","localidad":"Santa Rosa","lat":-36.6174592,"lon":-64.2849889,"precision":"exacta","precio":115000,"moneda":"USD","sup_total":400,"sup_cubierta":152,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-vende-casa-centro-santa-rosa-la-pampa-oportunidad-a-59791440.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":592,"usd_m2":288},{"id":"zp-60884225","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Casa en Santa Rosa","direccion":"Joaquin V. Gonzalez  al 500","localidad":"Santa Rosa","lat":-36.622852,"lon":-64.2962378,"precision":"exacta","precio":130000,"moneda":"USD","sup_total":150,"sup_cubierta":null,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-santa-rosa-60884225.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":578,"usd_m2":867},{"id":"zp-60677572","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Casa en Centro","direccion":"1 de Mayo  33","localidad":"Santa Rosa","lat":-36.6156943,"lon":-64.28226099999999,"precision":"exacta","precio":160000,"moneda":"USD","sup_total":277,"sup_cubierta":null,"dorm":6,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-centro-60677572.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":903,"usd_m2":578},{"id":"zp-60486301","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"YOFFE Propiedades","titulo":"Casa en Villa Alonso","direccion":"Mocca  al 200","localidad":"Santa Rosa","lat":-36.618593,"lon":-64.2742715,"precision":"exacta","precio":80000,"moneda":"USD","sup_total":144,"sup_cubierta":null,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-villa-alonso-60486301.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1470,"usd_m2":556},{"id":"zp-59339497","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Casa en Villa Alonso","direccion":"Berutti al 500","localidad":"Santa Rosa","lat":-36.6175824,"lon":-64.2762409,"precision":"exacta","precio":87000,"moneda":"USD","sup_total":150,"sup_cubierta":null,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-villa-alonso-59339497.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1317,"usd_m2":580},{"id":"zp-60639222","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"YOFFE Propiedades","titulo":"Casa - Villa Elvina","direccion":"Argentino Valle al 600","localidad":"Santa Rosa","lat":-36.6257509,"lon":-64.2737506,"precision":"exacta","precio":0,"moneda":"USD","sup_total":667,"sup_cubierta":371,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-villa-elvina-60639222.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1621,"usd_m2":null},{"id":"zp-54455684","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"CLAVERO Propiedades","titulo":"Casa, Zitarrosa y Circunvalación Ing Marzo, Santa Rosa.","direccion":"zitarrosa","localidad":"Santa Rosa","lat":-36.63287273478432,"lon":-64.2999067927639,"precision":"exacta","precio":185000,"moneda":"USD","sup_total":292,"sup_cubierta":271,"dorm":4,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-zitarrosa-y-circunvalacion-ing-marzo-santa-54455684.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1626,"usd_m2":634,"duplicadoDe":"zp-60156133"},{"id":"zp-60884224","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Casa en Santa Rosa","direccion":"Ameghino y Chile","localidad":"Santa Rosa","lat":-36.6314775,"lon":-64.2952877,"precision":"exacta","precio":90000,"moneda":"USD","sup_total":292,"sup_cubierta":199,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcain-casa-en-santa-rosa-60884224.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1311,"usd_m2":308},{"id":"zp-60173844","fuente":"Zonaprop","tipo":"casa","inmobiliaria":"Particular","titulo":"Excepcional Casaquinta en Barrio Inti Hue","direccion":"Onischuk 4000","localidad":"Santa Rosa","lat":-36.6432146,"lon":-64.3284592,"precision":"exacta","precio":250000,"moneda":"USD","sup_total":2592,"sup_cubierta":412,"dorm":5,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclcapa-excepcional-casaquinta-en-barrio-inti-hue-60173844.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":4231,"usd_m2":96},{"id":"zp-58679037","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Departamento Céntrico","direccion":"Don Bosco al 300","localidad":"Santa Rosa","lat":-36.6240738528,"lon":-64.2959622539,"precision":"exacta","precio":105000,"moneda":"USD","sup_total":63,"sup_cubierta":63,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-centrico-58679037.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":636,"usd_m2":1667},{"id":"zp-60930999","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Departamento en Santa Rosa","direccion":"Peñaloza al 400","localidad":"Santa Rosa","lat":-36.6253454,"lon":-64.27789849999999,"precision":"exacta","precio":0,"moneda":"USD","sup_total":44,"sup_cubierta":37,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-santa-rosa-60930999.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1265,"usd_m2":null},{"id":"zp-60847721","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Departamento en Santa Rosa","direccion":"Villegas al 200","localidad":"Santa Rosa","lat":-36.6194154,"lon":-64.2953556,"precision":"exacta","precio":100,"moneda":"USD","sup_total":null,"sup_cubierta":null,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-santa-rosa-60847721.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":436,"usd_m2":null},{"id":"zp-60381449","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"ROHWAIN MAURO NICOLAS","titulo":"Departamento - Santa Rosa","direccion":"Almirante Brown al 300","localidad":"Santa Rosa","lat":-36.6135198,"lon":-64.2870628,"precision":"exacta","precio":60000,"moneda":"USD","sup_total":37,"sup_cubierta":37,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-santa-rosa-60381449.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":817,"usd_m2":1622},{"id":"zp-59446221","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"DAD NARIC","titulo":"Venta de Departamento con Cochera Cubierta - Santa Rosa","direccion":"Villegas 260","localidad":"Santa Rosa","lat":-36.6194154,"lon":-64.2953556,"precision":"exacta","precio":94500,"moneda":"USD","sup_total":58,"sup_cubierta":56,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-venta-de-departamento-con-cochera-cubierta-santa-59446221.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":436,"usd_m2":1629},{"id":"zp-60486378","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"YOFFE Propiedades","titulo":"Departamento - Santa Rosa","direccion":"Coronel Gil al 200","localidad":"Santa Rosa","lat":-36.6196869,"lon":-64.2897936,"precision":"exacta","precio":95000,"moneda":"USD","sup_total":null,"sup_cubierta":null,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-santa-rosa-60486378.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":99,"usd_m2":null},{"id":"zp-59791454","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Departamento en Villa Alonso Norte y Centro","direccion":"Av Circunvalacion al 100","localidad":"Santa Rosa","lat":-36.620922,"lon":-64.2912369,"precision":"exacta","precio":90000,"moneda":"USD","sup_total":74,"sup_cubierta":74,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-villa-alonso-norte-y-centro-59791454.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":90,"usd_m2":1216},{"id":"zp-60647854","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Departamento en Butaló 1","direccion":"Los Chañares al 100","localidad":"Santa Rosa","lat":-36.6310628,"lon":-64.3041908,"precision":"exacta","precio":45000,"moneda":"USD","sup_total":60,"sup_cubierta":null,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-butalo-1-60647854.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1704,"usd_m2":750},{"id":"zp-60639240","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"YOFFE Propiedades","titulo":"Departamento - Villa Elvina","direccion":"Argentino Valle al 700","localidad":"Santa Rosa","lat":-36.6257323208,"lon":-64.272750046,"precision":"exacta","precio":105000,"moneda":"USD","sup_total":70,"sup_cubierta":70,"dorm":2,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-villa-elvina-60639240.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1704,"usd_m2":1500},{"id":"zp-57017773","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"CLAVERO Propiedades","titulo":"Departamento Edificio Gemellus","direccion":"Urquiza 417, L6300EAI Santa Rosa, La Pampa, Argentina, Santa Rosa, La Pampa, Argentina.","localidad":"Santa Rosa","lat":-36.6212671,"lon":-64.28198569999999,"precision":"exacta","precio":95000,"moneda":"USD","sup_total":45,"sup_cubierta":44,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-edificio-gemellus-57017773.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":776,"usd_m2":2111},{"id":"zp-60536018","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Departamento Céntrico","direccion":"25 De Mayo al 300","localidad":"Santa Rosa","lat":-36.62026730000001,"lon":-64.2883647,"precision":"exacta","precio":110000,"moneda":"USD","sup_total":92,"sup_cubierta":85,"dorm":3,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-centrico-60536018.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":200,"usd_m2":1196},{"id":"zp-60932843","fuente":"Zonaprop","tipo":"depto","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Departamento en Santa Rosa","direccion":"Sarmiento  65","localidad":"Santa Rosa","lat":-36.6179403,"lon":-64.292067,"precision":"exacta","precio":85000,"moneda":"USD","sup_total":null,"sup_cubierta":null,"dorm":1,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/veclapin-departamento-en-santa-rosa-60932843.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":293,"usd_m2":null},{"id":"zp-58498572","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"Cushman & Wakefield SRL ","titulo":"Terreno en Venta | 2.492 m&sup2; | Santa Rosa, La Pampa.","direccion":"Emilio Zola 1500","localidad":"Santa Rosa","lat":-36.639717399999995,"lon":-64.2922884,"precision":"exacta","precio":130000,"moneda":"USD","sup_total":2492,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-venta-2.492-m-sup2--santa-rosa-la-58498572.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":2164,"usd_m2":52},{"id":"zp-60847729","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Terreno Zona El Faro, Santa Rosa. La Pampa","direccion":"Alelíes","localidad":"Santa Rosa","lat":-36.6296436,"lon":-64.3201765,"precision":"exacta","precio":36000,"moneda":"USD","sup_total":660,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-vende-terreno-zona-el-faro-santa-rosa.-la-pampa-60847729.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":2837,"usd_m2":55},{"id":"zp-57947450","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Loteo Nuevo Horizonte | Barrio El Faro","direccion":"Zenón Mariani","localidad":"Santa Rosa","lat":-36.6329977714,"lon":-64.3202688827,"precision":"exacta","precio":26000,"moneda":"USD","sup_total":604,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-loteo-nuevo-horizonte-barrio-el-faro-57947450.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3001,"usd_m2":43},{"id":"zp-60486477","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Villa Amalia","direccion":"Plumerillo, Paul Harris, Fernandez Mendía","localidad":"Santa Rosa","lat":-36.6282981921,"lon":-64.2534096818,"precision":"exacta","precio":38250,"moneda":"USD","sup_total":572,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-villa-amalia-60486477.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3436,"usd_m2":67},{"id":"zp-60145838","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Terreno en Santa Rosa","direccion":"Ameghino  al 1400","localidad":"Santa Rosa","lat":-36.6331401,"lon":-64.2978084,"precision":"exacta","precio":1,"moneda":"USD","sup_total":300,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-santa-rosa-60145838.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1566,"usd_m2":0},{"id":"zp-60642797","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno Sobre Circunvalación","direccion":"Circunvalación Esquina Policías Territorios Nacionales","localidad":"Santa Rosa","lat":-36.6270513,"lon":-64.3032114,"precision":"exacta","precio":98000,"moneda":"USD","sup_total":367,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-sobre-circunvalacion-60642797.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1353,"usd_m2":267},{"id":"zp-56591722","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CLAVERO Propiedades","titulo":"Terreno en Toay - Barrio Cortaderas I","direccion":"Libertad, L6303 Toay, La Pampa, Argentina, Toay, La Pampa, Argentina.","localidad":"Toay","lat":-36.663955920466364,"lon":-64.36981334550781,"precision":"exacta","precio":22000,"moneda":"USD","sup_total":625,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-barrio-cortaderas-i-56591722.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":8574,"usd_m2":35},{"id":"zp-60486257","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Santa Rosa","direccion":"Fernandez Mendía","localidad":"Santa Rosa","lat":-36.631258531953726,"lon":-64.25343942698365,"precision":"exacta","precio":25000,"moneda":"USD","sup_total":429,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-santa-rosa-60486257.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3533,"usd_m2":58},{"id":"zp-58679056","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Terreno en Villa Angela","direccion":"Gorrión","localidad":"Toay","lat":-36.6619255,"lon":-64.3451768,"precision":"exacta","precio":60000,"moneda":"USD","sup_total":1200,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-villa-angela-58679056.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":6718,"usd_m2":50},{"id":"zp-60639205","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Toay","direccion":"Independencia  al 1100","localidad":"Toay","lat":-36.6758063,"lon":-64.375084,"precision":"exacta","precio":38000,"moneda":"USD","sup_total":860,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60639205.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":9742,"usd_m2":44},{"id":"zp-60483769","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Toay","direccion":"Venta Terreno Calle Belgrano - Toay","localidad":"Toay","lat":-36.6747469845,"lon":-64.3872157937,"precision":"exacta","precio":24000,"moneda":"USD","sup_total":468,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60483769.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10533,"usd_m2":51},{"id":"zp-60027580","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Terreno en Venta Toay","direccion":"Moreno Casi 13 DE Caballeria","localidad":"Toay","lat":-36.6822813369,"lon":-64.380162782,"precision":"exacta","precio":16000,"moneda":"USD","sup_total":300,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-venta-toay-60027580.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10552,"usd_m2":53},{"id":"zp-59791450","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Terreno Zona Toay, La Pampa.","direccion":"Martin Pescador a Metros de Av. Perón","localidad":"Toay","lat":-36.6452521,"lon":-64.338586,"precision":"exacta","precio":55000,"moneda":"USD","sup_total":1200,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-vende-terreno-zona-toay-la-pampa.-59791450.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":5102,"usd_m2":46},{"id":"zp-60952067","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Terreno en Santa Rosa","direccion":"Curaco  al 1100","localidad":"Santa Rosa","lat":-36.6283341,"lon":-64.3249465,"precision":"exacta","precio":40000,"moneda":"USD","sup_total":918,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-santa-rosa-60952067.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3193,"usd_m2":44},{"id":"zp-60423777","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Terreno en Barrio Villa Santillán","direccion":"Juan Xxiii al 500","localidad":"Santa Rosa","lat":-36.6277942,"lon":-64.2956611,"precision":"exacta","precio":70000,"moneda":"USD","sup_total":400,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-barrio-villa-santillan-60423777.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":948,"usd_m2":175},{"id":"zp-60959475","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Terreno en Santa Rosa, La Pampa","direccion":"Datri al 1500","localidad":"Santa Rosa","lat":-36.6281422,"lon":-64.3337483,"precision":"exacta","precio":30000,"moneda":"USD","sup_total":642,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-vende-terreno-en-santa-rosa-la-pampa-60959475.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3948,"usd_m2":47},{"id":"zp-60486360","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Toay","direccion":"9 de Julio","localidad":"Toay","lat":-36.6612255501,"lon":-64.3850811836,"precision":"exacta","precio":90000,"moneda":"USD","sup_total":9968,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60486360.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":9580,"usd_m2":9},{"id":"zp-60486489","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno - Toay","direccion":"Pecho Colorado (chacras)","localidad":"Toay","lat":-36.6353421803,"lon":-64.3635576774,"precision":"exacta","precio":0,"moneda":"USD","sup_total":24200,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-toay-60486489.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":6722,"usd_m2":null},{"id":"zp-60639226","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Villa Amalia","direccion":"Plumerillo, Paul Harris, Fernandez Mendía","localidad":"Santa Rosa","lat":-36.6282981921,"lon":-64.2534096818,"precision":"exacta","precio":38250,"moneda":"USD","sup_total":572,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-villa-amalia-60639226.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3436,"usd_m2":67,"duplicadoDe":"zp-60486477"},{"id":"zp-60486525","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno - Villa Amalia","direccion":"Plumerillo - Paul Harris - F. Mendia - Evangelista","localidad":"Santa Rosa","lat":-36.6277415792,"lon":-64.2527418362,"precision":"exacta","precio":36000,"moneda":"USD","sup_total":545,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-villa-amalia-60486525.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3478,"usd_m2":66},{"id":"zp-60639234","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Toay","direccion":"Venta Terreno Calle Belgrano - Toay","localidad":"Toay","lat":-36.6747469845,"lon":-64.3872157937,"precision":"exacta","precio":24000,"moneda":"USD","sup_total":468,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60639234.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10533,"usd_m2":51,"duplicadoDe":"zp-60483769"},{"id":"zp-60486508","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno - Toay","direccion":"Pecho Colorado (chacras)","localidad":"Toay","lat":-36.6499939,"lon":-64.3436235,"precision":"exacta","precio":0,"moneda":"USD","sup_total":24200,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-toay-60486508.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":5769,"usd_m2":null},{"id":"zp-59474901","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Terreno en Toay","direccion":"Lía Martín - Toay","localidad":"Santa Rosa","lat":-36.6823812395,"lon":-64.3720141741,"precision":"exacta","precio":16000,"moneda":"USD","sup_total":396,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-59474901.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10020,"usd_m2":40},{"id":"zp-60264954","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CUTIÑOLA NICOLAS ERNESTO","titulo":"Terreno en Venta Toay","direccion":"Moreno Casi 13 DE Caballeria","localidad":"Toay","lat":-36.6822813369,"lon":-64.380162782,"precision":"exacta","precio":16000,"moneda":"USD","sup_total":300,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-venta-toay-60264954.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10552,"usd_m2":53,"duplicadoDe":"zp-60027580"},{"id":"zp-54768537","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CLAVERO Propiedades","titulo":"Terreno en Toay - Barrio Cortaderas II","direccion":"San Juan y Manuel Gomez Ortiz","localidad":"Toay","lat":-36.66082441448941,"lon":-64.38084059164467,"precision":"exacta","precio":20000,"moneda":"USD","sup_total":1000,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-barrio-cortaderas-ii-54768537.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":9227,"usd_m2":20},{"id":"zp-60932948","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Terreno en Santa Rosa","direccion":"Padre Ermesino al 600","localidad":"Santa Rosa","lat":-36.6358912,"lon":-64.2736392,"precision":"exacta","precio":18000,"moneda":"USD","sup_total":343,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-santa-rosa-60932948.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":2301,"usd_m2":52},{"id":"zp-60470125","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"ROHWAIN MAURO NICOLAS","titulo":"Terreno en Toay","direccion":"Cortarramas Casi Siete Colores","localidad":"Toay","lat":-36.65618120846969,"lon":-64.3222352062145,"precision":"exacta","precio":32000,"moneda":"USD","sup_total":1530,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60470125.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":4887,"usd_m2":21},{"id":"zp-59791448","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Vende Terreno en Santa Rosa","direccion":"Chile al 1100","localidad":"Santa Rosa","lat":-36.6342076,"lon":-64.2923002,"precision":"exacta","precio":40000000,"moneda":"ARS","sup_total":300,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-vende-terreno-en-santa-rosa-59791448.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":1554,"usd_m2":null},{"id":"zp-60486401","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno - Toay","direccion":"Urquiza 1","localidad":"Toay","lat":-36.6724566776,"lon":-64.3862925043,"precision":"exacta","precio":20000,"moneda":"USD","sup_total":468,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-toay-60486401.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10321,"usd_m2":43},{"id":"zp-60486437","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Toay","direccion":"13 de Caballería Oeste 1","localidad":"Toay","lat":-36.6656492263,"lon":-64.3813935087,"precision":"exacta","precio":0,"moneda":"USD","sup_total":8930,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60486437.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":9542,"usd_m2":null},{"id":"zp-60486334","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"YOFFE Propiedades","titulo":"Terreno en Toay","direccion":"Independencia  al 1100","localidad":"Toay","lat":-36.6758063,"lon":-64.375084,"precision":"exacta","precio":38000,"moneda":"USD","sup_total":860,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60486334.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":9742,"usd_m2":44,"duplicadoDe":"zp-60639205"},{"id":"zp-60967726","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FELETTI ALEX AGUSTIN","titulo":"Terreno en Toay","direccion":"Centauro Y Corona Boreal","localidad":"Toay","lat":-36.6652534,"lon":-64.3462174,"precision":"exacta","precio":55000,"moneda":"USD","sup_total":null,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-toay-60967726.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":7043,"usd_m2":null},{"id":"zp-57799745","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"FERNANDEZ PROPIEDADES","titulo":"Terreno en Santa Rosa","direccion":"Tulipanes al 100","localidad":"Santa Rosa","lat":-36.6315459,"lon":-64.3146303,"precision":"exacta","precio":40000,"moneda":"USD","sup_total":400,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-santa-rosa-57799745.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":2482,"usd_m2":100},{"id":"zp-60156138","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CLAVERO Propiedades","titulo":"Lote en Toay - Barrio Cortaderas II - 1000 m&sup2;","direccion":"San Juan toay","localidad":"Toay","lat":-36.66082807731783,"lon":-64.38072102068615,"precision":"exacta","precio":20000,"moneda":"USD","sup_total":1000,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-lote-en-toay-barrio-cortaderas-ii-1000-m-sup2-60156138.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":9218,"usd_m2":20,"duplicadoDe":"zp-54768537"},{"id":"zp-58888788","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"CLAVERO Propiedades","titulo":"Terreno en Altos del Kamal","direccion":"Toay, La Pampa, Argentina, Toay, La Pampa, Argentina.","localidad":"Toay","lat":-36.6850637,"lon":-64.37760709999999,"precision":"exacta","precio":26000,"moneda":"USD","sup_total":12061,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrin-terreno-en-altos-del-kamal-58888788.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":10588,"usd_m2":2},{"id":"zp-60966056","fuente":"Zonaprop","tipo":"terreno","inmobiliaria":"Particular","titulo":"Terreno en Venta 608 m&sup2; Comercial Cc2 El Faro Santa Rosa","direccion":"Avenida Uruguay","localidad":"Santa Rosa","lat":-36.625246098579396,"lon":-64.3263323854889,"precision":"exacta","precio":45000,"moneda":"USD","sup_total":608,"sup_cubierta":null,"dorm":null,"estado":"disponible","url":"https://www.zonaprop.com.ar/propiedades/clasificado/vecltrpa-terreno-en-venta-608-m-sup2--comercial-cc2-el-faro-60966056.html","primera_vez":"2026-12-21","ultima_vez":"2026-12-21","metros":3236,"usd_m2":74}];
+const FUERA = [];
+const PLAZA = {"lat":-36.6203,"lon":-64.2906};
+
+const $ = s => document.querySelector(s);
+const TIPO = { casa: 'Casa', depto: 'Depto', terreno: 'Terreno' };
+const LETRA = { casa: 'C', depto: 'D', terreno: 'T' };
+const plata = (n, mon) => (mon === 'USD' ? 'US$ ' : '$ ') + Math.round(n).toLocaleString('es-AR');
+const corto = (n, mon) => (mon === 'USD' ? 'US$' : '$') + (n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0).replace('.', ',') + ' M' : Math.round(n / 1000) + ' mil');
+const fechaTxt = f => { const [a, m, d] = f.split('-'); return `${+d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m - 1]}`; };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const superficie = f => [f.sup_total ? `${f.sup_total.toLocaleString('es-AR')} m² de terreno` : '', f.tipo !== 'terreno' && f.sup_cubierta ? `${f.sup_cubierta.toLocaleString('es-AR')} m² cubiertos` : ''].filter(Boolean).join(', ');
+
+const mapa = L.map('mapa', { zoomControl: true }).setView([PLAZA.lat, PLAZA.lon], 13);
+// Los mosaicos de OpenStreetMap se bloquean al abrir el archivo con doble clic; los de Esri no
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+  attribution: 'Mapa &copy; Esri, OpenStreetMap', maxZoom: 19
+}).addTo(mapa);
+// De lejos los pines muestran solo la letra del tipo; el precio aparece al acercarse
+const escala = () => mapa.getContainer().classList.toggle('lejos', mapa.getZoom() < 15);
+mapa.on('zoomend', escala);
+escala();
+L.circleMarker([PLAZA.lat, PLAZA.lon], { radius: 5, color: '#16202E', weight: 2, fillOpacity: 0 }).addTo(mapa).bindTooltip('Plaza San Martín');
+
+const leyenda = L.control({ position: 'bottomright' });
+leyenda.onAdd = () => {
+  const d = L.DomUtil.create('div', 'leyenda');
+  d.innerHTML = `<div><span class="pin casa">C</span>Casa</div>
+    <div><span class="pin depto">D</span>Departamento</div>
+    <div><span class="pin terreno">T</span>Terreno (borde de rayas)</div>`;
+  return d;
+};
+leyenda.addTo(mapa);
+
+const capa = L.layerGroup().addTo(mapa);
+const marcadores = {};
+
+function popup(f) {
+  const otros = DATOS.filter(d => d.duplicadoDe === f.id);
+  return `<div class="pop">
+    <h3>${f.precio ? plata(f.precio, f.moneda) : 'Sin precio publicado'}</h3>
+    <p>${TIPO[f.tipo]}${f.dorm ? `, ${f.dorm} dormitorio${f.dorm > 1 ? 's' : ''}` : ''}${superficie(f) ? `. ${superficie(f)}` : ''}</p>
+    ${f.usd_m2 ? `<p>US$ ${f.usd_m2.toLocaleString('es-AR')} por m² de terreno</p>` : ''}
+    <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
+    ${f.titulo ? `<p>${esc(f.titulo)}</p>` : ''}
+    <p>${esc(f.inmobiliaria || 'Anunciante sin dato')}, en ${f.fuente} desde el ${fechaTxt(f.publicado || f.primera_vez)}${otros.length ? `<br>También lo publica ${otros.map(o => esc(o.inmobiliaria) + ' en ' + o.fuente).join(', ')}` : ''}</p>
+    ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
+    <p><a href="${esc(f.url)}" target="_blank" rel="noopener">Ver aviso en ${f.fuente}</a></p>
+  </div>`;
+}
+
+function pasa(f) {
+  const tipos = [...document.querySelectorAll('[name=tipo]:checked')].map(i => i.value);
+  if (!tipos.includes(f.tipo)) return false;
+  if (f.localidad === 'Toay' && !$('#verToay').checked) return false;
+  if (!f.precio) return $('#verSinPrecio').checked;
+  if (f.moneda !== 'USD') return $('#verPesos').checked;
+  const tope = +$('#tope').value;
+  return tope >= 300000 || f.precio <= tope;
+}
+
+function ordenar(a, b) {
+  const o = $('#orden').value;
+  if (o === 'fecha') return (b.publicado || b.primera_vez).localeCompare(a.publicado || a.primera_vez);
+  if (o === 'metros') return (a.metros ?? 1e9) - (b.metros ?? 1e9);
+  if (o === 'm2') return (a.usd_m2 ?? 1e9) - (b.usd_m2 ?? 1e9);
+  const usd = f => f.moneda === 'USD' && f.precio ? f.precio : 1e12;
+  return usd(a) - usd(b);
+}
+
+function seleccionar(id, desdeMapa) {
+  document.querySelectorAll('.fila.activa').forEach(e => e.classList.remove('activa'));
+  document.querySelectorAll('.pin.activo').forEach(e => e.classList.remove('activo'));
+  const fila = document.querySelector(`.fila[data-id="${CSS.escape(id)}"]`);
+  if (fila) { fila.classList.add('activa'); if (desdeMapa) fila.scrollIntoView({ block: 'nearest' }); }
+  const mk = marcadores[id];
+  if (mk) {
+    mk.getElement()?.querySelector('.pin')?.classList.add('activo');
+    if (!desdeMapa) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 16));
+    mk.openPopup();
+  }
+}
+
+function dibujar() {
+  const tope = +$('#tope').value;
+  $('#topeTxt').textContent = tope >= 300000 ? 'sin tope' : plata(tope, 'USD');
+  const sel = DATOS.filter(f => !f.duplicadoDe && pasa(f)).sort(ordenar);
+
+  capa.clearLayers();
+  for (const k in marcadores) delete marcadores[k];
+  for (const f of sel) {
+    if (f.lat == null) continue;
+    const txt = `${LETRA[f.tipo]} ${f.precio ? corto(f.precio, f.moneda) : 's/p'}`;
+    const mk = L.marker([f.lat, f.lon], { icon: L.divIcon({ html: `<div class="pin ${f.tipo}${f.precision === 'barrio' ? ' aprox' : ''}"><span class="largo">${txt}</span><span class="corto">${LETRA[f.tipo]}</span></div>`, iconSize: [0, 0] }), riseOnHover: true })
+      .bindPopup(() => popup(f), { maxWidth: 300 });
+    mk.on('click', () => seleccionar(f.id, true));
+    mk.addTo(capa);
+    marcadores[f.id] = mk;
+  }
+
+  const n = t => sel.filter(f => f.tipo === t).length;
+  const sinMapa = sel.filter(f => f.lat == null).length;
+  $('#resumen').textContent = `${sel.length} propiedades: ${n('casa')} casas, ${n('depto')} deptos y ${n('terreno')} terrenos. ${sinMapa ? sinMapa + ' sin dirección quedan solo en la lista.' : ''}`;
+
+  $('#lista').innerHTML = sel.map(f => `<div class="fila" data-id="${esc(f.id)}">
+      <div><span class="etq ${f.tipo}">${TIPO[f.tipo]}</span>${f.dorm ? `<span class="etq">${f.dorm} dorm.</span>` : ''}${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}</div>
+      <div class="precio">${f.precio ? plata(f.precio, f.moneda) : 'Sin precio'}</div>
+      ${superficie(f) || f.usd_m2 ? `<div class="total">${superficie(f)}${f.usd_m2 ? `${superficie(f) ? ', ' : ''}US$ ${f.usd_m2.toLocaleString('es-AR')} el m²` : ''}</div>` : ''}
+      <div class="dir">${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ', Toay' : ''}</div>
+      <div class="meta">${esc(f.inmobiliaria || 'Anunciante sin dato')}, ${f.fuente}${f.metros != null ? `, a ${(f.metros / 1000).toFixed(1).replace('.', ',')} km de la plaza` : ''}</div>
+    </div>`).join('');
+
+  dibujarComparacion();
+}
+
+function mediana(a) { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); const k = s.length >> 1; return s.length % 2 ? s[k] : (s[k - 1] + s[k]) / 2; }
+
+function dibujarComparacion() {
+  const zonas = [
+    ['Centro (hasta 1,5 km de la plaza)', f => f.localidad !== 'Toay' && f.metros <= 1500],
+    ['Barrios cercanos (1,5 a 3 km)', f => f.localidad !== 'Toay' && f.metros > 1500 && f.metros <= 3000],
+    ['Barrios alejados (más de 3 km)', f => f.localidad !== 'Toay' && f.metros > 3000],
+    ['Toay', f => f.localidad === 'Toay'],
+    ['Sin ubicación', f => f.metros == null]
+  ];
+  const base = DATOS.filter(f => !f.duplicadoDe && f.moneda === 'USD' && f.precio);
+  const celda = (fs, tipo, porM2) => {
+    const v = fs.filter(f => f.tipo === tipo).map(f => porM2 ? f.usd_m2 : f.precio).filter(Boolean);
+    return v.length ? `US$ ${Math.round(mediana(v)).toLocaleString('es-AR')}<br><small>${v.length} aviso${v.length > 1 ? 's' : ''}</small>` : 'sin avisos';
+  };
+  $('#comparar').innerHTML = `<h2>Precio mediano en dólares por zona</h2>
+    <table><thead><tr><th>Zona</th><th>Casa</th><th>Depto</th><th>Terreno, por m²</th></tr></thead><tbody>
+    ${zonas.map(([n, fn]) => { const fs = base.filter(fn); return `<tr><td>${n}</td><td>${celda(fs, 'casa')}</td><td>${celda(fs, 'depto')}</td><td>${celda(fs, 'terreno', true)}</td></tr>`; }).join('')}
+    <tr><td><strong>Todos</strong></td><td><strong>${celda(base, 'casa')}</strong></td><td><strong>${celda(base, 'depto')}</strong></td><td><strong>${celda(base, 'terreno', true)}</strong></td></tr>
+    </tbody></table>
+    <p>Cuenta solo avisos disponibles con precio en dólares y saca los repetidos. Las zonas son distancias en línea recta desde Plaza San Martín. Es precio pedido, no precio de venta.</p>`;
+}
+
+function dibujarRegistro() {
+  const filas = [...FUERA].sort((a, b) => (b.retirado || b.ultima_vez).localeCompare(a.retirado || a.ultima_vez));
+  $('#registro').innerHTML = `<h2>Reservadas y retiradas (${filas.filter(f => f.estado === 'reservado').length} reservadas, ${filas.filter(f => f.estado === 'retirado').length} retiradas)</h2>
+    <p>Una propiedad que el portal marca como reservada sale del mapa y queda acá. También sale la que deja de estar publicada: puede haberse vendido o haber sido retirada, el portal no lo dice. Si vuelve a aparecer, regresa al mapa.</p>
+    <table><thead><tr><th>Estado</th><th>Desde</th><th>Tipo</th><th>Precio</th><th>Dirección</th></tr></thead><tbody>
+    ${filas.map(f => `<tr><td>${f.estado === 'reservado' ? 'Reservada' : 'Retirada'}</td><td>${fechaTxt(f.retirado || f.ultima_vez)}</td><td>${TIPO[f.tipo]}</td><td>${f.precio ? plata(f.precio, f.moneda) : 'sin precio'}</td><td><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.direccion || 'sin dirección')}</a><br><small>${esc(f.inmobiliaria || '')}, ${f.fuente}</small></td></tr>`).join('')}
+    </tbody></table>`;
+}
+
+document.querySelectorAll('.filtros input, .filtros select').forEach(e => e.addEventListener('input', dibujar));
+$('#lista').addEventListener('click', e => { const fila = e.target.closest('.fila'); if (fila) seleccionar(fila.dataset.id, false); });
+document.querySelectorAll('.vistas button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.vistas button').forEach(x => x.setAttribute('aria-selected', x === b));
+  $('#lista').style.display = b.dataset.vista === 'lista' ? '' : 'none';
+  $('#comparar').style.display = b.dataset.vista === 'comparar' ? 'block' : 'none';
+  $('#registro').style.display = b.dataset.vista === 'registro' ? 'block' : 'none';
+}));
+dibujar();
+dibujarRegistro();
+</script>
+</body>
+</html>

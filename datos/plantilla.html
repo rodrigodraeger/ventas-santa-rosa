@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventas Santa Rosa y Toay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+  :root {
+    --fondo: #F2F4F7;      /* gris frío */
+    --papel: #FFFFFF;
+    --tinta: #16202E;      /* casi negro azulado */
+    --tenue: #46505F;      /* texto secundario */
+    --azul: #0B4F9C;       /* azul cartel de calle */
+    --azul-claro: #DCE7F5;
+    --linea: #C9D0DA;
+    --radio: 6px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--fondo); color: var(--tinta); font: 15px/1.4 'Atkinson Hyperlegible', sans-serif; }
+  button, input, select { font: inherit; color: inherit; }
+
+  .barra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 12px 16px; background: var(--azul); color: #fff; }
+  .barra h1 { margin: 0; font-size: 20px; }
+  .barra p { margin: 0; font-size: 14px; }
+
+  .app { display: grid; grid-template-columns: 420px 1fr; height: calc(100% - 50px); }
+  .panel { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--linea); background: var(--papel); }
+  #mapa { min-height: 300px; }
+
+  .filtros { padding: 12px 16px; border-bottom: 1px solid var(--linea); display: grid; gap: 10px; }
+  .grupo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .grupo > span { width: 92px; color: var(--tenue); font-size: 13px; }
+  .op { display: inline-flex; align-items: center; gap: 4px; padding: 3px 8px; border: 1px solid var(--linea); border-radius: var(--radio); cursor: pointer; font-size: 14px; }
+  .op input { margin: 0; }
+  .op:has(input:checked) { border-color: var(--azul); background: var(--azul-claro); }
+  select, input[type=range] { accent-color: var(--azul); }
+  select { padding: 3px 6px; border: 1px solid var(--linea); border-radius: var(--radio); background: var(--papel); }
+  #tope { width: 150px; }
+
+  .vistas { display: flex; border-bottom: 1px solid var(--linea); }
+  .vistas button { flex: 1; padding: 8px; border: 0; background: none; cursor: pointer; border-bottom: 3px solid transparent; }
+  .vistas button[aria-selected=true] { border-bottom-color: var(--azul); font-weight: 700; }
+  .resumen { padding: 8px 16px; font-size: 13px; color: var(--tenue); border-bottom: 1px solid var(--linea); }
+
+  .lista { overflow-y: auto; flex: 1; }
+  .fila { padding: 10px 16px; border-bottom: 1px solid var(--linea); cursor: pointer; }
+  .fila:hover, .fila.activa { background: var(--azul-claro); }
+  .precio { font-size: 18px; font-weight: 700; }
+  .total { font-size: 13px; color: var(--tenue); }
+  .dir { margin-top: 2px; }
+  .meta { font-size: 13px; color: var(--tenue); }
+  .etq { display: inline-block; padding: 0 6px; margin-right: 4px; border: 1px solid var(--tinta); border-radius: 4px; font-size: 12px; font-weight: 700; }
+  .etq.casa { background: var(--azul); border-color: var(--azul); color: #fff; }
+  .etq.depto { color: var(--azul); border-color: var(--azul); }
+  .etq.terreno { border-style: dashed; }
+
+  .comparar { overflow-y: auto; flex: 1; padding: 12px 16px; display: none; }
+  .comparar table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .comparar th, .comparar td { padding: 6px 4px; border-bottom: 1px solid var(--linea); text-align: right; }
+  .comparar th:first-child, .comparar td:first-child { text-align: left; }
+  .comparar h2 { font-size: 16px; margin: 4px 0 8px; }
+  .comparar p { font-size: 13px; color: var(--tenue); }
+
+  .pin { padding: 2px 6px; border-radius: 4px; font: 700 12px/1.3 'Atkinson Hyperlegible', sans-serif; white-space: nowrap; transform: translate(-50%, -100%); position: absolute; }
+  .pin::after { content: ''; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: inherit; }
+  .pin.casa { background: var(--azul); color: #fff; border: 2px solid var(--azul); }
+  .pin.depto { background: #fff; color: var(--azul); border: 2px solid var(--azul); }
+  .pin.terreno { background: #fff; color: var(--tinta); border: 2px dashed var(--tinta); }
+  .pin.aprox { opacity: .8; }
+  .pin.activo { outline: 3px solid var(--tinta); z-index: 1000; }
+  .leaflet-div-icon { background: none; border: 0; }
+  .pin .corto { display: none; }
+  .lejos .pin .largo { display: none; }
+  .lejos .pin .corto { display: inline; }
+  .lejos .pin { padding: 0 4px; font-size: 11px; }
+
+  .pop h3 { margin: 0 0 4px; font-size: 16px; }
+  .pop p { margin: 4px 0; }
+  .pop a { color: var(--azul); }
+  .leaflet-popup-content { font: 14px/1.4 'Atkinson Hyperlegible', sans-serif; width: 270px !important; }
+  .leaflet-popup-content-wrapper { border-radius: var(--radio); }
+
+  .leyenda { background: var(--papel); padding: 8px 10px; border-radius: var(--radio); border: 1px solid var(--linea); font-size: 13px; display: grid; gap: 6px; }
+  .leyenda .pin { position: static; transform: none; display: inline-block; margin-right: 6px; }
+  .leyenda .pin::after { display: none; }
+
+  @media (max-width: 800px) {
+    .app { grid-template-columns: 1fr; grid-template-rows: 55vh auto; height: auto; }
+    #mapa { order: -1; height: 55vh; }
+    .panel { border-right: 0; }
+    .lista, .comparar { overflow: visible; }
+    .barra { padding: 10px 16px; }
+  }
+</style>
+</head>
+<body>
+<header class="barra">
+  <h1>Casas, departamentos y terrenos en venta en Santa Rosa y Toay</h1>
+  <p>Relevado el __FECHA__ en Zonaprop y MercadoLibre.</p>
+</header>
+<main class="app">
+  <section class="panel">
+    <div class="filtros">
+      <div class="grupo"><span>Tipo</span>
+        <label class="op"><input type="checkbox" name="tipo" value="casa" checked>Casa</label>
+        <label class="op"><input type="checkbox" name="tipo" value="depto" checked>Depto</label>
+        <label class="op"><input type="checkbox" name="tipo" value="terreno" checked>Terreno</label>
+      </div>
+      <div class="grupo"><span>Incluir</span>
+        <label class="op"><input type="checkbox" id="verToay" checked>Toay</label>
+        <label class="op"><input type="checkbox" id="verPesos" checked>Precio en pesos</label>
+        <label class="op"><input type="checkbox" id="verSinPrecio" checked>Sin precio</label>
+      </div>
+      <div class="grupo"><span>Precio</span>
+        <span style="width:auto">hasta</span><input type="range" id="tope" min="10000" max="300000" step="5000" value="300000"><strong id="topeTxt"></strong>
+      </div>
+      <div class="grupo"><span>Ordenar por</span>
+        <select id="orden">
+          <option value="monto">Precio, de menor a mayor</option>
+          <option value="m2">Dólares por metro cuadrado</option>
+          <option value="fecha">Más nuevos primero</option>
+          <option value="metros">Cercanía a Plaza San Martín</option>
+        </select>
+      </div>
+    </div>
+    <div class="vistas" role="tablist">
+      <button role="tab" aria-selected="true" data-vista="lista">Lista</button>
+      <button role="tab" aria-selected="false" data-vista="comparar">Comparar por zona</button>
+      <button role="tab" aria-selected="false" data-vista="registro">Reservadas y retiradas</button>
+    </div>
+    <div class="resumen" id="resumen"></div>
+    <div class="lista" id="lista"></div>
+    <div class="comparar" id="comparar"></div>
+    <div class="comparar" id="registro"></div>
+  </section>
+  <div id="mapa"></div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+const DATOS = /*DATOS*/[];
+const FUERA = /*FUERA*/[];
+const PLAZA = /*PLAZA*/{};
+
+const $ = s => document.querySelector(s);
+const TIPO = { casa: 'Casa', depto: 'Depto', terreno: 'Terreno' };
+const LETRA = { casa: 'C', depto: 'D', terreno: 'T' };
+const plata = (n, mon) => (mon === 'USD' ? 'US$ ' : '$ ') + Math.round(n).toLocaleString('es-AR');
+const corto = (n, mon) => (mon === 'USD' ? 'US$' : '$') + (n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0).replace('.', ',') + ' M' : Math.round(n / 1000) + ' mil');
+const fechaTxt = f => { const [a, m, d] = f.split('-'); return `${+d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m - 1]}`; };
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const superficie = f => [f.sup_total ? `${f.sup_total.toLocaleString('es-AR')} m² de terreno` : '', f.tipo !== 'terreno' && f.sup_cubierta ? `${f.sup_cubierta.toLocaleString('es-AR')} m² cubiertos` : ''].filter(Boolean).join(', ');
+
+const mapa = L.map('mapa', { zoomControl: true }).setView([PLAZA.lat, PLAZA.lon], 13);
+// Los mosaicos de OpenStreetMap se bloquean al abrir el archivo con doble clic; los de Esri no
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+  attribution: 'Mapa &copy; Esri, OpenStreetMap', maxZoom: 19
+}).addTo(mapa);
+// De lejos los pines muestran solo la letra del tipo; el precio aparece al acercarse
+const escala = () => mapa.getContainer().classList.toggle('lejos', mapa.getZoom() < 15);
+mapa.on('zoomend', escala);
+escala();
+L.circleMarker([PLAZA.lat, PLAZA.lon], { radius: 5, color: '#16202E', weight: 2, fillOpacity: 0 }).addTo(mapa).bindTooltip('Plaza San Martín');
+
+const leyenda = L.control({ position: 'bottomright' });
+leyenda.onAdd = () => {
+  const d = L.DomUtil.create('div', 'leyenda');
+  d.innerHTML = `<div><span class="pin casa">C</span>Casa</div>
+    <div><span class="pin depto">D</span>Departamento</div>
+    <div><span class="pin terreno">T</span>Terreno (borde de rayas)</div>`;
+  return d;
+};
+leyenda.addTo(mapa);
+
+const capa = L.layerGroup().addTo(mapa);
+const marcadores = {};
+
+function popup(f) {
+  const otros = DATOS.filter(d => d.duplicadoDe === f.id);
+  return `<div class="pop">
+    <h3>${f.precio ? plata(f.precio, f.moneda) : 'Sin precio publicado'}</h3>
+    <p>${TIPO[f.tipo]}${f.dorm ? `, ${f.dorm} dormitorio${f.dorm > 1 ? 's' : ''}` : ''}${superficie(f) ? `. ${superficie(f)}` : ''}</p>
+    ${f.usd_m2 ? `<p>US$ ${f.usd_m2.toLocaleString('es-AR')} por m² de terreno</p>` : ''}
+    <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
+    ${f.titulo ? `<p>${esc(f.titulo)}</p>` : ''}
+    <p>${esc(f.inmobiliaria || 'Anunciante sin dato')}, en ${f.fuente} desde el ${fechaTxt(f.publicado || f.primera_vez)}${otros.length ? `<br>También lo publica ${otros.map(o => esc(o.inmobiliaria) + ' en ' + o.fuente).join(', ')}` : ''}</p>
+    ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
+    <p><a href="${esc(f.url)}" target="_blank" rel="noopener">Ver aviso en ${f.fuente}</a></p>
+  </div>`;
+}
+
+function pasa(f) {
+  const tipos = [...document.querySelectorAll('[name=tipo]:checked')].map(i => i.value);
+  if (!tipos.includes(f.tipo)) return false;
+  if (f.localidad === 'Toay' && !$('#verToay').checked) return false;
+  if (!f.precio) return $('#verSinPrecio').checked;
+  if (f.moneda !== 'USD') return $('#verPesos').checked;
+  const tope = +$('#tope').value;
+  return tope >= 300000 || f.precio <= tope;
+}
+
+function ordenar(a, b) {
+  const o = $('#orden').value;
+  if (o === 'fecha') return (b.publicado || b.primera_vez).localeCompare(a.publicado || a.primera_vez);
+  if (o === 'metros') return (a.metros ?? 1e9) - (b.metros ?? 1e9);
+  if (o === 'm2') return (a.usd_m2 ?? 1e9) - (b.usd_m2 ?? 1e9);
+  const usd = f => f.moneda === 'USD' && f.precio ? f.precio : 1e12;
+  return usd(a) - usd(b);
+}
+
+function seleccionar(id, desdeMapa) {
+  document.querySelectorAll('.fila.activa').forEach(e => e.classList.remove('activa'));
+  document.querySelectorAll('.pin.activo').forEach(e => e.classList.remove('activo'));
+  const fila = document.querySelector(`.fila[data-id="${CSS.escape(id)}"]`);
+  if (fila) { fila.classList.add('activa'); if (desdeMapa) fila.scrollIntoView({ block: 'nearest' }); }
+  const mk = marcadores[id];
+  if (mk) {
+    mk.getElement()?.querySelector('.pin')?.classList.add('activo');
+    if (!desdeMapa) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 16));
+    mk.openPopup();
+  }
+}
+
+function dibujar() {
+  const tope = +$('#tope').value;
+  $('#topeTxt').textContent = tope >= 300000 ? 'sin tope' : plata(tope, 'USD');
+  const sel = DATOS.filter(f => !f.duplicadoDe && pasa(f)).sort(ordenar);
+
+  capa.clearLayers();
+  for (const k in marcadores) delete marcadores[k];
+  for (const f of sel) {
+    if (f.lat == null) continue;
+    const txt = `${LETRA[f.tipo]} ${f.precio ? corto(f.precio, f.moneda) : 's/p'}`;
+    const mk = L.marker([f.lat, f.lon], { icon: L.divIcon({ html: `<div class="pin ${f.tipo}${f.precision === 'barrio' ? ' aprox' : ''}"><span class="largo">${txt}</span><span class="corto">${LETRA[f.tipo]}</span></div>`, iconSize: [0, 0] }), riseOnHover: true })
+      .bindPopup(() => popup(f), { maxWidth: 300 });
+    mk.on('click', () => seleccionar(f.id, true));
+    mk.addTo(capa);
+    marcadores[f.id] = mk;
+  }
+
+  const n = t => sel.filter(f => f.tipo === t).length;
+  const sinMapa = sel.filter(f => f.lat == null).length;
+  $('#resumen').textContent = `${sel.length} propiedades: ${n('casa')} casas, ${n('depto')} deptos y ${n('terreno')} terrenos. ${sinMapa ? sinMapa + ' sin dirección quedan solo en la lista.' : ''}`;
+
+  $('#lista').innerHTML = sel.map(f => `<div class="fila" data-id="${esc(f.id)}">
+      <div><span class="etq ${f.tipo}">${TIPO[f.tipo]}</span>${f.dorm ? `<span class="etq">${f.dorm} dorm.</span>` : ''}${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}</div>
+      <div class="precio">${f.precio ? plata(f.precio, f.moneda) : 'Sin precio'}</div>
+      ${superficie(f) || f.usd_m2 ? `<div class="total">${superficie(f)}${f.usd_m2 ? `${superficie(f) ? ', ' : ''}US$ ${f.usd_m2.toLocaleString('es-AR')} el m²` : ''}</div>` : ''}
+      <div class="dir">${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ', Toay' : ''}</div>
+      <div class="meta">${esc(f.inmobiliaria || 'Anunciante sin dato')}, ${f.fuente}${f.metros != null ? `, a ${(f.metros / 1000).toFixed(1).replace('.', ',')} km de la plaza` : ''}</div>
+    </div>`).join('');
+
+  dibujarComparacion();
+}
+
+function mediana(a) { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); const k = s.length >> 1; return s.length % 2 ? s[k] : (s[k - 1] + s[k]) / 2; }
+
+function dibujarComparacion() {
+  const zonas = [
+    ['Centro (hasta 1,5 km de la plaza)', f => f.localidad !== 'Toay' && f.metros <= 1500],
+    ['Barrios cercanos (1,5 a 3 km)', f => f.localidad !== 'Toay' && f.metros > 1500 && f.metros <= 3000],
+    ['Barrios alejados (más de 3 km)', f => f.localidad !== 'Toay' && f.metros > 3000],
+    ['Toay', f => f.localidad === 'Toay'],
+    ['Sin ubicación', f => f.metros == null]
+  ];
+  const base = DATOS.filter(f => !f.duplicadoDe && f.moneda === 'USD' && f.precio);
+  const celda = (fs, tipo, porM2) => {
+    const v = fs.filter(f => f.tipo === tipo).map(f => porM2 ? f.usd_m2 : f.precio).filter(Boolean);
+    return v.length ? `US$ ${Math.round(mediana(v)).toLocaleString('es-AR')}<br><small>${v.length} aviso${v.length > 1 ? 's' : ''}</small>` : 'sin avisos';
+  };
+  $('#comparar').innerHTML = `<h2>Precio mediano en dólares por zona</h2>
+    <table><thead><tr><th>Zona</th><th>Casa</th><th>Depto</th><th>Terreno, por m²</th></tr></thead><tbody>
+    ${zonas.map(([n, fn]) => { const fs = base.filter(fn); return `<tr><td>${n}</td><td>${celda(fs, 'casa')}</td><td>${celda(fs, 'depto')}</td><td>${celda(fs, 'terreno', true)}</td></tr>`; }).join('')}
+    <tr><td><strong>Todos</strong></td><td><strong>${celda(base, 'casa')}</strong></td><td><strong>${celda(base, 'depto')}</strong></td><td><strong>${celda(base, 'terreno', true)}</strong></td></tr>
+    </tbody></table>
+    <p>Cuenta solo avisos disponibles con precio en dólares y saca los repetidos. Las zonas son distancias en línea recta desde Plaza San Martín. Es precio pedido, no precio de venta.</p>`;
+}
+
+function dibujarRegistro() {
+  const filas = [...FUERA].sort((a, b) => (b.retirado || b.ultima_vez).localeCompare(a.retirado || a.ultima_vez));
+  $('#registro').innerHTML = `<h2>Reservadas y retiradas (${filas.filter(f => f.estado === 'reservado').length} reservadas, ${filas.filter(f => f.estado === 'retirado').length} retiradas)</h2>
+    <p>Una propiedad que el portal marca como reservada sale del mapa y queda acá. También sale la que deja de estar publicada: puede haberse vendido o haber sido retirada, el portal no lo dice. Si vuelve a aparecer, regresa al mapa.</p>
+    <table><thead><tr><th>Estado</th><th>Desde</th><th>Tipo</th><th>Precio</th><th>Dirección</th></tr></thead><tbody>
+    ${filas.map(f => `<tr><td>${f.estado === 'reservado' ? 'Reservada' : 'Retirada'}</td><td>${fechaTxt(f.retirado || f.ultima_vez)}</td><td>${TIPO[f.tipo]}</td><td>${f.precio ? plata(f.precio, f.moneda) : 'sin precio'}</td><td><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.direccion || 'sin dirección')}</a><br><small>${esc(f.inmobiliaria || '')}, ${f.fuente}</small></td></tr>`).join('')}
+    </tbody></table>`;
+}
+
+document.querySelectorAll('.filtros input, .filtros select').forEach(e => e.addEventListener('input', dibujar));
+$('#lista').addEventListener('click', e => { const fila = e.target.closest('.fila'); if (fila) seleccionar(fila.dataset.id, false); });
+document.querySelectorAll('.vistas button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.vistas button').forEach(x => x.setAttribute('aria-selected', x === b));
+  $('#lista').style.display = b.dataset.vista === 'lista' ? '' : 'none';
+  $('#comparar').style.display = b.dataset.vista === 'comparar' ? 'block' : 'none';
+  $('#registro').style.display = b.dataset.vista === 'registro' ? 'block' : 'none';
+}));
+dibujar();
+dibujarRegistro();
+</script>
+</body>
+</html>

@@ -1,0 +1,550 @@
+{
+ "agustinmoranbr": {
+  "nombre": "Agustín Morán (AM Bienes Raíces)",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Instagram y Facebook (Agustinmoranbienesraíces, Santa Rosa/Toay). No se encontró web propia. Es distinta de Morán Villa."
+ },
+ "aimettainmobiliaria": {
+  "nombre": "Aimetta Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Av. San Martín 438. Un resumen de búsqueda mencionó aimettainmobiliaria.com, pero ningún resultado indexado lo confirma (la búsqueda del dominio no devolvió nada). Se deja web null."
+ },
+ "alberdi.inmo": {
+  "nombre": "Alberdi Inmobiliaria",
+  "web": "https://alberdiinmobiliaria.com.ar/",
+  "listado_alquiler": "https://alberdiinmobiliaria.com.ar/propiedades",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Pasteur esq. Delfín Gallo (depto)",
+   "Ferrando esq. Maure (depto)",
+   "25 de Mayo 546, Toay (depto)",
+   "Chaco 172 (monoambiente)",
+   "Santiago del Estero 1263 (monoambiente interno)",
+   "Santiago del Estero 947 (galpón)",
+   "Quintana y Pellegrini (oficinas)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (José Ingenieros 769; Linktree linktr.ee/alberdi.inmo). El listado general /propiedades mezcla venta y alquiler; no se encontró URL filtrada solo por alquiler. Direcciones = avisos de alquiler indexados, pueden estar desactualizados.",
+  "cruce": "no",
+  "nota_cruce": "El listado muestra ventas; no se encontró filtro de alquiler. (revisado 5/12/2026)"
+ },
+ "ascheribienesraices": {
+  "nombre": "Ascheri Bienes Raíces",
+  "web": "https://ascheribienesraices.com.ar/",
+  "listado_alquiler": "https://ascheribienesraices.com.ar/alquileres",
+  "portal": "https://www.properati.com.ar/inmobiliaria/14032-32-e8c9-1fd9a48a8fbd-82ee4ef8-984f-432b",
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Pellegrini 554 (depto, $550.000)",
+   "Mariano Rosas 388 (casa, $1.500.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web propia con página 'Alquileres' indexada. Oficina Entre Ríos 88. También perfil en Properati e icasas.",
+  "cruce": "sí",
+  "nota_cruce": "Página /alquileres corta y al día. (revisado 5/12/2026)"
+ },
+ "bonjourneginmobiliarios": {
+  "nombre": "Bonjour Neg. Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook (Entre Ríos 86, tel 2954 22-0321). No se encontró web propia."
+ },
+ "bustospropiedades": {
+  "nombre": "Bustos Propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook y directorios (Av. Belgrano Norte 376). No se encontró web propia."
+ },
+ "ciudadnegociosinmobiliarios": {
+  "nombre": "Ciudad Negocios Inmobiliarios",
+  "web": "https://ciudadnegociosinmobiliarios.com/",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Uruguay 268). La portada tiene buscador con opción ALQUILER, pero no se indexó ninguna URL de listado ni avisos concretos."
+ },
+ "claveropropiedades": {
+  "nombre": "Clavero Propiedades",
+  "web": "https://claveropropiedades.com.ar/",
+  "listado_alquiler": "https://www.claveropropiedades.com.ar/listing",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Pellegrini 554 (depto 1 dorm, $470.000)",
+   "Cnel. Gil 674 (depto estudiante, $250.000)",
+   "Wilde 1010 dpto 2 ($850.000)",
+   "Ameghino 1546 (depto)",
+   "Casaquinta 4 dorm ($1.200.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (J. V. González 468). /listing es el buscador general (venta+alquiler); no se encontró la URL con filtro de alquiler (existe ?purpose=sale para venta; el de alquiler probablemente sea ?purpose=rent, no verificado)."
+ },
+ "daianareinhard_ni": {
+  "nombre": "Daiana Reinhard Negocios Inmobiliarios",
+  "web": "https://www.daianareinhard.com.ar/",
+  "listado_alquiler": "https://www.daianareinhard.com.ar/Alquiler",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Tokko Broker; 25 de Mayo 572, tel 2954577003, el mismo contacto que en los posteos de IG). /Propiedades lista venta y alquiler; no se indexaron avisos de alquiler concretos. En sitios Tokko suele existir /Alquiler (no verificado).",
+  "cruce": "sí",
+  "nota_cruce": "Tokko. (revisado 5/12/2026)"
+ },
+ "diaznegociosinmobiliarios": {
+  "nombre": "M.A. Díaz Negocios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": "https://www.properati.com.ar/inmobiliaria/14032-32-a883-9c5e288611e7-73408aac-a341-43f3",
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Sin web propia encontrada (Pío XII 507). Tiene perfiles en Properati, icasas, MemudoYa y Mapaprop, casi todo en venta."
+ },
+ "diegotrotta83": {
+  "nombre": "Diego Trotta Prof. Inmobiliario",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": "https://www.todoprops.com/inmobiliarias/inmobiliaria/diego-trotta-prof-inmobiliario?publisher=4011082",
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Sin web propia encontrada. Instagram, Facebook y ficha en TodoProps (Av. 9 de Julio 466, Toay)."
+ },
+ "dominguezdai": {
+  "nombre": "Daiana Domínguez Negocios Inmobiliarios",
+  "web": "https://www.ddnegociosinmobiliarios.com/",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Unanue 906 esq. Alberdi (local, $300.000)",
+   "Tupac Amaru 115 (casa quinta, $1.600.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (San Martín 390). Las categorías siguen el patrón /inicio/cat/sale/<tipo>; no se encontró la URL de la categoría de alquiler. Los avisos de alquiler indexados tienen la forma /index.php/Inicio/propiedad/<id>/Alquiler_..."
+ },
+ "echeveste.inmobiliaria": {
+  "nombre": "Echeveste Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Cervantes 498. Facebook declara web http://www.echevesteinmobiliaria.com, pero ningún resultado de ese dominio está indexado. Se deja web null."
+ },
+ "fernandezpropiedades": {
+  "nombre": "Fernández Propiedades",
+  "web": "https://www.fernandezpropiedades.com/",
+  "listado_alquiler": "https://www.fernandezpropiedades.com/Alquiler",
+  "portal": "https://inmoclick.com/275534-fernandez-propiedades/",
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Av. Circunvalación (local, $3.500.000)",
+   "Sarmiento y Pellegrini (local)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Lisandro de la Torre 595). Página /Alquiler indexada. También perfil en Inmoclick e icasas.",
+  "cruce": "no",
+  "nota_cruce": "Solo 2 alquileres (uno en CABA): web sin actualizar. (revisado 5/12/2026)"
+ },
+ "gh.inmobiliaria_": {
+  "nombre": "GH Inmobiliaria (Carola Rossotto)",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Facebook declara la web ghinmobiliaria.com.ar, pero ese dominio no tiene ningún resultado indexado. Se deja web null. Direcciones: Av. San Martín Oeste 120 / J.V. González 504."
+ },
+ "inmobgardon": {
+  "nombre": "Inmobiliaria Gardon",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook e Instagram (Santa Fe 303). No se encontró web propia."
+ },
+ "inmobiliaria.cairnie": {
+  "nombre": "Cairnie Inmuebles & Hacienda",
+  "web": "https://cairnie.com.ar/",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": 0,
+  "direcciones": [],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada. Solo hay secciones de venta (/Estatus de la propiedad/venta/). Según un resumen de búsqueda, la portada muestra el contador de alquiler en 0. Es más que nada rural y de venta."
+ },
+ "inmobiliaria.normavilla": {
+  "nombre": "Inmobiliaria Norma Villa",
+  "web": "https://inmobiliarianormavilla.com.ar/",
+  "listado_alquiler": "https://inmobiliarianormavilla.com.ar/ciudad/santa-rosa/",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Sarmiento 241 (depto)",
+   "Alem 234 (depto 1 dorm, $650.000)",
+   "Tomás Mason 146 (depto, $400.000)",
+   "Av. San Martín 730 Local 14 (local, $300.000)",
+   "Mitre 370, Toay (depto 1 dorm, $400.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada. No se encontró URL filtrada solo por alquiler; /ciudad/santa-rosa/ trae los avisos de Santa Rosa, en su mayoría de alquiler (precios de 2025 según el snippet).",
+  "cruce": "no",
+  "nota_cruce": "El listado se carga con JavaScript; sin resultados al bajarlo. (revisado 5/12/2026)"
+ },
+ "inmobiliaria.pablo.emilio": {
+  "nombre": "Inmobiliaria Pablo Emilio",
+  "web": "https://www.pabloemilio.com.ar/",
+  "listado_alquiler": "https://www.pabloemilio.com.ar/buscar/?operation=2&page=0",
+  "portal": "https://www.properati.com.ar/inmobiliaria/14032-32-79e6-22b1d535aa1b-3d39a63b-8f52-4f71",
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Casa 3 dormitorios (sin dirección)",
+   "Plan 5000 (casa)",
+   "Plan Vial (depto 2 dorm)",
+   "Villa Santillán (deptos)",
+   "Local céntrico a estrenar"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Alberdi 802). operation=2 parece ser el filtro de alquiler, porque los avisos 'alquiler-de-...' aparecen con ese parámetro (inferido, no verificado). Los avisos no muestran la calle.",
+  "cruce": "no",
+  "nota_cruce": "Precios de hace años (ARS 7.000): web sin actualizar. (revisado 5/12/2026)"
+ },
+ "inmobiliaria.robertoflores": {
+  "nombre": "Inmobiliaria Roberto Flores",
+  "web": "https://robertoflores.com.ar/",
+  "listado_alquiler": "https://robertoflores.com.ar/s/alquiler",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "M. T. de Alvear 487 (depto 1 dorm, $460.000)",
+   "Fiorucci 182 (casa 2 dorm, $690.000)",
+   "Mansilla 450 (depto 2 dorm, $620.000)",
+   "Larrea 458, Villa Alonso (depto 1 dorm, $565.000)",
+   "Centeno 145 (depto 1 dorm, $490.000)",
+   "Alan Kardec 1906 (monoamb., $400.000)",
+   "San Jorge 670 (depto 1 dorm, $380.000)",
+   "Villegas 260 (depto 1 dorm c/cochera, $800.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Av. San Martín 718). Hay muchos avisos de alquiler indexados (patrón /<tipo>-alquiler-<barrio>-santa-rosa/<id>), pero no se encontró la URL del listado filtrado.",
+  "cruce": "parcial",
+  "nota_cruce": "Mezcla ventas y marca Alquilado. Avisos de Instagram con dirección vaga: no dar de baja por ausencia. (revisado 5/12/2026)"
+ },
+ "inmobiliariadelrio": {
+  "nombre": "Del Río Propiedades",
+  "web": "https://delrioinmobiliaria.com/",
+  "listado_alquiler": "https://delrioinmobiliaria.com/property-status/alquiler/",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Pestalozzi 556 (casa, $590.000)",
+   "Uruguay 654 (depto 2 dorm, $450.000)",
+   "Dorrego 3021 (monoamb., $180.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Don Bosco 850; alquileres 2954-293308). Listado de alquiler indexado; hay una alternativa en /property/?status=alquiler.",
+  "cruce": "no",
+  "nota_cruce": "La web bloquea con verificación anti-robot. (revisado 5/12/2026)"
+ },
+ "inmobiliariarohwain": {
+  "nombre": "Inmobiliaria Rohwain",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Ninguna búsqueda encontró esta inmobiliaria: ni web, ni redes indexadas, ni directorios. Solo aparecen personas con ese apellido en Santa Rosa. No confirmado."
+ },
+ "inmobiliariasantarosa_": {
+  "nombre": "Inmobiliaria Santa Rosa",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Duval 275 según TodoProps y argentino.com.ar (tel 2954 45-4527). No se encontró web propia. El vínculo entre la cuenta de IG y esa dirección no está confirmado."
+ },
+ "inmobiliariasferrari": {
+  "nombre": "SFerrari Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": "https://www.memudoya.com/en/broker/sferrari-inmobiliaria",
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Sarmiento 526. Un directorio dice que su web es sferrari.com.ar, pero ese dominio no tiene ningún resultado indexado. Se deja web null. Publica alquileres en Properati, icasas y MemudoYa."
+ },
+ "inmobiscayart": {
+  "nombre": "Inmobiliaria Biscayart",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": "https://santa-rosa-la-pampa.properati.com.ar/departamento/alquiler/",
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Don Bosco 410 (depto, Properati)",
+   "J. V. González 668 (depto, Properati)",
+   "Edison 1191 (local, Properati)"
+  ],
+  "nota": "Licuo dice que su web es inmobiscayart.com.ar, pero ese dominio no tiene ningún resultado indexado. Se deja web null. Sus alquileres aparecen en Properati (el link es el listado general de Santa Rosa, no un perfil propio)."
+ },
+ "jesicamorenoinmo": {
+  "nombre": "Jesica Moreno Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Instagram. Está matriculada en el Colegio de Martilleros (mat. 630). No se encontró web propia."
+ },
+ "konradinversiones": {
+  "nombre": "Konrad Inversiones + Desarrollos Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook y directorios (Ameghino 602). No se encontró web propia."
+ },
+ "lachacrainmobiliarios": {
+  "nombre": "La Chacra Negocios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook e Instagram (Rivadavia 645; alquileres 2954-311377). No se encontró web propia."
+ },
+ "lasierrainmobiliarialp": {
+  "nombre": "Lasierra Inmobiliaria",
+  "web": "https://www.lasierrainmob.com.ar/",
+  "listado_alquiler": "https://lasierrainmob.com.ar/propiedades",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Casa frente al lago (sin calle)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (San Martín Oeste 220). La página 'Propiedades en Alquiler' está indexada, pero según el snippet el sitio parece desactualizado (caché de unos 1400 días).",
+  "cruce": "no",
+  "nota_cruce": "Listado de alquiler vacío. (revisado 5/12/2026)"
+ },
+ "llaullincampos_inmobiliaria": {
+  "nombre": "Llaullín Campos",
+  "web": "https://www.llaullincampos.com/",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Web confirmada (Chubut 745), dedicada a campos rurales. Contenido viejo (2006-2008). No tiene listado de alquiler urbano."
+ },
+ "marcelamercadoinmo": {
+  "nombre": "Marcela Mercado Operaciones Inmobiliarias",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook (Ameghino 771, Col. 610). No se encontró web propia."
+ },
+ "marusichpropiedades": {
+  "nombre": "Marusich Propiedades",
+  "web": "https://www.marusichpropiedades.com/",
+  "listado_alquiler": "https://www.marusichpropiedades.com/news",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Wix). /news es la página 'Propiedades', con alquiler temporario y venta. No se encontró un listado de alquiler permanente separado ni direcciones.",
+  "cruce": "parcial",
+  "nota_cruce": "Wix: muestra solo algunas tarjetas, con etiqueta ALQUILADO. Usar para confirmar estados, no para dar de baja por ausencia. (revisado 5/12/2026)"
+ },
+ "moranvillabr": {
+  "nombre": "Morán Villa Bienes Raíces",
+  "web": "https://moranvilla.com.ar/",
+  "listado_alquiler": "https://moranvilla.com.ar/propiedad/",
+  "portal": "https://www.properati.com.ar/inmobiliaria/14032-32-b2cb-a35466ddb5c2-ff8e2c69-aebf-4673",
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Comisario Valerga 567 (depto, $500.000)",
+   "Chile 834 (monoamb., $460.000)",
+   "Santa Cruz 73 (loft, $600.000)",
+   "Cervantes 35 (galpón, $2.500.000)",
+   "Alvear 38",
+   "J. V. González 444",
+   "Bolivia 1455 (depto 2 dorm, $750.000)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Av. Luro 233). /propiedad/ es el archivo general, sin filtro de alquiler encontrado. Avisos indexados de hace 57 a 220 días.",
+  "cruce": "sí",
+  "nota_cruce": "Listado completo en 17 páginas (/propiedad/page/N/). Revisar todas. (revisado 5/12/2026)"
+ },
+ "pellegrinobienesraices": {
+  "nombre": "Pellegrino Bienes Raíces",
+  "web": "https://pellegrinobr.com.ar/",
+  "listado_alquiler": "https://pellegrinobr.com.ar/alquileres/",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Salvador Pérez 145, Villa Alonso Norte",
+   "Villegas 260, Centro (depto)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada. Las categorías tienen filtro Venta/Alquiler, pero no se encontró URL solo de alquiler.",
+  "cruce": "sí"
+ },
+ "realenegociosinmobiliarios": {
+  "nombre": "Reale Negocios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook (Gloria Reale, Col. 782). No se encontró web propia."
+ },
+ "rhnegociosinmobiliarios": {
+  "nombre": "Rubén Heit Negocios Inmobiliarios",
+  "web": "https://heitpropiedades.com.ar/",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Don Bosco 397; email rhnegociosinmobiliarios@hotmail.com en Facebook). Los avisos indexados son de venta y viejos; no se encontró listado de alquiler."
+ },
+ "sesamo.inmobiliaria": {
+  "nombre": "Sésamo Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Ninguna búsqueda encontró nada (ni web, ni directorios, ni redes indexadas). No confirmado."
+ },
+ "trenelserviciosinmobiliarios": {
+  "nombre": "Trenel Servicios Inmobiliarios",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook y el padrón del Colegio de Martilleros (Cervantes 253, mat. 649). No se encontró web propia."
+ },
+ "operacionesinmobiliariastorres": {
+  "nombre": "Torres Operaciones Inmobiliarias",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook y directorios (Alem 224, tel 02954 437364). No se encontró web propia."
+ },
+ "yoffe_propiedades": {
+  "nombre": "Yoffe Propiedades",
+  "web": "https://www.yoffepropiedades.com.ar/",
+  "listado_alquiler": "https://www.yoffepropiedades.com.ar/Alquiler",
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [
+   "Escalante 400 (monoamb., $420.000)",
+   "Chaco 1100 (depto 3 dorm, $700.000)",
+   "Edison 1400 (depto)",
+   "Oliver 300 (casa, $1.100.000)",
+   "25 de Mayo 300 (local)",
+   "Av. Spinetto (galpón)",
+   "Hilario Lagos (oficinas)"
+  ],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Tokko; Coronel Gil 19). Página /Alquiler indexada. También publica en Zonaprop (no se obtuvo la URL de su perfil).",
+  "cruce": "sí",
+  "nota_cruce": "Tokko. Una sola página de alquileres. (revisado 5/12/2026)"
+ },
+ "Inmobiliaria Patagonia": {
+  "nombre": "Inmobiliaria Patagonia",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Solo Facebook (unos 591 me gusta). No se encontró web propia ni dirección verificada."
+ },
+ "Casetta Inmobiliaria": {
+  "nombre": "Inmobiliaria Casetta",
+  "web": "https://www.casettainmobiliaria.com/inmobiliaria/",
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "No pude abrir paginas (fetch bloqueado por la red de la sesion); dato tomado de resultados de WebSearch. Web confirmada (Pasteur 208). Casi todos los avisos de alquiler indexados están marcados ALQUILADO y son muy viejos (alrededor de 2016). No hay listado de alquiler vigente útil."
+ },
+ "marcosjperezpropiedades": {
+  "nombre": "Marcos J. Pérez Propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Onofre Rey 824. El perfil de Instagram no tiene enlace a web. Sumada el 14/12/2026"
+ },
+ "Graciela Pérez Inmobiliaria": {
+  "nombre": "Graciela Pérez Inmobiliaria",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nueva (21/12/2026): publica ventas en Santa Rosa en MercadoLibre como GRACIELAPEREZ INMOBILIARIA. Instagram y web sin verificar."
+ },
+ "Viceconte Propiedades": {
+  "nombre": "Viceconte Propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nueva (21/12/2026): publica en MercadoLibre y Agrofy, sobre todo campos. Instagram y web sin verificar."
+ },
+ "Rubinson Propiedades": {
+  "nombre": "Rubinson Propiedades",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nueva (21/12/2026): publica ventas en Santa Rosa en MercadoLibre como RUBINSONPROPIEDADES. Instagram y web sin verificar."
+ },
+ "Nicolás Ernesto Cutiñola": {
+  "nombre": "Nicolás Ernesto Cutiñola",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nuevo (21/12/2026): 9 ventas en Zonaprop en Santa Rosa y Toay. Instagram y web sin verificar."
+ },
+ "Alex Agustín Feletti": {
+  "nombre": "Alex Agustín Feletti",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nuevo (21/12/2026): 9 ventas en Zonaprop en Santa Rosa y Toay. Instagram y web sin verificar."
+ },
+ "Joaquín Viniegra": {
+  "nombre": "Joaquín Viniegra",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nuevo (21/12/2026): martillero y corredor público MP 767, oficina en Victorica; publica en Zonaprop como VINIEGRA COSTOYA JOAQUIN ELIAS. Instagram y web sin verificar."
+ },
+ "Dad Naric": {
+  "nombre": "Dad Naric",
+  "web": null,
+  "listado_alquiler": null,
+  "portal": null,
+  "alquileres_vistos": null,
+  "direcciones": [],
+  "nota": "Nuevo (21/12/2026): 1 venta en Zonaprop. Instagram y web sin verificar."
+ }
+}

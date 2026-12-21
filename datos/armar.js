@@ -43,10 +43,12 @@ for (const f of filas.filter(f => f.estado === 'disponible')) {
 const disponibles = filas.filter(f => f.estado === 'disponible');
 const fuera = filas.filter(f => f.estado !== 'disponible');
 const [a, m, d] = FECHA.split('-');
+// Los títulos vienen de los portales: se escapan para que un "</script>" no corte la página
+const js = v => JSON.stringify(v).replace(/</g, '\\u003c').replace(/\u2028/g, '\\u2028').replace(/\u2029/g, '\\u2029');
 const html = fs.readFileSync(path.join(DIR, 'plantilla.html'), 'utf8')
-  .replace('/*DATOS*/[]', JSON.stringify(disponibles))
-  .replace('/*FUERA*/[]', JSON.stringify(fuera))
-  .replace('/*PLAZA*/{}', JSON.stringify(PLAZA))
+  .replace('/*DATOS*/[]', () => js(disponibles))
+  .replace('/*FUERA*/[]', () => js(fuera))
+  .replace('/*PLAZA*/{}', () => js(PLAZA))
   .replace(/__FECHA__/g, `${+d} de ${MESES[m - 1]} de ${a}`);
 fs.writeFileSync(path.join(DIR, '..', 'index.html'), html);
 

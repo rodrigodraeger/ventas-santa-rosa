@@ -946,5 +946,37 @@
   "tipo": "place",
   "nombre": "327, Ayala, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
   "precision": "exacta"
- }
+ },
+ "{\"a\":\"Av. 13 De Caballeria Norte - Ara San Juan - Julio Corbalán, Toay\"}": null,
+ "{\"p\":\"Calle Soloa, Toay\"}": null,
+ "{\"a\":\"Av. Peron Al 8000, Toay\"}": {
+  "lat": -36.6666394,
+  "lon": -64.3551579,
+  "tipo": "primary",
+  "nombre": "Avenida Juan Domingo Perón, Lowo Che, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Humaita Al 900, Toay\"}": {
+  "lat": -36.6780864,
+  "lon": -64.3811678,
+  "tipo": "residential",
+  "nombre": "Humaitá, Profesionales, ARA General Belgrano, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"p\":\"Uspallata, Toay\"}": {
+  "lat": -36.6626704,
+  "lon": -64.3747274,
+  "tipo": "residential",
+  "nombre": "Uspallata, Cortaderas, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Vigne Al 7700, Toay\"}": {
+  "lat": -36.6710322,
+  "lon": -64.3631459,
+  "tipo": "residential",
+  "nombre": "Miguel Ángel Vigne, San Martín, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Club DE Campo Cuesta DEL SUR 1, Toay\"}": null,
+ "{\"p\":\"Martin Pescador A Metros De Av. Perón, Toay\"}": null
 }

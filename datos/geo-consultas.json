@@ -690,46 +690,28 @@
   "a": "Pedro Paris 64, Toay"
  },
  "ig-ascheribienesraices-DgdD3HmAIly": {
-  "x": [
-   "Santa Cruz",
-   "Santiago del Estero"
-  ]
+  "a": "Santa Cruz"
  },
  "ig-alberdi.inmo-DgaaYRmDPMQ": {
-  "x": [
-   "San Cayetano",
-   "Río V"
-  ]
+  "a": "San Cayetano"
  },
  "ig-aimettainmobiliaria-DgaUs6KoHrx": {
   "p": "Villa Amalia"
  },
  "ig-rhnegociosinmobiliarios-DgZ_WIwpYNO": {
-  "x": [
-   "Chuña",
-   "Cotorra"
-  ]
+  "a": "Chuña, Toay"
  },
  "ig-gracielaperezinmobiliaria-DgYsFXjGBNL": {
   "a": "J. Ingenieros 958"
  },
  "ig-alberdi.inmo-DgXrS4zCdM-": {
-  "x": [
-   "Rivera",
-   "Rafael Soloa"
-  ]
+  "a": "Rivera, Toay"
  },
  "ig-agustinmoranbr-DgXioU0lc80": {
-  "x": [
-   "Pilcomayo",
-   "Posta Yatasto"
-  ]
+  "a": "Pilcomayo"
  },
  "ig-inmobiscayart-DgVbEKbRL3J": {
-  "x": [
-   "Argentino Valle",
-   "Constituyentes"
-  ]
+  "a": "Argentino Valle"
  },
  "ig-bonjourneginmobiliarios-DgNqGUIoAf0": {
   "a": "Centeno 237"
@@ -756,16 +738,10 @@
   "a": "Joaquín Ferro 896"
  },
  "ig-realenegociosinmobiliarios-Df2MkCnlS7i": {
-  "x": [
-   "Tordo",
-   "Benteveo"
-  ]
+  "a": "Tordo, Toay"
  },
  "ig-inmobiscayart-Df17MTWxUM5": {
-  "x": [
-   "Brown",
-   "Rivadavia"
-  ]
+  "a": "Brown, Toay"
  },
  "ig-inmobiliaria.cairnie-DfvXzWEFkB4": {
   "a": "Roque Sáenz Peña 786"
@@ -774,19 +750,13 @@
   "a": "13 de Caballería Oeste, Toay"
  },
  "ig-bonjourneginmobiliarios-Dfr_R5AoKud": {
-  "x": [
-   "San Martín",
-   "Urquiza"
-  ]
+  "a": "San Martín"
  },
  "ig-gallegocazauxnegocios-DflTfFDDOZH": {
   "p": "Lowo Che, Toay"
  },
  "ig-rhnegociosinmobiliarios-DfkxSs2j5Fg": {
-  "x": [
-   "San Luis",
-   "Libertad"
-  ]
+  "a": "San Luis, Toay"
  },
  "ig-inmobiliaria.robertoflores-DfUg6FNlk2_": {
   "p": "Barrio Malvinas Argentinas"
@@ -834,31 +804,19 @@
   "a": "Sergio López 1162"
  },
  "ig-agustinmoranbr-DgPupglFZmB": {
-  "x": [
-   "México",
-   "V. Lordi"
-  ]
+  "a": "México"
  },
  "ig-agustinmoranbr-DfkXtyeFtYI": {
-  "x": [
-   "Leguizamón",
-   "Civit"
-  ]
+  "a": "Leguizamón"
  },
  "ig-agustinmoranbr-DfXGJo9Foy4": {
-  "x": [
-   "Sarratea",
-   "México"
-  ]
+  "a": "Sarratea"
  },
  "ig-inmobiliaria.normavilla-Df4yrgOHK8H": {
   "a": "Juan Bautista Alberdi 2855"
  },
  "ig-inmobiliariapabloemilio.ventas-DgSsEgTxt__": {
-  "x": [
-   "Luther King",
-   "San Francisco de Asís"
-  ]
+  "a": "Luther King"
  },
  "ig-inmobiliaria.robertoflores-DgJA-j0hxyh": {
   "p": "Cuesta del Sur, Toay"
@@ -867,28 +825,19 @@
   "p": "Lowo Che, Toay"
  },
  "ig-inmobiliaria.robertoflores-Dfx9elAoSCE": {
-  "a": "Barrio 5000"
+  "p": "Barrio 5000"
  },
  "ig-cumobienesraices-DerHqvdoAGk": {
-  "x": [
-   "Zenón Mariani",
-   "Juana Azurduy"
-  ]
+  "a": "Zenón Mariani"
  },
  "ig-gracielaperezinmobiliaria-DhIqz69PEF4": {
-  "x": [
-   "Festa",
-   "Lebenshon"
-  ]
+  "a": "Festa"
  },
  "ig-gracielaperezinmobiliaria-DhB8bbumHdY": {
   "a": "Macachín 2233"
  },
  "ig-pampaurbana.lp-DgZ-KakEQ8N": {
-  "x": [
-   "J. D. Filiberto",
-   "Tito Fuertes"
-  ]
+  "a": "J. D. Filiberto"
  },
  "ig-perloinmobiliaria-DgufxXkTSfW": {
   "a": "Martineta 337, Toay"

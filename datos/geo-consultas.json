@@ -1,1 +1,551 @@
-{}
+{
+ "web-fernandezpropiedades-7952055-Casa-en-Venta-en-Villa-Elvina-Maestros-Pampeanos-al-": {
+  "a": "Maestros Pampeanos 600"
+ },
+ "web-fernandezpropiedades-14959226-Departamento-en-Venta-en-Santa-Rosa-Peñaloza-al-400": {
+  "a": "Peñaloza 400"
+ },
+ "web-fernandezpropiedades-8160024-Casa-en-Venta-en-Colonia-Escalante-Sur-D.-Gentili-al": {
+  "a": "D. Gentili 900"
+ },
+ "web-fernandezpropiedades-13969504-Casa-en-Venta-en-Centro-1-de-mayo--33": {
+  "a": "1 de mayo 33"
+ },
+ "web-fernandezpropiedades-13730196-Departamento-en-Venta-en-Butaló-1,-2,-3-Los-Chañare": {
+  "a": "Los Chañares 100"
+ },
+ "web-fernandezpropiedades-12431675-Departamento-en-Venta-en-Santa-Rosa-25-De-Mayo-al-3": {
+  "a": "25 De Mayo 300"
+ },
+ "web-fernandezpropiedades-8609894-Terreno-en-Venta-en-Santa-Rosa-Ameghino--al-1400": {
+  "a": "Ameghino 1400"
+ },
+ "web-fernandezpropiedades-8080121-Departamento-en-Venta-en-Villa-Alonso-Norte-y-Centro": {
+  "a": "Av Circunvalacion 100"
+ },
+ "web-fernandezpropiedades-7571674-Casa-en-Venta-en-Santa-Rosa-Av.-Perón-al-2800": {
+  "a": "Av. Perón 2800"
+ },
+ "web-fernandezpropiedades-8405936-Departamento-en-Venta-en-Santa-Rosa-Villegas-al-200": {
+  "a": "Villegas 200"
+ },
+ "web-fernandezpropiedades-7571645-Terreno-en-Venta-en-Santa-Rosa-Tulipanes-al-100": {
+  "a": "Tulipanes 100"
+ },
+ "web-fernandezpropiedades-8023039-Casa-en-Venta-en-Barrio-Villa-Santillán-Edison--al-1": {
+  "a": "Edison 1500"
+ },
+ "web-fernandezpropiedades-6481741-Casa-en-Venta-en-Centro-Garibaldi-62": {
+  "a": "Garibaldi 62"
+ },
+ "web-fernandezpropiedades-7348776-Casa-en-Venta-en-Santa-Rosa-Lisandro-de-la-Torre-al-": {
+  "a": "Lisandro de la Torre 600"
+ },
+ "web-fernandezpropiedades-6508412-Terreno-en-Venta-en-Los-Hornos-Datri-al-1500": {
+  "a": "Datri 1500"
+ },
+ "web-daianareinhard_ni-7841248-Casa-en-Venta-en-Villa-Amalia-Maestros-Pampeanos-al-": {
+  "a": "Maestros Pampeanos 700"
+ },
+ "web-daianareinhard_ni-7834449-Casa-en-Venta-en-Bella-Vista-Marquez-al-1000": {
+  "a": "Marquez 1000"
+ },
+ "web-daianareinhard_ni-7626452-Casa-en-Venta-en-Santa-Rosa-La-Rioja-al-400": {
+  "a": "La Rioja 400"
+ },
+ "web-yoffe_propiedades-7262688-Terreno-en-Venta-en-Toay-Venta-Terreno-Calle-Belgran": {
+  "a": "Belgrano 831, Toay"
+ },
+ "web-yoffe_propiedades-7679405-Departamento-en-Venta-en-Centro-25-de-Mayo--al-300--": {
+  "a": "25 de Mayo 300"
+ },
+ "web-yoffe_propiedades-7664241-Departamento-en-Venta-en-Santa-Rosa-Coronel-Gil-al-2": {
+  "a": "Coronel Gil 200"
+ },
+ "web-yoffe_propiedades-6754379-Terreno-en-Venta-en-Santa-Rosa-Robotti-Casi-Uruguay": {
+  "a": "calles Felice y a 30"
+ },
+ "web-yoffe_propiedades-5266861-Terreno-en-Venta-en-Santa-Rosa-Plumerillo,-Paul-Harr": {
+  "a": "s10.000 y saldo hasta 48"
+ },
+ "web-yoffe_propiedades-6647904-Terreno-en-Venta-en-Santa-Rosa-Corona-Martinez--al-2": {
+  "a": "Corona Martinez 200"
+ },
+ "web-yoffe_propiedades-7864485-Terreno-en-Venta-en-Toay-Independencia--al-1100": {
+  "a": "Independencia 1100, Toay"
+ },
+ "web-yoffe_propiedades-9876015-Terreno-en-Venta-en-Santa-Rosa-Fernandez-Mendía": {
+  "a": "Parcela 17"
+ },
+ "web-dominguezdai-10327608-Terreno-en-Venta-en-Toay-Loteo-La-33,-Cabildo-entre": {
+  "a": "La 33, Toay"
+ },
+ "web-dominguezdai-14348217-Casa-en-Venta-en-Santa-Rosa-Jose-Ingenieros-524": {
+  "a": "Jose Ingenieros 524"
+ },
+ "web-dominguezdai-14341283-Casa-en-Venta-en-Santa-Rosa-Savioli-2140": {
+  "a": "Savioli 2140"
+ },
+ "web-inmobiliaria.robertoflores-10590106": {
+  "a": "Edmundo Ribero 1968"
+ },
+ "web-inmobiliaria.robertoflores-10472138": {
+  "a": "Av. 13 de Caballeria Oeste y 25, Toay"
+ },
+ "web-inmobiliaria.robertoflores-10450004": {
+  "a": "Alelíes 912"
+ },
+ "web-inmobiliaria.robertoflores-10316011": {
+  "a": "Alberdi 2024"
+ },
+ "web-inmobiliaria.robertoflores-10088058": {
+  "a": "Avda San Martin 718, Toay"
+ },
+ "web-inmobiliaria.robertoflores-5989510": {
+  "a": "Larrea 435"
+ },
+ "web-inmobiliaria.robertoflores-5368142": {
+  "a": "Avda San Martin 718"
+ },
+ "web-moranvillabr-casa-en-venta-pedro-pico-1885": {
+  "a": "PEDRO PICO 1885"
+ },
+ "web-moranvillabr-departamento-de-categoria-en-venta-edificio-caraman-ii": {
+  "a": "Villegas 36"
+ },
+ "web-moranvillabr-caraman-ii-villegas-36-entre-alsina-y-sarmiento-7-piso-a": {
+  "a": "Villegas 36"
+ },
+ "web-moranvillabr-terreno-en-venta-altos-del-faro": {
+  "a": "Falucho 717"
+ },
+ "web-moranvillabr-sarmiento-428-%c2%b7-edificio-caraman-iii-%c2%b7-5-piso-dto-": {
+  "a": "Sarmiento 428"
+ },
+ "web-moranvillabr-paul-harris-701-planta-baja-depto-9-santa-rosa-la-pampa": {
+  "a": "Paul Harris 701"
+ },
+ "web-moranvillabr-casa-departamento-en-venta-jose-luro-1559-santa-rosa": {
+  "a": "JOSÉ LURO 1559"
+ },
+ "web-moranvillabr-falucho-717-entre-av-uruguay-y-don-bosco": {
+  "a": "Falucho 717"
+ },
+ "web-moranvillabr-antartida-argentina-370-entre-gobernador-duval-y-catamarca": {
+  "a": "Antártida Argentina 370"
+ },
+ "web-moranvillabr-departamento-en-venta-calle-gonzalez-683%f0%9f%93%8d-entre-d": {
+  "a": "GONZÁLEZ 683"
+ },
+ "web-moranvillabr-melvin-jones-2827-entre-montaldo-y-valerga": {
+  "a": "Melvin Jones 2827"
+ },
+ "web-moranvillabr-moreno-a-metros-de-av-13-de-caballeria-asfalto": {
+  "a": "metros de Av. 13"
+ },
+ "web-moranvillabr-almirante-brown-140-3-b-santa-rosa-la-pampa": {
+  "a": "Almirante Brown 140"
+ },
+ "web-moranvillabr-churrinche-entre-cardenal-amarillo-y-misto": {
+  "a": "WhatsApp 7 8 9 10"
+ },
+ "web-moranvillabr-plumerillo-156": {
+  "a": "Plumerillo 156"
+ },
+ "web-moranvillabr-2-terrenos-en-venta-la-cuesta-del-sur": {
+  "a": "Villa Bienes Raíces 9 10, Toay"
+ },
+ "web-moranvillabr-soloa-entre-catamarca-y-jujuy-en-una-zona-de-expansion-con-g": {
+  "a": "Morán Villa Bienes Raíces 10, Toay"
+ },
+ "web-moranvillabr-villegas-36-entre-alsina-y-sarmiento-5-piso-a": {
+  "a": "Villegas 36"
+ },
+ "web-moranvillabr-avenida-san-martin-entre-25-de-mayo-y-coronel-gil": {
+  "a": "Avenida San Martín 185"
+ },
+ "web-moranvillabr-avenida-pedro-luro-2468-esquina-borrego": {
+  "a": "Avenida Pedro Luro 2468"
+ },
+ "web-moranvillabr-la-cuesta-del-sur-en-esquina": {
+  "a": "Morán Villa Bienes Raíces 13, Toay"
+ },
+ "web-rhnegociosinmobiliarios-casa-en-venta-a-estrenar-en-toay-en-calle-uspallata-no-357-e": {
+  "a": "Uspallata 357, Toay"
+ },
+ "web-rhnegociosinmobiliarios-casa-en-venta-en-toay-en-calle-catamarca-no-1018-entre-uspal": {
+  "a": "Catamarca 1018, Toay"
+ },
+ "web-inmobiliaria.cairnie-casa-roque-saenz-pena-n-786-santa-rosa-la-pampa": {
+  "a": "Roque Saenz Peña 786"
+ },
+ "web-inmobiliaria.cairnie-casa-maestros-pampeanos-n-421-santa-rosa-la-pampa": {
+  "a": "Maestros Pampeanos 421"
+ },
+ "web-inmobiliaria.cairnie-casa-barrio-villa-amalia-santa-rosa-la-pampa": {
+  "a": "Gral. Manuel Savio 1037"
+ },
+ "web-inmobiliaria.cairnie-casa-constituyentes-n-1130-santa-rosa-la-pampa": {
+  "a": "Constituyentes 1130"
+ },
+ "web-inmobiliaria.cairnie-departamentos-h-lagos-344-santa-rosa-la-pampa": {
+  "a": "H. Lagos 344"
+ },
+ "web-inmobiliaria.cairnie-casa-namuncura-495-santa-rosa-la-pampa": {
+  "a": "Namuncura 495"
+ },
+ "web-alberdi.inmo-departamento-en-venta-san-luis-al-800": {
+  "a": "SAN LUIS 800"
+ },
+ "web-alberdi.inmo-departamento-en-av-uruguay-660": {
+  "a": "AV URUGUAY 660"
+ },
+ "web-alberdi.inmo-casa-en-alamos-de-primavera-655": {
+  "a": "Álamos de Primavera 655"
+ },
+ "web-alberdi.inmo-casa-en-venta-en-dante-alighieri-1144": {
+  "a": "Dante Alighieri 1144"
+ },
+ "web-ascheribienesraices-departamento-en-calle-sarachaga-369": {
+  "a": "Sarachaga 369"
+ },
+ "web-ascheribienesraices-departamento-en-calle-las-dunas-36": {
+  "a": "Las Dunas 36"
+ },
+ "web-ascheribienesraices-casa-en-calle-sansinanea": {
+  "a": "Sansinanea 1648"
+ },
+ "web-ascheribienesraices-monoambientes-en-av-palacios": {
+  "a": "Av. Palacios 765"
+ },
+ "web-ascheribienesraices-casa-en-calle-asamblea-j-schmit": {
+  "a": "Asamblea 408"
+ },
+ "web-ascheribienesraices-terreno-en-calle-duval-1065": {
+  "a": "Duval 1065"
+ },
+ "web-ascheribienesraices-departamentos-en-av-palacios": {
+  "a": "Av. Palacios 765"
+ },
+ "web-ascheribienesraices-departamento-en-calle-urquiza-417": {
+  "a": "Urquiza 417"
+ },
+ "web-ascheribienesraices-departamento-en-calle-rivadavia-335-3": {
+  "a": "Rivadavia 335"
+ },
+ "web-ascheribienesraices-casa-en-calle-berutti": {
+  "a": "Berutti 178, Toay"
+ },
+ "web-ascheribienesraices-departamento-en-calle-rivadavia-335-2": {
+  "a": "Rivadavia 335"
+ },
+ "web-ascheribienesraices-casa-en-bella-vista": {
+  "a": "Paul Harris 458"
+ },
+ "web-ascheribienesraices-terreno-en-calle-martin-pescador-287": {
+  "a": "Martin Pescador 287"
+ },
+ "web-ascheribienesraices-casa-en-calle-constituyentes-1130": {
+  "a": "Constituyentes 1130"
+ },
+ "web-ascheribienesraices-departamento-en-calle-lagos-356": {
+  "a": "Lagos 356"
+ },
+ "web-ascheribienesraices-departamento-en-calle-santiago-alvarez-2074": {
+  "a": "Santiago Álvarez 2074"
+ },
+ "web-ascheribienesraices-departamentos-en-calle-olascoaga-356": {
+  "a": "Olascoaga 356"
+ },
+ "web-ascheribienesraices-departamentos-en-calle-vuelta-de-obligados-1688": {
+  "a": "Vuelta de Obligados 1688"
+ },
+ "web-ascheribienesraices-casa-en-calle-general-acha-26": {
+  "a": "General Acha 26"
+ },
+ "web-ascheribienesraices-terreno-en-calle-torroba": {
+  "a": "Torroba 500"
+ },
+ "web-ascheribienesraices-departamento-en-calle-ferreyra-norte-547": {
+  "a": "Ferreyra Norte 547"
+ },
+ "web-ascheribienesraices-casa-en-calle-general-roca-468": {
+  "a": "General Roca 468"
+ },
+ "web-ascheribienesraices-duplex-en-calle-ohiggins-410": {
+  "a": "Higgins 410, Toay"
+ },
+ "web-ascheribienesraices-salones-departamentos-en-calle-leguizamon-1520": {
+  "a": "Leguizamón 1520"
+ },
+ "web-ascheribienesraices-casa-en-calle-salta-292": {
+  "a": "Salta 292"
+ },
+ "web-ascheribienesraices-casa-en-calle-juan-xxiii-1546": {
+  "a": "Juan XXIII 1546"
+ },
+ "web-ascheribienesraices-terreno-en-calle-alelies-912": {
+  "a": "Alelíes 912"
+ },
+ "web-ascheribienesraices-departamento-en-calle-jose-luro-576": {
+  "a": "José Luro 576"
+ },
+ "web-ascheribienesraices-departamento-en-av-ameghino-1465": {
+  "a": "Av. Ameghino 1465"
+ },
+ "web-ascheribienesraices-venta-hermoso-dto-y-super-amplio": {
+  "a": "Alem 354"
+ },
+ "web-inmobiliaria.normavilla-casa-nuevo-origen-llave-en-mano": {
+  "a": "MANO enero 12"
+ },
+ "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios-2": {
+  "a": "BA... septiembre 30"
+ },
+ "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios": {
+  "a": "BA... septiembre 30"
+ },
+ "web-inmobiliaria.normavilla-terreno-en-venta-medidas-225x50-lowo-che": {
+  "a": "LOWO CH... septiembre 30, Toay"
+ },
+ "web-inmobiliaria.normavilla-departamento-en-venta-1-dormitorio": {
+  "a": "septiembre 15"
+ },
+ "web-inmobiliaria.normavilla-casa-mas-2-locales-comerciales-en-venta": {
+  "a": "septiembre 15"
+ },
+ "web-pellegrinobienesraices-villegas-260-dpto-credil-centro": {
+  "a": "VILLEGAS 260"
+ },
+ "web-pellegrinobienesraices-de-ibarbourou-n-85-b-butalo-iii": {
+  "a": "De Ibarbourou 85"
+ },
+ "web-pellegrinobienesraices-leandro-n-alem-171-1e-centro": {
+  "a": "LEANDRO N. ALEM 171"
+ },
+ "web-pellegrinobienesraices-tomas-mason-al-700-villa-del-busto": {
+  "a": "TOMAS MASON 700"
+ },
+ "web-pellegrinobienesraices-formosa-743-villa-del-busto": {
+  "a": "FORMOSA 743"
+ },
+ "web-pellegrinobienesraices-lisandro-de-la-torre-530-centro": {
+  "a": "LISANDRO DE LA TORRE 530"
+ },
+ "web-pellegrinobienesraices-9-de-julio-735-centro": {
+  "a": "9 de JULIO 735"
+ },
+ "web-pellegrinobienesraices-avda-edison-al-800-ntra-sra-de-lujan": {
+  "a": "AVDA EDISON 800"
+ },
+ "web-pellegrinobienesraices-lote-sobre-calle-jv-gonzalez-centro": {
+  "a": "Gonzalez J. V 270"
+ },
+ "web-pellegrinobienesraices-bolivar-451-villa-elvina": {
+  "a": "BOLIVAR 451"
+ },
+ "web-pellegrinobienesraices-avda-santiago-marzo-sur-nro-96-barrio-jardin": {
+  "a": "Avda Santiago Marzo SUR 96"
+ },
+ "web-pellegrinobienesraices-avda-luro-265-villa-alonso": {
+  "a": "AVDA LURO 265"
+ },
+ "web-pellegrinobienesraices-loteo-en-lowo-che-siete-colores-pato-colorado-chingolo-misto": {
+  "a": "Telén 4699, Toay"
+ },
+ "web-pellegrinobienesraices-terreno-2-de-abril-y-aconcagua-frente-al-nuevo-hospital": {
+  "a": "Aconcagua 798"
+ },
+ "web-pellegrinobienesraices-polo-productivo-585-loteo-industrial-sobre-r5": {
+  "a": "POLO PRODUCTIVO 585"
+ },
+ "web-pellegrinobienesraices-lote-en-villa-angela": {
+  "a": "gmail.com Av. España 285, Toay"
+ },
+ "web-pellegrinobienesraices-loteo-amanecer-toay": {
+  "a": "Cabildo 1001, Toay"
+ },
+ "web-pellegrinobienesraices-loteo-cuesta-la-malvina-colonos-pampeanos": {
+  "a": "gmail.com Av. España 285"
+ },
+ "web-francofiordapropiedades-14553867-Casa-en-Venta-en-Santa-Rosa-Congreso--entre-J.Scmid": {
+  "a": "Congreso 386"
+ },
+ "web-francofiordapropiedades-14547657-Terreno-en-Venta-en-Toay-España-entre-Belgrano-y-Mo": {
+  "a": "Medidas 10, Toay"
+ },
+ "web-francofiordapropiedades-8638078-Casa-en-Venta-en-Santa-Rosa-Catulo-Castillo--al-600": {
+  "a": "Catulo Castillo 600"
+ },
+ "web-francofiordapropiedades-9585683-Casa-en-Venta-en-Santa-Rosa-Rio-Negro--al-100": {
+  "a": "Rio Negro 100"
+ },
+ "web-francofiordapropiedades-9572757-Terreno-en-Venta-en-Santa-Rosa-F.-Gomez-Miranda-&amp": {
+  "a": "dos canchas de Futbol 11"
+ },
+ "web-francofiordapropiedades-7068755-Terreno-en-Venta-en-Toay-Av-13-de-Caballería-Oeste-y": {
+  "a": "Av 13 de Caballería Oeste y Av. 13, Toay"
+ },
+ "web-francofiordapropiedades-8638032-Casa-en-Venta-en-Centro-Pampa--al-700": {
+  "a": "Pampa 700"
+ },
+ "web-francofiordapropiedades-8047227-Casa-en-Venta-en-Santa-Rosa-Pavon--al-700": {
+  "a": "Pavon 700"
+ },
+ "web-masinmobiliaria-246380-delfin-767": {
+  "a": "delfin 767, Toay"
+ },
+ "web-masinmobiliaria-243191-lisandro-de-la-torre-46": {
+  "a": "lisandro de la torre 46"
+ },
+ "web-masinmobiliaria-242709-benteveo-5412-lowo-che": {
+  "a": "benteveo 5412, Toay"
+ },
+ "web-masinmobiliaria-244754-dean-funes-675-santa-rosa": {
+  "a": "dean funes 675"
+ },
+ "web-masinmobiliaria-242388-avenida-de-circunvalacion-13-de-caballeria-oeste": {
+  "a": "avenida de circunvalacion 13, Toay"
+ },
+ "web-masinmobiliaria-244934-corbatita-335": {
+  "a": "corbatita 335, Toay"
+ },
+ "web-pampaurbana-juan-xxiii-1446": {
+  "a": "juan xxiii 1446"
+ },
+ "web-pampaurbana-emilio-mitre-328": {
+  "a": "emilio mitre 328"
+ },
+ "web-pampaurbana-giachino-2957": {
+  "a": "giachino 2957"
+ },
+ "web-pampaurbana-sargento-cabral-615": {
+  "a": "sargento cabral 615"
+ },
+ "web-pampaurbana-punta-mogotes-1674": {
+  "a": "punta mogotes 1674"
+ },
+ "web-pampaurbana-francia-2521": {
+  "a": "francia 2521"
+ },
+ "web-pampaurbana-urquiza-417": {
+  "a": "urquiza 417"
+ },
+ "web-pampaurbana-valerga-1835": {
+  "a": "valerga 1835"
+ },
+ "web-pampaurbana-jujuy-944": {
+  "a": "jujuy 944"
+ },
+ "web-pampaurbana-dante-alighieri-1044": {
+  "a": "dante alighieri 1044"
+ },
+ "web-pampaurbana-lope-de-vega-845": {
+  "a": "lope de vega 845"
+ },
+ "web-pampaurbana-rubio-n231": {
+  "a": "Rubio 231"
+ },
+ "web-pampaurbana-venta-av-peron-n4225": {
+  "a": "AV. PERÓN 4225"
+ },
+ "web-pampaurbana-venta-forchieri-n1149": {
+  "a": "Forchieri 1139"
+ },
+ "web-pampaurbana-ferreyra-norte-531": {
+  "a": "ferreyra norte 531"
+ },
+ "web-pampaurbana-paloma-torcaza-n513": {
+  "a": "Paloma Torcaza 513, Toay"
+ },
+ "web-pampaurbana-olascoaga-no356-edificio-magdalena-iii-departamento-a-estren": {
+  "a": "Olascoaga 356"
+ },
+ "web-pampaurbana-olascoaga-no356-departamento-a-estrenar-2-dormitorios": {
+  "a": "Olascoaga 356"
+ },
+ "web-pampaurbana-venta-quincho-a-estrenar": {
+  "a": "F. Mena 757"
+ },
+ "web-pampaurbana-escalante-no875": {
+  "a": "Escalante 875"
+ },
+ "web-pampaurbana-avellaneda-no218": {
+  "a": "Avellaneda 218"
+ },
+ "web-pampaurbana-san-martin-oeste-no886": {
+  "a": "Av. San Martín Oeste 886"
+ },
+ "web-pampaurbana-roque-saenz-pena-no319": {
+  "a": "Roque Sáenz Peña 319, Toay"
+ },
+ "web-pampaurbana-maipu-n1140": {
+  "a": "MAIPÚ 1140"
+ },
+ "web-pampaurbana-saavedra-n532": {
+  "a": "SAAVEDRA 532"
+ },
+ "web-pampaurbana-pje-el-alpataco-no155": {
+  "a": "PJE EL ALPATACO 155"
+ },
+ "web-pampaurbana-falucho": {
+  "a": "La 33, Toay"
+ },
+ "web-pampaurbana-falucho-entre-av-13-de-caballeria": {
+  "a": "av 13, Toay"
+ },
+ "web-pampaurbana-casa-e-v-alonso-n1148": {
+  "a": "E. V. ALONSO 1148"
+ },
+ "web-pampaurbana-av-ameghino-1465": {
+  "a": "av ameghino 1465"
+ },
+ "web-pampaurbana-san-pablo-186": {
+  "a": "san pablo 186"
+ },
+ "web-franconegociosinmobiliarios-terrenos-en-toscano-sur-al-600": {
+  "a": "toscano sur 600"
+ },
+ "web-franconegociosinmobiliarios-casa-s-centeno-n-755": {
+  "a": "casa s centeno n 755"
+ },
+ "web-pampaurbana-roque-saenz-pena-941": {
+  "a": "Roque Saenz Peña 941"
+ },
+ "web-pampaurbana-urquiza-n417-edificio-gemellius": {
+  "a": "Urquiza 417"
+ },
+ "web-pampaurbana-j-newbery-no147": {
+  "a": "J. NEWBERY 147"
+ },
+ "web-pampaurbana-roque-saenz-pena-n-o1400": {
+  "a": "ROQUE SÁENZ PEÑA 1400"
+ },
+ "web-pampaurbana-lisandro-de-la-torre-n46": {
+  "a": "LISANDRO DE LA TORRE 46"
+ },
+ "web-pampaurbana-argentino-valle-n756": {
+  "a": "ARGENTINO VALLE 756"
+ },
+ "web-pampaurbana-argentino-valle-756-3": {
+  "a": "ARGENTINO VALLE 756"
+ },
+ "web-pampaurbana-santiago-alvarez-2074": {
+  "a": "SANTIAGO ALVAREZ 2074"
+ },
+ "web-perloinmobiliaria-56": {
+  "a": "Plan 3000"
+ },
+ "web-perloinmobiliaria-10": {
+  "a": "el mercado inmobiliario desde 2023, Toay"
+ },
+ "web-moranvillabr-savioli-entre-apostol-juan-y-calo-santa-rosa": {
+  "a": "Villegas 36"
+ },
+ "web-moranvillabr-hotel-en-venta-cuprum-santa-rosa": {
+  "a": "Cuartos de baño 43"
+ },
+ "web-pampaurbana-ayala-327": {
+  "a": "AYALA 327"
+ }
+}

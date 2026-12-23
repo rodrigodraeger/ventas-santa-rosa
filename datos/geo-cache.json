@@ -1,1 +1,950 @@
-{}
+{
+ "{\"a\":\"Maestros Pampeanos 600\"}": {
+  "lat": -36.6233003,
+  "lon": -64.274052,
+  "tipo": "place",
+  "nombre": "600, Maestros Pampeanos, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Peñaloza 400\"}": {
+  "lat": -36.6244421,
+  "lon": -64.2777646,
+  "tipo": "place",
+  "nombre": "400, Vicente Peñaloza, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"D. Gentili 900\"}": {
+  "lat": -36.6388207,
+  "lon": -64.2636817,
+  "tipo": "residential",
+  "nombre": "Domingo Gentili, Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"1 de mayo 33\"}": {
+  "lat": -36.6156614,
+  "lon": -64.300143,
+  "tipo": "tertiary",
+  "nombre": "1 de Mayo, Almafuerte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Los Chañares 100\"}": {
+  "lat": -36.6327525,
+  "lon": -64.3053525,
+  "tipo": "pedestrian",
+  "nombre": "Pasaje Los Chañares, Butaló I, Butaló, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"25 De Mayo 300\"}": {
+  "lat": -36.6182798,
+  "lon": -64.2885692,
+  "tipo": "residential",
+  "nombre": "25 de Mayo, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Ameghino 1400\"}": {
+  "lat": -36.6295426,
+  "lon": -64.292899,
+  "tipo": "secondary",
+  "nombre": "Avenida Ameghino, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Av Circunvalacion 100\"}": {
+  "lat": -36.6314047,
+  "lon": -64.3018962,
+  "tipo": "primary",
+  "nombre": "Avenida Circunvalación Santiago Marzo, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Av. Perón 2800\"}": {
+  "lat": -36.637523,
+  "lon": -64.3190406,
+  "tipo": "place",
+  "nombre": "2800, Avenida Juan Domingo Perón, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Villegas 200\"}": {
+  "lat": -36.6188031,
+  "lon": -64.2950589,
+  "tipo": "residential",
+  "nombre": "Villegas, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Tulipanes 100\"}": {
+  "lat": -36.6266399,
+  "lon": -64.3204191,
+  "tipo": "residential",
+  "nombre": "Tulipanes, Villa Las Camelias, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Edison 1500\"}": {
+  "lat": -36.6330392,
+  "lon": -64.2841706,
+  "tipo": "place",
+  "nombre": "1500, Boulevard Tomás Edison, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Garibaldi 62\"}": {
+  "lat": -36.617323,
+  "lon": -64.2847972,
+  "tipo": "place",
+  "nombre": "62, Garibaldi, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Lisandro de la Torre 600\"}": {
+  "lat": -36.6221057,
+  "lon": -64.2835873,
+  "tipo": "place",
+  "nombre": "600, Lisandro de la Torre, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Datri 1500\"}": null,
+ "{\"a\":\"Maestros Pampeanos 700\"}": {
+  "lat": -36.6232976,
+  "lon": -64.2724045,
+  "tipo": "place",
+  "nombre": "700, Maestros Pampeanos, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Marquez 1000\"}": {
+  "lat": -36.6273629,
+  "lon": -64.2778965,
+  "tipo": "place",
+  "nombre": "1000, F. Márquez, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"La Rioja 400\"}": {
+  "lat": -36.6130844,
+  "lon": -64.291071,
+  "tipo": "place",
+  "nombre": "400, La Rioja, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Belgrano 831, Toay\"}": {
+  "lat": -36.674278,
+  "lon": -64.3877031,
+  "tipo": "residential",
+  "nombre": "Belgrano, Don Bosco, San Cayetano, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"25 de Mayo 300\"}": {
+  "lat": -36.6182798,
+  "lon": -64.2885692,
+  "tipo": "residential",
+  "nombre": "25 de Mayo, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Coronel Gil 200\"}": {
+  "lat": -36.6220289,
+  "lon": -64.2899003,
+  "tipo": "tertiary",
+  "nombre": "Coronel Gil, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"calles Felice y a 30\"}": null,
+ "{\"a\":\"s10.000 y saldo hasta 48\"}": null,
+ "{\"a\":\"Corona Martinez 200\"}": {
+  "lat": -36.6421578,
+  "lon": -64.2795222,
+  "tipo": "place",
+  "nombre": "200, Corona Martínez, Atuel, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Independencia 1100, Toay\"}": {
+  "lat": -36.6750608,
+  "lon": -64.3746865,
+  "tipo": "place",
+  "nombre": "1100, Independencia, Centro, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Parcela 17\"}": {
+  "lat": -36.6203503,
+  "lon": -64.2905765,
+  "tipo": "city",
+  "nombre": "Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"La 33, Toay\"}": {
+  "lat": -36.6563118,
+  "lon": -64.3721723,
+  "tipo": "suburb",
+  "nombre": "La Macarena, Toay, Municipio de Toay, Departamento Toay, La Pampa, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Jose Ingenieros 524\"}": {
+  "lat": -36.6272612,
+  "lon": -64.295238,
+  "tipo": "place",
+  "nombre": "524, José Ingenieros, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Savioli 2140\"}": {
+  "lat": -36.6381197,
+  "lon": -64.2734769,
+  "tipo": "place",
+  "nombre": "2140, Juan Savioli, Colonia Escalante, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Edmundo Ribero 1968\"}": null,
+ "{\"a\":\"Av. 13 de Caballeria Oeste y 25, Toay\"}": null,
+ "{\"a\":\"Alelíes 912\"}": {
+  "lat": -36.6292858,
+  "lon": -64.3188533,
+  "tipo": "residential",
+  "nombre": "Alelíes, Villa Las Camelias, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Alberdi 2024\"}": {
+  "lat": -36.6422108,
+  "lon": -64.3067647,
+  "tipo": "residential",
+  "nombre": "Juan Bautista Alberdi, Nueva Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Avda San Martin 718, Toay\"}": {
+  "lat": -36.671964,
+  "lon": -64.3811044,
+  "tipo": "place",
+  "nombre": "718, Avenida 9 de Julio, Caldén, Aguas Buenas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Larrea 435\"}": {
+  "lat": -36.6154327,
+  "lon": -64.273067,
+  "tipo": "residential",
+  "nombre": "Larrea, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Avda San Martin 718\"}": {
+  "lat": -36.621055,
+  "lon": -64.2819155,
+  "tipo": "place",
+  "nombre": "718, Avenida San Martín, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"PEDRO PICO 1885\"}": {
+  "lat": -36.6423436,
+  "lon": -64.2874542,
+  "tipo": "place",
+  "nombre": "1885, Doctor Pedro Pico, Fonavi 25, Fonavi & Pampa, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Villegas 36\"}": {
+  "lat": -36.6171405,
+  "lon": -64.2951327,
+  "tipo": "place",
+  "nombre": "36, Villegas, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Falucho 717\"}": {
+  "lat": -36.624366,
+  "lon": -64.3028468,
+  "tipo": "place",
+  "nombre": "717, Falucho, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Sarmiento 428\"}": {
+  "lat": -36.617749,
+  "lon": -64.2967977,
+  "tipo": "place",
+  "nombre": "428, Sarmiento, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Paul Harris 701\"}": {
+  "lat": -36.6284082,
+  "lon": -64.2733869,
+  "tipo": "place",
+  "nombre": "701, Paul Harris, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"JOSÉ LURO 1559\"}": {
+  "lat": -36.6388351,
+  "lon": -64.2895233,
+  "tipo": "place",
+  "nombre": "1559, José Luro, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Antártida Argentina 370\"}": {
+  "lat": -36.6134978,
+  "lon": -64.2962589,
+  "tipo": "place",
+  "nombre": "370, Antártida Argentina, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"GONZÁLEZ 683\"}": {
+  "lat": -36.623869,
+  "lon": -64.2963862,
+  "tipo": "place",
+  "nombre": "683, Joaquín González, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Melvin Jones 2827\"}": {
+  "lat": -36.5852379,
+  "lon": -64.2855862,
+  "tipo": "residential",
+  "nombre": "Melvin Jones, Malvinas Argentinas, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"metros de Av. 13\"}": null,
+ "{\"a\":\"Almirante Brown 140\"}": {
+  "lat": -36.6095821,
+  "lon": -64.2872332,
+  "tipo": "secondary",
+  "nombre": "Almirante Brown, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"WhatsApp 7 8 9 10\"}": null,
+ "{\"a\":\"Plumerillo 156\"}": {
+  "lat": -36.6274492,
+  "lon": -64.2795876,
+  "tipo": "place",
+  "nombre": "156, Plumerillo, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Villa Bienes Raíces 9 10, Toay\"}": null,
+ "{\"a\":\"Morán Villa Bienes Raíces 10, Toay\"}": null,
+ "{\"a\":\"Avenida San Martín 185\"}": {
+  "lat": -36.6207611,
+  "lon": -64.2889373,
+  "tipo": "building",
+  "nombre": "185, Avenida San Martín, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avenida Pedro Luro 2468\"}": {
+  "lat": -36.6364305,
+  "lon": -64.2822171,
+  "tipo": "primary",
+  "nombre": "Avenida Pedro Luro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Morán Villa Bienes Raíces 13, Toay\"}": null,
+ "{\"a\":\"Uspallata 357, Toay\"}": {
+  "lat": -36.6626704,
+  "lon": -64.3747274,
+  "tipo": "residential",
+  "nombre": "Uspallata, Cortaderas, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Catamarca 1018, Toay\"}": {
+  "lat": -36.6626865,
+  "lon": -64.3751706,
+  "tipo": "place",
+  "nombre": "1018, Catamarca, Cortaderas II, Cortaderas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Roque Saenz Peña 786\"}": {
+  "lat": -36.627316,
+  "lon": -64.2870683,
+  "tipo": "residential",
+  "nombre": "Roque Sáenz Peña, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Maestros Pampeanos 421\"}": {
+  "lat": -36.6232628,
+  "lon": -64.2765798,
+  "tipo": "place",
+  "nombre": "421, Maestros Pampeanos, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Gral. Manuel Savio 1037\"}": null,
+ "{\"a\":\"Constituyentes 1130\"}": {
+  "lat": -36.6287064,
+  "lon": -64.2755617,
+  "tipo": "place",
+  "nombre": "1130, Constituyentes, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"H. Lagos 344\"}": {
+  "lat": -36.6257302,
+  "lon": -64.2908549,
+  "tipo": "residential",
+  "nombre": "Lagos García, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Namuncura 495\"}": {
+  "lat": -36.6254075,
+  "lon": -64.2792513,
+  "tipo": "place",
+  "nombre": "495, Ceferino Namuncurá, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"SAN LUIS 800\"}": {
+  "lat": -36.6364041,
+  "lon": -64.3016653,
+  "tipo": "place",
+  "nombre": "800, San Luis, CEC, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"AV URUGUAY 660\"}": {
+  "lat": -36.625128,
+  "lon": -64.2997847,
+  "tipo": "place",
+  "nombre": "660, Avenida Uruguay, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Álamos de Primavera 655\"}": {
+  "lat": -36.6392927,
+  "lon": -64.3296526,
+  "tipo": "living_street",
+  "nombre": "Álamos de Primavera, Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Dante Alighieri 1144\"}": {
+  "lat": -36.6280552,
+  "lon": -64.2845003,
+  "tipo": "place",
+  "nombre": "1144, Dante Alighieri, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Sarachaga 369\"}": null,
+ "{\"a\":\"Las Dunas 36\"}": null,
+ "{\"a\":\"Sansinanea 1648\"}": {
+  "lat": -36.6452251,
+  "lon": -64.2746279,
+  "tipo": "residential",
+  "nombre": "Ambrosio Sansinanea, Los Fresnos, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Av. Palacios 765\"}": {
+  "lat": -36.6255415,
+  "lon": -64.2708535,
+  "tipo": "place",
+  "nombre": "765, Avenida Doctor Palacios, Villa Navarro Sarmiento, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Asamblea 408\"}": {
+  "lat": -36.6277832,
+  "lon": -64.2765473,
+  "tipo": "place",
+  "nombre": "408, Asamblea, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Duval 1065\"}": {
+  "lat": -36.613172,
+  "lon": -64.2958338,
+  "tipo": "place",
+  "nombre": "1065, Gobernador Duval, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Urquiza 417\"}": {
+  "lat": -36.6212446,
+  "lon": -64.2820881,
+  "tipo": "place",
+  "nombre": "417, Urquiza, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Rivadavia 335\"}": {
+  "lat": -36.6201563,
+  "lon": -64.2871044,
+  "tipo": "building",
+  "nombre": "335, Rivadavia, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Berutti 178, Toay\"}": null,
+ "{\"a\":\"Paul Harris 458\"}": {
+  "lat": -36.6284032,
+  "lon": -64.2760927,
+  "tipo": "place",
+  "nombre": "458, Paul Harris, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Martin Pescador 287\"}": null,
+ "{\"a\":\"Lagos 356\"}": {
+  "lat": -36.6188769,
+  "lon": -64.2866191,
+  "tipo": "place",
+  "nombre": "356, Hilario Lagos, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Santiago Álvarez 2074\"}": {
+  "lat": -36.6455992,
+  "lon": -64.2866814,
+  "tipo": "residential",
+  "nombre": "Santiago Álvarez, Sur, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Olascoaga 356\"}": {
+  "lat": -36.6230249,
+  "lon": -64.3015843,
+  "tipo": "residential",
+  "nombre": "Olascoaga, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Vuelta de Obligados 1688\"}": null,
+ "{\"a\":\"General Acha 26\"}": {
+  "lat": -36.6405397,
+  "lon": -64.3008985,
+  "tipo": "residential",
+  "nombre": "General Acha, Fonavi 42, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Torroba 500\"}": {
+  "lat": -36.6111923,
+  "lon": -64.2721491,
+  "tipo": "residential",
+  "nombre": "Juan Pedro Torroba, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Ferreyra Norte 547\"}": {
+  "lat": -36.6152307,
+  "lon": -64.2689439,
+  "tipo": "place",
+  "nombre": "547, Justo Ferreyra Norte, Procrear, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"General Roca 468\"}": {
+  "lat": -36.6209943,
+  "lon": -64.3015665,
+  "tipo": "secondary",
+  "nombre": "Avenida San Martín Oeste, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Higgins 410, Toay\"}": {
+  "lat": -36.6720774,
+  "lon": -64.3749702,
+  "tipo": "place",
+  "nombre": "410, O'Higgins, Centro, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Leguizamón 1520\"}": {
+  "lat": -36.6325844,
+  "lon": -64.2827752,
+  "tipo": "place",
+  "nombre": "1520, Onésimo Leguizamón, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Salta 292\"}": {
+  "lat": -36.6143369,
+  "lon": -64.2936838,
+  "tipo": "place",
+  "nombre": "292, Salta, Tomás Mason Sur, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Juan XXIII 1546\"}": {
+  "lat": -36.6359512,
+  "lon": -64.2862738,
+  "tipo": "place",
+  "nombre": "1546, Juan XXIII, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"José Luro 576\"}": {
+  "lat": -36.6288005,
+  "lon": -64.3017722,
+  "tipo": "residential",
+  "nombre": "José Luro, Villa Santillán Oeste, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Av. Ameghino 1465\"}": {
+  "lat": -36.6306898,
+  "lon": -64.294325,
+  "tipo": "secondary",
+  "nombre": "Avenida Ameghino, Parque Fitte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Alem 354\"}": {
+  "lat": -36.6231226,
+  "lon": -64.2866335,
+  "tipo": "place",
+  "nombre": "354, Alem, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"MANO enero 12\"}": null,
+ "{\"a\":\"BA... septiembre 30\"}": null,
+ "{\"a\":\"LOWO CH... septiembre 30, Toay\"}": null,
+ "{\"a\":\"septiembre 15\"}": {
+  "lat": -36.6392159,
+  "lon": -64.2965908,
+  "tipo": "suburb",
+  "nombre": "26 de Septiembre, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"VILLEGAS 260\"}": {
+  "lat": -36.6194002,
+  "lon": -64.2951743,
+  "tipo": "place",
+  "nombre": "260, Villegas, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"De Ibarbourou 85\"}": null,
+ "{\"a\":\"LEANDRO N. ALEM 171\"}": null,
+ "{\"a\":\"TOMAS MASON 700\"}": {
+  "lat": -36.6104007,
+  "lon": -64.2846051,
+  "tipo": "place",
+  "nombre": "700, Tomás Mason, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"FORMOSA 743\"}": {
+  "lat": -36.6137246,
+  "lon": -64.2820736,
+  "tipo": "residential",
+  "nombre": "Formosa, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"LISANDRO DE LA TORRE 530\"}": {
+  "lat": -36.622106,
+  "lon": -64.2842884,
+  "tipo": "place",
+  "nombre": "530, Lisandro de la Torre, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"9 de JULIO 735\"}": {
+  "lat": -36.6199251,
+  "lon": -64.3007776,
+  "tipo": "place",
+  "nombre": "735, 9 de Julio, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"AVDA EDISON 800\"}": null,
+ "{\"a\":\"Gonzalez J. V 270\"}": null,
+ "{\"a\":\"BOLIVAR 451\"}": {
+  "lat": -36.6249752,
+  "lon": -64.2747927,
+  "tipo": "place",
+  "nombre": "451, Bolívar, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avda Santiago Marzo SUR 96\"}": {
+  "lat": -36.6474159,
+  "lon": -64.2827479,
+  "tipo": "primary",
+  "nombre": "Avenida Circunvalación Ingeniero Santiago Marzo (Sur), Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"AVDA LURO 265\"}": {
+  "lat": -36.619479,
+  "lon": -64.2812505,
+  "tipo": "place",
+  "nombre": "265, Avenida Pedro Luro, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Telén 4699, Toay\"}": null,
+ "{\"a\":\"Aconcagua 798\"}": {
+  "lat": -36.5949187,
+  "lon": -64.291923,
+  "tipo": "place",
+  "nombre": "798, Aconcagua, Villa Germinal, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"POLO PRODUCTIVO 585\"}": null,
+ "{\"a\":\"gmail.com Av. España 285, Toay\"}": null,
+ "{\"a\":\"Cabildo 1001, Toay\"}": {
+  "lat": -36.6634059,
+  "lon": -64.3737217,
+  "tipo": "residential",
+  "nombre": "Cabildo, Cortaderas, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"gmail.com Av. España 285\"}": null,
+ "{\"a\":\"Congreso 386\"}": {
+  "lat": -36.6293199,
+  "lon": -64.2770281,
+  "tipo": "place",
+  "nombre": "386, Congreso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Medidas 10, Toay\"}": null,
+ "{\"a\":\"Catulo Castillo 600\"}": null,
+ "{\"a\":\"Rio Negro 100\"}": {
+  "lat": -36.609151,
+  "lon": -64.2831885,
+  "tipo": "place",
+  "nombre": "100, Río Negro, Tomás Mason Sur, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"dos canchas de Futbol 11\"}": null,
+ "{\"a\":\"Av 13 de Caballería Oeste y Av. 13, Toay\"}": null,
+ "{\"a\":\"Pampa 700\"}": {
+  "lat": -36.6146117,
+  "lon": -64.2717207,
+  "tipo": "place",
+  "nombre": "700, Pampa, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Pavon 700\"}": {
+  "lat": -36.6112686,
+  "lon": -64.299919,
+  "tipo": "place",
+  "nombre": "700, Pavón, Zona Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"delfin 767, Toay\"}": {
+  "lat": -36.6669757,
+  "lon": -64.3424304,
+  "tipo": "place",
+  "nombre": "767, Delfín, Villa Ángela, Lowo Che, Municipio de Toay, Departamento Toay, La Pampa, L6302, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"lisandro de la torre 46\"}": {
+  "lat": -36.6222112,
+  "lon": -64.2905685,
+  "tipo": "building",
+  "nombre": "46, Lisandro de la Torre, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"benteveo 5412, Toay\"}": {
+  "lat": -36.664399,
+  "lon": -64.3612726,
+  "tipo": "living_street",
+  "nombre": "Benteveo, Aguas Buenas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"dean funes 675\"}": {
+  "lat": -36.6199679,
+  "lon": -64.2720973,
+  "tipo": "place",
+  "nombre": "675, Deán Funes, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"avenida de circunvalacion 13, Toay\"}": {
+  "lat": -36.6599156,
+  "lon": -64.3731148,
+  "tipo": "place",
+  "nombre": "13, Avenida Circunvalación 13 de Caballería Oeste, Cortaderas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"corbatita 335, Toay\"}": {
+  "lat": -36.6625079,
+  "lon": -64.353629,
+  "tipo": "living_street",
+  "nombre": "Corbatita, Lowo Che Oeste, Lowo Che, Municipio de Toay, Departamento Toay, La Pampa, 6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"juan xxiii 1446\"}": {
+  "lat": -36.6350016,
+  "lon": -64.2874163,
+  "tipo": "place",
+  "nombre": "1446, Juan XXIII, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"emilio mitre 328\"}": {
+  "lat": -36.6188712,
+  "lon": -64.277054,
+  "tipo": "place",
+  "nombre": "328, Emilio Mitre, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"giachino 2957\"}": {
+  "lat": -36.5881102,
+  "lon": -64.2885999,
+  "tipo": "residential",
+  "nombre": "Capitán Giachino, Malvinas Argentinas, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"sargento cabral 615\"}": {
+  "lat": -36.6243606,
+  "lon": -64.2737812,
+  "tipo": "place",
+  "nombre": "615, Sargento Cabral, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"punta mogotes 1674\"}": null,
+ "{\"a\":\"francia 2521\"}": {
+  "lat": -36.5866233,
+  "lon": -64.2986236,
+  "tipo": "residential",
+  "nombre": "Francia, Villa Germinal, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"urquiza 417\"}": {
+  "lat": -36.6212446,
+  "lon": -64.2820881,
+  "tipo": "place",
+  "nombre": "417, Urquiza, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"valerga 1835\"}": {
+  "lat": -36.6405021,
+  "lon": -64.2861258,
+  "tipo": "place",
+  "nombre": "1835, Comisario Valerga, Fonavi 25, Fonavi & Pampa, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"jujuy 944\"}": {
+  "lat": -36.6085612,
+  "lon": -64.2948828,
+  "tipo": "place",
+  "nombre": "944, Jujuy, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"dante alighieri 1044\"}": {
+  "lat": -36.6272709,
+  "lon": -64.2854295,
+  "tipo": "place",
+  "nombre": "1044, Dante Alighieri, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"lope de vega 845\"}": {
+  "lat": -36.6319162,
+  "lon": -64.2899998,
+  "tipo": "place",
+  "nombre": "845, Lope de Vega, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Rubio 231\"}": {
+  "lat": -36.619552,
+  "lon": -64.2630948,
+  "tipo": "place",
+  "nombre": "231, Julio Nery Rubio, Villa Amalia, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"AV. PERÓN 4225\"}": {
+  "lat": -36.645565,
+  "lon": -64.3290825,
+  "tipo": "place",
+  "nombre": "4225, Avenida Juan Domingo Perón, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Forchieri 1139\"}": {
+  "lat": -36.604847,
+  "lon": -64.2748514,
+  "tipo": "place",
+  "nombre": "1139, Alfredo Forchieri, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"ferreyra norte 531\"}": {
+  "lat": -36.6153693,
+  "lon": -64.2689456,
+  "tipo": "place",
+  "nombre": "531, Justo Ferreyra Norte, Procrear, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Paloma Torcaza 513, Toay\"}": {
+  "lat": -36.6401896,
+  "lon": -64.3713893,
+  "tipo": "unclassified",
+  "nombre": "Paloma Torcaza, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"F. Mena 757\"}": {
+  "lat": -36.6237827,
+  "lon": -64.3314229,
+  "tipo": "living_street",
+  "nombre": "Francisco Mena, Colonos Pampeanos, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Escalante 875\"}": {
+  "lat": -36.6231404,
+  "lon": -64.302496,
+  "tipo": "place",
+  "nombre": "875, Escalante, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Avellaneda 218\"}": {
+  "lat": -36.6190629,
+  "lon": -64.2912812,
+  "tipo": "place",
+  "nombre": "218, Avellaneda, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Av. San Martín Oeste 886\"}": {
+  "lat": -36.6208947,
+  "lon": -64.2924834,
+  "tipo": "secondary",
+  "nombre": "Avenida San Martín Oeste, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Roque Sáenz Peña 319, Toay\"}": null,
+ "{\"a\":\"MAIPÚ 1140\"}": {
+  "lat": -36.6084624,
+  "lon": -64.2975216,
+  "tipo": "residential",
+  "nombre": "Maipú, Zona Norte, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"SAAVEDRA 532\"}": {
+  "lat": -36.6182835,
+  "lon": -64.27492,
+  "tipo": "residential",
+  "nombre": "Saavedra, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"PJE EL ALPATACO 155\"}": null,
+ "{\"a\":\"av 13, Toay\"}": {
+  "lat": -36.6599156,
+  "lon": -64.3731148,
+  "tipo": "place",
+  "nombre": "13, Avenida Circunvalación 13 de Caballería Oeste, Cortaderas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"E. V. ALONSO 1148\"}": null,
+ "{\"a\":\"av ameghino 1465\"}": {
+  "lat": -36.6295426,
+  "lon": -64.292899,
+  "tipo": "secondary",
+  "nombre": "Avenida Ameghino, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"san pablo 186\"}": {
+  "lat": -36.6460487,
+  "lon": -64.2792666,
+  "tipo": "place",
+  "nombre": "186, San Pablo, Los Fresnos, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"toscano sur 600\"}": {
+  "lat": -36.6346403,
+  "lon": -64.2628998,
+  "tipo": "residential",
+  "nombre": "Nicolás Toscano Sur, Villa Hilda, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"casa s centeno n 755\"}": null,
+ "{\"a\":\"Roque Saenz Peña 941\"}": {
+  "lat": -36.6271421,
+  "lon": -64.2871865,
+  "tipo": "place",
+  "nombre": "941, Roque Sáenz Peña, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"J. NEWBERY 147\"}": {
+  "lat": -36.6063527,
+  "lon": -64.2772739,
+  "tipo": "residential",
+  "nombre": "Jorge Newbery, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"ROQUE SÁENZ PEÑA 1400\"}": {
+  "lat": -36.6307167,
+  "lon": -64.2831613,
+  "tipo": "place",
+  "nombre": "1400, Roque Sáenz Peña, Nuestra Señora de Luján, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"LISANDRO DE LA TORRE 46\"}": {
+  "lat": -36.6222112,
+  "lon": -64.2905685,
+  "tipo": "building",
+  "nombre": "46, Lisandro de la Torre, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"ARGENTINO VALLE 756\"}": {
+  "lat": -36.6255892,
+  "lon": -64.2727179,
+  "tipo": "place",
+  "nombre": "756, Avenida Argentino Valle, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"SANTIAGO ALVAREZ 2074\"}": {
+  "lat": -36.6455992,
+  "lon": -64.2866814,
+  "tipo": "residential",
+  "nombre": "Santiago Álvarez, Sur, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Plan 3000\"}": {
+  "lat": -36.6388045,
+  "lon": -64.2675645,
+  "tipo": "suburb",
+  "nombre": "Plan Vial, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"el mercado inmobiliario desde 2023, Toay\"}": null,
+ "{\"a\":\"Cuartos de baño 43\"}": null,
+ "{\"a\":\"AYALA 327\"}": {
+  "lat": -36.6201907,
+  "lon": -64.3002402,
+  "tipo": "place",
+  "nombre": "327, Ayala, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ }
+}

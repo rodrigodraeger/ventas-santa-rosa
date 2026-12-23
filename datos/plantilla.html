@@ -101,7 +101,7 @@
 <body>
 <header class="barra">
   <h1>Casas, departamentos y terrenos en venta en Santa Rosa y Toay</h1>
-  <p>Relevado el __FECHA__ en Zonaprop y MercadoLibre.</p>
+  <p>Relevado el __FECHA__ en Zonaprop, MercadoLibre y las webs de las inmobiliarias de Santa Rosa y Toay.</p>
 </header>
 <main class="app">
   <section class="panel">
@@ -145,6 +145,7 @@
 <script>
 const DATOS = /*DATOS*/[];
 const FUERA = /*FUERA*/[];
+const donde = f => f.fuente === 'Web' ? 'su web' : f.fuente === 'Instagram' ? 'su Instagram' : f.fuente;
 const PLAZA = /*PLAZA*/{};
 
 const $ = s => document.querySelector(s);
@@ -188,9 +189,9 @@ function popup(f) {
     ${f.usd_m2 ? `<p>US$ ${f.usd_m2.toLocaleString('es-AR')} por m² de terreno</p>` : ''}
     <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
     ${f.titulo ? `<p>${esc(f.titulo)}</p>` : ''}
-    <p>${esc(f.inmobiliaria || 'Anunciante sin dato')}, en ${f.fuente} desde el ${fechaTxt(f.publicado || f.primera_vez)}${otros.length ? `<br>También lo publica ${otros.map(o => esc(o.inmobiliaria) + ' en ' + o.fuente).join(', ')}` : ''}</p>
+    <p>${esc(f.inmobiliaria || 'Anunciante sin dato')}, en ${donde(f)} desde el ${fechaTxt(f.publicado || f.primera_vez)}${otros.length ? `<br>También lo publica ${otros.map(o => esc(o.inmobiliaria) + ' en ' + donde(o)).join(', ')}` : ''}</p>
     ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
-    <p><a href="${esc(f.url)}" target="_blank" rel="noopener">Ver aviso en ${f.fuente}</a></p>
+    <p><a href="${esc(f.url)}" target="_blank" rel="noopener">Ver aviso en ${donde(f)}</a></p>
   </div>`;
 }
 

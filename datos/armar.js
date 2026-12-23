@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DIR = __dirname;
-const FECHA = '2026-12-21';
+const FECHA = '2026-12-23';
 const PLAZA = { lat: -36.62030, lon: -64.29060 }; // Plaza San Martín
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 
@@ -19,7 +19,12 @@ function distancia(a, b) {
   return Math.round(2 * R * Math.asin(Math.sqrt(h)));
 }
 
-const filas = leer(`portales-${FECHA}.json`);
+// Cada fuente aporta su último relevamiento hasta FECHA: portales (Zonaprop y MercadoLibre), webs de las inmobiliarias
+// e Instagram (este último se carga desde una sesión con acceso a Chrome; si no hay archivo, no suma nada)
+const ultimo = prefijo => fs.readdirSync(DIR).filter(f => new RegExp(`^${prefijo}-\\d{4}-\\d{2}-\\d{2}\\.json$`).test(f) && f <= `${prefijo}-${FECHA}.json`).sort().at(-1);
+const archivos = ['portales', 'webs', 'instagram'].map(ultimo).filter(Boolean);
+const filas = archivos.flatMap(leer);
+console.log(`Fuentes: ${archivos.join(', ')}`);
 for (const f of filas) {
   if (f.id in correcciones) Object.assign(f, correcciones[f.id]);
   else if (f.lat == null && consultas[f.id]) {

@@ -978,5 +978,142 @@
   "precision": "calle"
  },
  "{\"a\":\"Club DE Campo Cuesta DEL SUR 1, Toay\"}": null,
- "{\"p\":\"Martin Pescador A Metros De Av. Perón, Toay\"}": null
+ "{\"p\":\"Martin Pescador A Metros De Av. Perón, Toay\"}": null,
+ "{\"a\":\"Av. Luro 233\"}": {
+  "lat": -36.6192072,
+  "lon": -64.2812504,
+  "tipo": "place",
+  "nombre": "233, Avenida Pedro Luro, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"p\":\"Sturba esquina Nicanoff, Villa Martita\"}": null,
+ "{\"p\":\"Boulevard Brown, Toay\"}": {
+  "lat": -36.6706364,
+  "lon": -64.3766128,
+  "tipo": "tertiary",
+  "nombre": "Boulevard Brown, Centro, Toay, Municipio de Toay, Departamento Toay, La Pampa, 6303, Argentina",
+  "precision": "barrio"
+ },
+ "{\"a\":\"Tomás Mason 539\"}": {
+  "lat": -36.6119336,
+  "lon": -64.2847534,
+  "tipo": "place",
+  "nombre": "539, Tomás Mason, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"p\":\"La Cuesta del Sur, Toay\"}": null,
+ "{\"a\":\"Festa 400\"}": {
+  "lat": -36.6425881,
+  "lon": -64.3310232,
+  "tipo": "living_street",
+  "nombre": "Nelson Festa, Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Médano Cortado\",\"Valle Chapalco\"]}": {
+  "lat": -36.6845639,
+  "lon": -64.3803208,
+  "tipo": "esquina",
+  "nombre": "Médano Cortado y Valle Chapalco",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Coronel Gil 19\"}": {
+  "lat": -36.6169903,
+  "lon": -64.2898269,
+  "tipo": "place",
+  "nombre": "19, Coronel Gil, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Av. 9 de Julio y 13 de Caballería Oeste, Toay\"}": null,
+ "{\"a\":\"9 de Julio 499\"}": {
+  "lat": -36.6199442,
+  "lon": -64.2975306,
+  "tipo": "place",
+  "nombre": "499, 9 de Julio, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"p\":\"Villa Amadeo\"}": null,
+ "{\"a\":\"Av. 13 de Caballería, Toay\"}": {
+  "lat": -36.6700929,
+  "lon": -64.3658086,
+  "tipo": "secondary",
+  "nombre": "Avenida 13 de Caballería, Mattiauda, San Martín, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Argentino Valle 756\"}": {
+  "lat": -36.6255892,
+  "lon": -64.2727179,
+  "tipo": "place",
+  "nombre": "756, Avenida Argentino Valle, Bella Vista, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Spinetto\",\"Gardel\"]}": {
+  "lat": -36.6053521,
+  "lon": -64.281282,
+  "tipo": "esquina",
+  "nombre": "Spinetto y Gardel",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Av. Santiago Marzo Este 2512\"}": null,
+ "{\"p\":\"Lowo Che, Toay\"}": {
+  "lat": -36.6497047,
+  "lon": -64.3422492,
+  "tipo": "village",
+  "nombre": "Lowo Che, Municipio de Toay, Departamento Toay, La Pampa, Argentina",
+  "precision": "barrio"
+ },
+ "{\"p\":\"Gatica, barrio Butaló\"}": null,
+ "{\"a\":\"Paraná 655\"}": {
+  "lat": -36.602022,
+  "lon": -64.2904674,
+  "tipo": "place",
+  "nombre": "655, Río Paraná, Tomás Mason Norte, Villa Tomás Mason, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"M. Luther King\",\"San Pablo\"]}": null,
+ "{\"x\":[\"Rucanelo\",\"Dunant\"]}": {
+  "lat": -36.6463949,
+  "lon": -64.3237212,
+  "tipo": "esquina",
+  "nombre": "Rucanelo y Dunant",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Sansinanea\",\"Grassi\"]}": {
+  "lat": -36.6455418,
+  "lon": -64.2617008,
+  "tipo": "esquina",
+  "nombre": "Sansinanea y Grassi",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Peñaloza 490\"}": {
+  "lat": -36.6253105,
+  "lon": -64.2777599,
+  "tipo": "place",
+  "nombre": "490, Vicente Peñaloza, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Juan XXIII 1446\"}": {
+  "lat": -36.6350016,
+  "lon": -64.2874163,
+  "tipo": "place",
+  "nombre": "1446, Juan XXIII, Villa Santillán, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Victoria 500\"}": {
+  "lat": -36.6157451,
+  "lon": -64.2773561,
+  "tipo": "place",
+  "nombre": "500, Victoria, Villa Alonso, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"a\":\"Virgen de Fátima 2835\"}": {
+  "lat": -36.6547904,
+  "lon": -64.2769238,
+  "tipo": "place",
+  "nombre": "2835, Vírgen de Fátima, Escondido, Portal del Sur, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"J. Luro\",\"México\"]}": null,
+ "{\"a\":\"Marcelo T. de Alvear 616\"}": null,
+ "{\"p\":\"Barrio Atuel I\"}": null,
+ "{\"a\":\"Pasaje Coronel Pringles 1066\"}": null
 }

@@ -6382,5 +6382,26 @@
   "url": "https://www.instagram.com/p/DhBFv73lvwN/",
   "primera_vez": "2026-12-24",
   "ultima_vez": "2026-12-24"
+ },
+ {
+  "id": "ig-inmobiliariarohwain-DerSUs_EeER",
+  "fuente": "Instagram",
+  "tipo": "terreno",
+  "inmobiliaria": "Rohwain Negocios Inmobiliarios (Mauro Nicolás Rohwain)",
+  "titulo": "Terreno de 30 x 51",
+  "direccion": "Cortarramas, a metros de Siete Colores",
+  "localidad": "Toay",
+  "lat": null,
+  "lon": null,
+  "precision": null,
+  "precio": null,
+  "moneda": null,
+  "sup_total": 1530,
+  "sup_cubierta": null,
+  "dorm": null,
+  "estado": "disponible",
+  "url": "https://www.instagram.com/p/DerSUs_EeER/",
+  "primera_vez": "2026-12-24",
+  "ultima_vez": "2026-12-24"
  }
 ]

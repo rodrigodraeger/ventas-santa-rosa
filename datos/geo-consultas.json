@@ -573,7 +573,10 @@
   "p": "Martin Pescador A Metros De Av. Perón, Toay"
  },
  "ig-moranvillabr-DhTOL4xFgS0": {
-  "a": "Av. Luro 233"
+  "x": [
+   "Churrinche",
+   "Cardenal Amarillo"
+  ]
  },
  "ig-pellegrinobienesraices-DhSjf2OiB0s": {
   "p": "Sturba esquina Nicanoff, Villa Martita"
@@ -1801,5 +1804,131 @@
  },
  "ig-moranvillabr-DhBFv73lvwN": {
   "a": "Avenida Perón 2475"
+ },
+ "ig-lachacrainmobiliarios-Dg73sAVkWl2": {
+  "x": [
+   "Civit",
+   "Edison"
+  ]
+ },
+ "ig-marcelamercadoinmo-DgLEoJ5mgQu": {
+  "a": "Yanketruz, Toay"
+ },
+ "ig-ciudadnegociosinmobiliarios-DfAw1I4knQ_": {
+  "a": "Pasteur 1066"
+ },
+ "ig-inmobiliaria.robertoflores-DfjUfc5DuRE": {
+  "p": "Barrio Malvinas Argentinas"
+ },
+ "ig-realenegociosinmobiliarios-Df-ESX7FYnz": {
+  "p": "Barrio Nuestra Señora de Luján"
+ },
+ "ig-inmorivera-Df0qAbPFP_D": {
+  "a": "Neveu"
+ },
+ "ig-gallegocazauxnegocios-DhNlLfKAMnm": {
+  "x": [
+   "Santiago del Estero",
+   "Mendoza"
+  ]
+ },
+ "ig-pellegrinobienesraices-DhEWexmFIXQ": {
+  "x": [
+   "Cabildo",
+   "Uspallata"
+  ]
+ },
+ "ig-gallegocazauxnegocios-Dg_QMHUokoV": {
+  "x": [
+   "Escalante",
+   "Ayala"
+  ]
+ },
+ "ig-gallegocazauxnegocios-Dgv1tr1xy_Y": {
+  "x": [
+   "Julio Verne",
+   "Toscano"
+  ]
+ },
+ "ig-inmobiliariadelrio-DglaMqdiaaF": {
+  "x": [
+   "San Cayetano",
+   "Héctor de la Iglesia"
+  ]
+ },
+ "ig-rhnegociosinmobiliarios-DgcZkK8pTHC": {
+  "x": [
+   "Martineta",
+   "Eje Histórico"
+  ]
+ },
+ "ig-dominguezdai-DeP-CBJsYhn": {
+  "a": "Santiago Marzo 2785"
+ },
+ "ig-konradinversiones-Dgfn_B3pdwn": {
+  "a": "Avenida Santiago Marzo Este 205"
+ },
+ "ig-alvarez.inmobiliaria1-DggbOVcERr6": {
+  "a": "Pestalozzi"
+ },
+ "ig-sb_negociosinmobiliarios-Dgdv80zoG2k": {
+  "a": "Utracán 1551"
+ },
+ "ig-sb_negociosinmobiliarios-Df45AuJIBdn": {
+  "a": "Pasaje Mansilla 1100, Toay"
+ },
+ "ig-sb_negociosinmobiliarios-DeF6o_8IGQ0": {
+  "a": "Uspallata 768, Toay"
+ },
+ "ig-sb_negociosinmobiliarios-DeF2PFkIPC-": {
+  "a": "Uspallata 756, Toay"
+ },
+ "ig-solbeascoecheasi-Dg-WsVGGxdX": {
+  "a": "Juárez 134, Toay"
+ },
+ "ig-solbeascoecheasi-Dgpg3PTh-jb": {
+  "a": "Garibaldi 243"
+ },
+ "ig-julietabernardiinmo-DhGDpV-Md6P": {
+  "a": "Pampa 381"
+ },
+ "ig-julietabernardiinmo-DgX_NoYEfFS": {
+  "a": "Varela 1976"
+ },
+ "ig-quehueinmobiliaria-DgvK2rKybk3": {
+  "a": "Pellegrini 554"
+ },
+ "ig-garciafiorini-De0HUCXmUPE": {
+  "a": "Mitre 853, Toay"
+ },
+ "ig-gonzalez.serviciosinmob-DhQO3pYoGjS": {
+  "a": "Pasaje Triunvirato 509"
+ },
+ "ig-mlluchadministracion-DghuSguEX4v": {
+  "a": "Rivadavia 235"
+ },
+ "ig-lucas_simoni_realestate-DhQHo5dlktF": {
+  "a": "Juan de Dios Filiberto 2685"
+ },
+ "ig-pablostaudinger-Dfz6kukGoRd": {
+  "a": "Fernández Mendía Sur"
+ },
+ "ig-lauraviola2020-DeUv5SyBxqT": {
+  "a": "Siete Colores 665"
+ },
+ "ig-weigelinmobiliaria-DhTSIhhEf3f": {
+  "a": "Hucal"
+ },
+ "ig-weigelinmobiliaria-Dg-3KmIn5gt": {
+  "a": "Alicia Moreau de Justo"
+ },
+ "ig-weigelinmobiliaria-Dgddblzo6ry": {
+  "a": "Independencia 500"
+ },
+ "ig-weigelinmobiliaria-DgaL1ENHW1K": {
+  "a": "Pasaje Rojas 500"
+ },
+ "ig-weigelinmobiliaria-DgQuVooGZzB": {
+  "a": "Rivadavia 335"
  }
 }

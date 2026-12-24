@@ -57,7 +57,24 @@ const WEBS = [
   { clave: 'pampaurbana', nombre: 'Pampa Urbana', corte: '<article class="brxe-npwmnx', titulo: '<h2', pagina: n => `https://pampaurbana.ar/propiedades/operacion/venta/${n > 1 ? `page/${n}/` : ''}`, enlace: /href="(https:\/\/pampaurbana\.ar\/propiedad\/[^"]+)"/ },
   { clave: 'perloinmobiliaria', nombre: 'Perlo Inmobiliaria', corte: 'href="https://perloinmobiliaria.com.ar/properties/', titulo: '<h3', pagina: n => `https://perloinmobiliaria.com.ar/properties/search?type=venta${n > 1 ? '&page=' + n : ''}`, enlace: /^(\d+)"/, base: 'https://perloinmobiliaria.com.ar/properties/' },
   { clave: 'franconegociosinmobiliarios', nombre: 'Franco Negocios Inmobiliarios', corte: 'href="https://franconegociosinmobiliarios.com.ar/?property=', pagina: n => `https://franconegociosinmobiliarios.com.ar/?property_status=venta${n > 1 ? '&paged=' + n : ''}`, enlace: /^([a-z0-9-]+)"/, base: 'https://franconegociosinmobiliarios.com.ar/?property=' },
+  // Webs sumadas el 24/12/2026
+  { clave: 'leonardolang.inmobiliaria', nombre: 'Leonardo Lang', corte: 'prop-id="', titulo: 'prop-card-red-text|<h4', dir: 'card-address', precio: 'fp_price', op: 'prop-card-operation-tag', pagina: n => `https://www.langcamposypropiedades.com.ar/Venta${n > 1 ? '?page=' + n : ''}`, enlace: /href="(\/p\/\d+-[^"]+)"/, base: 'https://www.langcamposypropiedades.com.ar' },
+  { clave: 'mariapicoinmobiliaria', nombre: 'María Pico', ...TOKKO1, pagina: n => `https://www.mariapicoinmobiliaria.com.ar/Venta${n > 1 ? '?page=' + n : ''}`, enlace: /href="(\/p\/\d+-[^"]+)"/, base: 'https://www.mariapicoinmobiliaria.com.ar' },
+  { clave: 'pinogalant', nombre: 'Pino Galant', corte: '<article class="pg-card">', titulo: 'pg-card-type|pg-card-bar-address', dir: 'pg-card-bar-address', precio: 'pg-card-price', pagina: n => `https://pinogalant.com.ar/propiedades?operation=venta${n > 1 ? '&page=' + n : ''}`, enlace: /href="(\/propiedades\/\d+)"/, base: 'https://pinogalant.com.ar' },
+  { clave: 'pspropiedades', nombre: 'Pablo Segovia Propiedades', corte: '<a href="https://ps-propiedades.com.ar/propiedades/', titulo: 'bg-secondary text-white|text-gray-900 text-lg', precio: 'text-secondary font-semibold', pagina: n => `https://ps-propiedades.com.ar/propiedades/ventas${n > 1 ? '?page=' + n : ''}`, enlace: /^([^"]+)"\s+class="group/, base: 'https://ps-propiedades.com.ar/propiedades/' },
+  { clave: 'tierrabuenainmobiliaria', nombre: 'Tierra Buena', corte: '<div class="aviso">', titulo: 'titulo', dir: 'dir', op: 'op', precio: 'precio', dorm: 'dorm', pagina: () => 'https://tierrabuena.com.ar/', hasta: 1, preparar: tarjetasTierraBuena, enlace: /href="(#p-[^"]+)"/, base: 'https://tierrabuena.com.ar/' },
 ];
+
+// Tierra Buena trae los avisos en una lista de JavaScript dentro de la página: se pasan a tarjetas
+function tarjetasTierraBuena(html) {
+  const lista = html.slice(html.indexOf('const PROPS = ['), html.indexOf('const PROP_WA'));
+  return lista.split(/\{id:"/).slice(1).map(b => {
+    const dato = k => (b.match(new RegExp(`\\b${k}:"([^"]*)"`)) || [])[1] || '';
+    const n = k => (b.match(new RegExp(`\\b${k}:(\\d+)`)) || [])[1] || '';
+    if (!/santa rosa|toay|cuesta del sur/i.test(dato('loc'))) return '';
+    return `<div class="aviso"><a href="#p-${b.slice(0, b.indexOf('"'))}"></a><p class="titulo">${dato('tipo')}: ${dato('titulo')}</p><p class="dir">${dato('dir')}</p><p class="op">${dato('op')}</p><p class="precio">${n('precio') ? dato('mon') + ' ' + n('precio') : 'Consultar'}</p><p class="dorm">${n('dorm')}</p> ${dato('loc')} ${dato('medidas')}</div>`;
+  }).join('');
+}
 
 // Texto del primer elemento con esa clase (o etiqueta, si empieza con <); con "|" se prueban varias y se juntan
 function de(card, sel) {
@@ -153,6 +170,7 @@ async function leerWeb(web) {
     let html;
     try { html = await bajar(web.pagina(n)); } catch (e) { if (n === 1) throw e; break; }
     // Algunas webs devuelven de vez en cuando una página corta sin avisos: se pide otra vez antes de dar el listado por terminado
+    if (web.preparar) html = web.preparar(html);
     if (!html.includes(web.corte)) { await sleep(5000); try { html = await bajar(web.pagina(n)); } catch (e) { if (n === 1) throw e; break; } }
     // Si una tarjeta tiene varios enlaces al mismo aviso (foto, título, botón), sus pedazos se juntan
     const tarjetas = new Map();

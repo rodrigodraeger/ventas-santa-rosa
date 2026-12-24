@@ -1,1 +1,41 @@
-{}
+{
+ "web-pspropiedades-oportunidad-de-inversion-en-ubicacion-estrategica-a-10-cuadr": {
+  "titulo": "Casa a 10 cuadras del centro",
+  "direccion": "Mendoza esquina Salta",
+  "sup_total": 191.9,
+  "dorm": 3
+ },
+ "web-pspropiedades-este-puede-ser-tu-nuevo-hogar": {
+  "titulo": "Casa de 1 dormitorio",
+  "direccion": "Montaldo 430",
+  "sup_total": 364.35,
+  "dorm": 1
+ },
+ "web-pspropiedades-terreno-financiado-en-la-macarena": {
+  "titulo": "Terreno financiado en La Macarena",
+  "sup_total": 950
+ },
+ "web-pspropiedades-loteo-altos-del-kamal-en-toay-terrenos-totalmente-financiado": {
+  "titulo": "Loteo Altos del Kamal, con financiación"
+ },
+ "web-pspropiedades-loteo-la-quinta-terrenos-en-venta-con-amplia-financiacion-en": {
+  "titulo": "Loteo La Quinta, con financiación"
+ },
+ "web-perloinmobiliaria-25": {
+  "precio": null,
+  "moneda": null
+ },
+ "web-tierrabuenainmobiliaria-#p-villaclara": {
+  "direccion": "Loteo Villa Clara"
+ },
+ "web-tierrabuenainmobiliaria-#p-portalasis": {
+  "direccion": "Portal del Sur, acceso por Ruta Nacional 35"
+ },
+ "web-leonardolang.inmobiliaria-14547741-Casa-en-Venta-en-Los-Hornos-Labate-al-3000": {
+  "direccion": "L. Labate 3055"
+ },
+ "web-moranvillabr-%f0%9f%93%8d-terreno-en-venta-toscano-sur-casi-av-palacios": {
+  "titulo": "Terreno en venta",
+  "direccion": "Toscano Sur casi Av. Palacios"
+ }
+}

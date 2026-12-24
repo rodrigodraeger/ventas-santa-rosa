@@ -3,7 +3,7 @@ const fs = require('fs');
 const path = require('path');
 
 const DIR = __dirname;
-const FECHA = '2026-12-23';
+const FECHA = '2026-12-24';
 const PLAZA = { lat: -36.62030, lon: -64.29060 }; // Plaza San Martín
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 
@@ -27,7 +27,7 @@ const filas = archivos.flatMap(leer);
 console.log(`Fuentes: ${archivos.join(', ')}`);
 for (const f of filas) {
   if (f.id in correcciones) Object.assign(f, correcciones[f.id]);
-  else if (f.lat == null && consultas[f.id]) {
+  if (f.lat == null && consultas[f.id]) {
     const g = cache[JSON.stringify(consultas[f.id])];
     if (g === undefined) throw new Error(`Falta geocodificar ${f.id}: corré node geocodificar.js`);
     if (g) Object.assign(f, { lat: g.lat, lon: g.lon, precision: g.precision });

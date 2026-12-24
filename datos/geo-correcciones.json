@@ -26,10 +26,14 @@
   "moneda": null
  },
  "web-tierrabuenainmobiliaria-#p-villaclara": {
-  "direccion": "Loteo Villa Clara"
+  "direccion": "Loteo Villa Clara",
+  "lat": null,
+  "lon": null
  },
  "web-tierrabuenainmobiliaria-#p-portalasis": {
-  "direccion": "Portal del Sur, acceso por Ruta Nacional 35"
+  "direccion": "Portal del Sur, acceso por Ruta Nacional 35",
+  "lat": null,
+  "lon": null
  },
  "web-leonardolang.inmobiliaria-14547741-Casa-en-Venta-en-Los-Hornos-Labate-al-3000": {
   "direccion": "L. Labate 3055"
@@ -37,5 +41,137 @@
  "web-moranvillabr-%f0%9f%93%8d-terreno-en-venta-toscano-sur-casi-av-palacios": {
   "titulo": "Terreno en venta",
   "direccion": "Toscano Sur casi Av. Palacios"
+ },
+ "ml-MLA1948882487": {
+  "duplicadoDe": "zp-58431793"
+ },
+ "web-fernandezpropiedades-7348776-Casa-en-Venta-en-Santa-Rosa-Lisandro-de-la-Torre-al-": {
+  "duplicadoDe": "zp-58431793"
+ },
+ "ml-MLA3726894734": {
+  "duplicadoDe": "zp-59791444"
+ },
+ "ml-MLA1948798355": {
+  "duplicadoDe": "zp-59791445"
+ },
+ "ml-MLA1948882483": {
+  "duplicadoDe": "zp-59791440"
+ },
+ "web-fernandezpropiedades-6481741-Casa-en-Venta-en-Centro-Garibaldi-62": {
+  "duplicadoDe": "zp-59791440"
+ },
+ "web-pinogalant-9488557": {
+  "duplicadoDe": "zp-59791440"
+ },
+ "web-fernandezpropiedades-13969504-Casa-en-Venta-en-Centro-1-de-mayo--33": {
+  "duplicadoDe": "zp-60677572"
+ },
+ "web-fernandezpropiedades-8160024-Casa-en-Venta-en-Colonia-Escalante-Sur-D.-Gentili-al": {
+  "duplicadoDe": "zp-59791452"
+ },
+ "web-fernandezpropiedades-7571674-Casa-en-Venta-en-Santa-Rosa-Av.-Perón-al-2800": {
+  "duplicadoDe": "zp-59791449"
+ },
+ "ml-MLA1948798373": {
+  "duplicadoDe": "zp-59791454"
+ },
+ "web-fernandezpropiedades-8080121-Departamento-en-Venta-en-Villa-Alonso-Norte-y-Centro": {
+  "duplicadoDe": "zp-59791454"
+ },
+ "web-fernandezpropiedades-13730196-Departamento-en-Venta-en-Butaló-1,-2,-3-Los-Chañare": {
+  "duplicadoDe": "zp-60647854"
+ },
+ "ml-MLA4114708776": {
+  "duplicadoDe": "zp-60536018"
+ },
+ "web-fernandezpropiedades-12431675-Departamento-en-Venta-en-Santa-Rosa-25-De-Mayo-al-3": {
+  "duplicadoDe": "zp-60536018"
+ },
+ "ml-MLA1689602321": {
+  "duplicadoDe": "zp-58498572"
+ },
+ "ml-MLA1972305155": {
+  "duplicadoDe": "zp-60145838"
+ },
+ "web-fernandezpropiedades-8609894-Terreno-en-Venta-en-Santa-Rosa-Ameghino--al-1400": {
+  "duplicadoDe": "zp-60145838"
+ },
+ "web-fernandezpropiedades-8023039-Casa-en-Venta-en-Barrio-Villa-Santillán-Edison--al-1": {
+  "duplicadoDe": "ml-MLA3726894754"
+ },
+ "web-ascheribienesraices-terreno-en-calle-alelies-912": {
+  "duplicadoDe": "web-inmobiliaria.robertoflores-10450004"
+ },
+ "ig-inmobiliaria.cairnie-DfvXzWEFkB4": {
+  "duplicadoDe": "web-inmobiliaria.cairnie-casa-roque-saenz-pena-n-786-santa-rosa-la-pampa"
+ },
+ "web-inmobiliaria.cairnie-casa-maestros-pampeanos-n-421-santa-rosa-la-pampa": {
+  "duplicadoDe": "web-leonardolang.inmobiliaria-15048653-Casa-en-Venta-en-Villa-Elvina-Maestros-Pampeanos-42"
+ },
+ "web-inmobiliaria.cairnie-casa-constituyentes-n-1130-santa-rosa-la-pampa": {
+  "duplicadoDe": "web-ascheribienesraices-casa-en-calle-constituyentes-1130"
+ },
+ "web-pinogalant-9612827": {
+  "duplicadoDe": "web-ascheribienesraices-casa-en-calle-constituyentes-1130"
+ },
+ "ig-inmobiliaria.cairnie-DgJHlyJER9r": {
+  "duplicadoDe": "web-ascheribienesraices-casa-en-calle-constituyentes-1130"
+ },
+ "web-pampaurbana-juan-xxiii-1446": {
+  "duplicadoDe": "ig-pampaurbana.lp-Dgz5aLrEXcc"
+ },
+ "web-pampaurbana-saavedra-n532": {
+  "duplicadoDe": "ig-inmorivera-DfI9aC3lE2v"
+ },
+ "ig-pampaurbana.lp-DhAvjwuERhR": {
+  "duplicadoDe": "web-pampaurbana-argentino-valle-756-3"
+ },
+ "web-moranvillabr-apostol-juan-y-savioli-santa-rosa": {
+  "direccion": "Apóstol Juan y Savioli"
+ },
+ "web-yoffe_propiedades-5266861-Terreno-en-Venta-en-Santa-Rosa-Plumerillo,-Paul-Harr": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios-2": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-inmobiliaria.normavilla-terreno-en-venta-medidas-225x50-lowo-che": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-inmobiliaria.normavilla-departamento-en-venta-1-dormitorio": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-inmobiliaria.normavilla-casa-mas-2-locales-comerciales-en-venta": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-pellegrinobienesraices-lote-en-villa-angela": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-pellegrinobienesraices-loteo-cuesta-la-malvina-colonos-pampeanos": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
+ },
+ "web-francofiordapropiedades-14547657-Terreno-en-Venta-en-Toay-España-entre-Belgrano-y-Mo": {
+  "direccion": null,
+  "lat": null,
+  "lon": null
  }
 }

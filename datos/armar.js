@@ -27,7 +27,8 @@ const filas = archivos.flatMap(leer);
 console.log(`Fuentes: ${archivos.join(', ')}`);
 for (const f of filas) {
   if (f.id in correcciones) Object.assign(f, correcciones[f.id]);
-  if (f.lat == null && consultas[f.id]) {
+  // Una corrección con lat null deja el aviso sin ubicación
+  if (f.lat == null && consultas[f.id] && !('lat' in (correcciones[f.id] || {}))) {
     const g = cache[JSON.stringify(consultas[f.id])];
     if (g === undefined) throw new Error(`Falta geocodificar ${f.id}: corré node geocodificar.js`);
     if (g) Object.assign(f, { lat: g.lat, lon: g.lon, precision: g.precision });

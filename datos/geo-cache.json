@@ -2300,5 +2300,12 @@
   "tipo": "living_street",
   "nombre": "Benteveo, Aguas Buenas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
   "precision": "calle"
+ },
+ "{\"x\":[\"Apóstol Juan\",\"Savioli\"]}": {
+  "lat": -36.6470981,
+  "lon": -64.2734713,
+  "tipo": "esquina",
+  "nombre": "Apóstol Juan y Savioli",
+  "precision": "esquina"
  }
 }

@@ -957,7 +957,10 @@
   "a": "Chile 1100"
  },
  "web-moranvillabr-apostol-juan-y-savioli-santa-rosa": {
-  "a": "General Pico 370"
+  "x": [
+   "Apóstol Juan",
+   "Savioli"
+  ]
  },
  "web-moranvillabr-cabildo-casi-pato-argentino": {
   "a": "Morán Villa Bienes Raíces 14"

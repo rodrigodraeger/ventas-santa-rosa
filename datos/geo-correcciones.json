@@ -121,7 +121,10 @@
   "duplicadoDe": "ig-pampaurbana.lp-Dgz5aLrEXcc"
  },
  "web-pampaurbana-saavedra-n532": {
-  "duplicadoDe": "ig-inmorivera-DfI9aC3lE2v"
+  "duplicadoDe": "ig-inmorivera-DfI9aC3lE2v",
+  "lat": -36.663092,
+  "lon": -64.3713921,
+  "precision": "calle"
  },
  "ig-pampaurbana.lp-DhAvjwuERhR": {
   "duplicadoDe": "web-pampaurbana-argentino-valle-756-3"
@@ -160,9 +163,8 @@
   "lon": null
  },
  "web-pellegrinobienesraices-lote-en-villa-angela": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
+  "direccion": "Centauro, Villa Ángela",
+  "sup_total": 1000
  },
  "web-pellegrinobienesraices-loteo-cuesta-la-malvina-colonos-pampeanos": {
   "direccion": null,
@@ -173,5 +175,59 @@
   "direccion": null,
   "lat": null,
   "lon": null
+ },
+ "ig-trenelserviciosinmobiliarios-De143Ubj3cj": {
+  "duplicadoDe": "ig-diegotrotta83-De0aDaykaWz"
+ },
+ "ig-echeveste.inmobiliaria-Dci2HMQj9ce": {
+  "duplicadoDe": "zp-54768537"
+ },
+ "ig-aimettainmobiliaria-Dg7RyhDTkaI": {
+  "duplicadoDe": "zp-59791444"
+ },
+ "ig-lasierrainmobiliarialp-DfrsD8wFjeK": {
+  "duplicadoDe": "ml-MLA3633227648"
+ },
+ "ig-fernandezpropiedades-Dfmyye-FNB_": {
+  "duplicadoDe": "ig-gallegocazauxnegocios-DfA6wQjjmVO"
+ },
+ "ig-boulenaz_bienes_raices-DfaVDO9E5gn": {
+  "duplicadoDe": "ig-ascheribienesraices-Df2rC8VGSTT"
+ },
+ "ig-gallegocazauxnegocios-Dg_QMHUokoV": {
+  "duplicadoDe": "ig-gallegocazauxnegocios-DgbForVgJUL"
+ },
+ "ig-moranvillabr-DhBFv73lvwN": {
+  "duplicadoDe": "ig-bonjourneginmobiliarios-DfPcwZboL2x"
+ },
+ "ig-jesicamorenoinmo-DhBH5dyxj5U": {
+  "lat": -36.6280988,
+  "lon": -64.2814021,
+  "precision": "esquina"
+ },
+ "ig-diegotrotta83-DeiddQmEV_v": {
+  "lat": -36.6851797,
+  "lon": -64.3872364,
+  "precision": "esquina"
+ },
+ "ig-inmobiliaria.monicaemilio-DfZrcjECgnc": {
+  "lat": -36.6253171,
+  "lon": -64.2912082,
+  "precision": "esquina"
+ },
+ "web-pampaurbana-jujuy-944": {
+  "lat": null,
+  "lon": null,
+  "precision": null
+ },
+ "zp-59791445": {
+  "lat": null,
+  "lon": null,
+  "precision": null
+ },
+ "ig-inmobiliaria.monicaemilio-Df9uhXTjfXC": {
+  "lat": -36.6167094,
+  "lon": -64.2759739,
+  "precision": "esquina"
  }
 }

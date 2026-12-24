@@ -229,5 +229,17 @@
   "lat": -36.6167094,
   "lon": -64.2759739,
   "precision": "esquina"
+ },
+ "ig-gallegocazauxnegocios-DfA9Lr5DG2s": {
+  "lat": -36.619847,
+  "lon": -64.292476,
+  "precision": "esquina",
+  "nota": "Pellegrini y 9 de Julio (OSM)"
+ },
+ "ig-gallegocazauxnegocios-DfhlxZCDnzx": {
+  "lat": -36.660522,
+  "lon": -64.349904,
+  "precision": "esquina",
+  "nota": "Jilguero y Martineta, Toay (OSM)"
  }
 }

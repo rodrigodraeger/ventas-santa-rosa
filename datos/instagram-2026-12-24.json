@@ -2073,10 +2073,11 @@
   "sup_total": 2400,
   "sup_cubierta": null,
   "dorm": null,
-  "estado": "disponible",
+  "estado": "retirado",
   "url": "https://www.instagram.com/p/DgZ-KakEQ8N/",
   "primera_vez": "2026-12-23",
-  "ultima_vez": "2026-12-23"
+  "ultima_vez": "2026-12-23",
+  "retirado": "2026-12-25"
  },
  {
   "id": "ig-perloinmobiliaria-DgufxXkTSfW",

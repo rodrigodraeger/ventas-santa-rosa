@@ -87,7 +87,7 @@ const FICHAS = {
   'inmobiliaria.normavilla': { desde: /Resultados de la búsqueda ¶/, hasta: /¶ Detalles de la propiedad/, antes: true, precio: true, mapa: /data-cur_lat="(-?[\d.]+)"\s+data-cur_long="(-?[\d.]+)"/, dir: /¶ Dirección: ([^¶]+) ¶/ },
   pellegrinobienesraices: { desde: /VENDÉ TU PROPIEDAD ¶/, hasta: /Si cambiamos la forma|¶ UBICACIÓN ¶/, prosa: true, precio: true, dir: /(?:Ubicaci[oó]n:|Calle|Ubicad[oa]s? en calle|Sobre calle) ([^¶]+)/i },
   pampaurbana: { desde: /¿Necesitás ayuda\? ¶/, hasta: /¿TE INTERESA/, mapa: /&quot;latitude&quot;:&quot;(-?[\d.]+)&quot;,&quot;longitude&quot;:&quot;(-?[\d.]+)&quot;/, dir: /^([^¶]+) ¶/ },
-  perloinmobiliaria: { desde: /Propiedades en venta ¶/, hasta: /¶ (?:Contactar al anunciante|Categorías)/, dir: /¶ ([^¶]+) ¶ (?:Santa Rosa|Toay|La Pampa) ?, La Pampa ¶/ },
+  perloinmobiliaria: { desde: /Inicio ¶ Propiedades en venta ¶/, hasta: /¶ (?:Contactar al anunciante|Categorías)/, dir: /¶ ([^¶]+) ¶ (?:Santa Rosa|Toay|La Pampa) ?, La Pampa ¶/ },
   franconegociosinmobiliarios: { desde: /¶ Visión general ¶/, hasta: /#Inmobiliaria|¶ Dirección ¶/, antes: true, prosa: true, mapa: MAPA_WP, dir: /Ubicaci[oó]n: ([^¶]+)/ },
   pinogalant: { desde: /Propiedades › /, hasta: /¶ (?:El barrio|Agente responsable)/, antes: true, mapa: /maps\?q=(-?[\d.]+),(-?[\d.]+)&amp;z=/, dir: /^([^¶]+) ¶/ },
   pspropiedades: { desde: /¶ Ver fotos ¶/, hasta: /¿Interesado en esta propiedad/, antes: true, prosa: true, dir: /(?:Sobre calle|Ubicación: Sobre calle) ([^¶,]+)/ },
@@ -155,6 +155,8 @@ function calle(t) {
   return `${m[1]} ${m[2]}`.replace(/\s+/g, ' ').trim();
 }
 
+// Direcciones de las tarjetas que el listado marca como vendidas
+const vendidos = new Set();
 function aviso(web, url, card, clases) {
   const t = texto(card);
   const slug = decodeURIComponent(url.split('/').filter(Boolean).pop()).replace(/[-_]+/g, ' ');
@@ -164,7 +166,7 @@ function aviso(web, url, card, clases) {
   // Solo ventas: si la web marca la operación, tiene que decir venta
   if (op && !/venta/i.test(op)) return null;
   if (!op && /alquiler|alquilad[oa]/i.test(`${titulo} ${slug} ${t.slice(0, 600)}`) && !/venta/i.test(`${titulo} ${slug}`)) return null;
-  if (/\bvendid[oa]\b/i.test(`${titulo} ${t.slice(0, 300)}`)) return null;
+  if (/\bvendid[oa]\b/i.test(`${titulo} ${t.slice(0, 300)}`)) { vendidos.add(url); return null; }
   // El tipo sale de la frase "Casa en venta" si la hay; si no, del título, de la lista de la web o de la tarjeta. "Sup. terreno"
   // no cuenta como terreno. Si ninguno lo dice, se busca en la ficha
   const nombre = `${titulo} ${slug}`;
@@ -473,12 +475,14 @@ async function conFicha(web, f, previa) {
   for (const f of antes) {
     if (vistos.has(f.id)) continue;
     if (caidos.includes(f.inmobiliaria) || f.estado === 'retirado') { salida.push(f); continue; }
-    // El listado a veces se saltea avisos: solo se da de baja si la ficha ya no existe o dice vendido
-    let baja = false;
-    try {
+    // El listado a veces se saltea avisos: solo se da de baja si la tarjeta o la ficha dicen vendido, o si la ficha ya no existe.
+    // En las webs de Tokko y en Perlo, el enlace de un aviso que ya no está lleva a la portada sin dar error
+    let baja = vendidos.has(f.url);
+    if (!baja) try {
       const html = await bajar(f.url);
       const titulo = texto((html.match(/<title[^>]*>[\s\S]*?<\/title>/i) || [''])[0] + ' ' + (html.match(/<h1[\s\S]*?<\/h1>/i) || [''])[0]);
-      baja = /vendid[oa]|no encontrad|not found/i.test(titulo);
+      const web = WEBS.find(w => w.nombre === f.inmobiliaria);
+      baja = /vendid[oa]|no encontrad|not found/i.test(titulo) || (web.clave in FICHAS && !leerFicha(web, html));
     } catch (e) { baja = /\b(404|410)\b/.test(String(e.stderr || '')); }
     if (baja) console.log(`BAJA ${f.inmobiliaria}: ${f.url}`);
     salida.push(baja ? { ...f, estado: 'retirado', retirado: FECHA } : f);

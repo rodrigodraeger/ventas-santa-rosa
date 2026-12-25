@@ -8,7 +8,7 @@ Mapa de casas, departamentos y terrenos en venta en Santa Rosa y Toay. La págin
    - Lo que sigue publicado actualiza `ultima_vez`.
    - Lo que dejó de aparecer pasa a `retirado`. No se sabe si se vendió.
    - Si un portal no se puede leer (captcha o bloqueo), el script lo avisa con "NO SE PUDO LEER" y deja sus avisos como estaban. Un captcha no se resuelve ni se esquiva: se reintenta otro día.
-2. `node datos/webs.js AAAA-MM-DD`. Baja las ventas publicadas en la web propia de cada inmobiliaria (22 webs, lista `WEBS` dentro del script) y escribe `datos/webs-AAAA-MM-DD.json` con el mismo formato y el mismo cruce: lo que dejó de estar en la web pasa a `retirado`.
+2. `node datos/webs.js AAAA-MM-DD`. Baja las ventas publicadas en la web propia de cada inmobiliaria (22 webs, lista `WEBS` dentro del script) y escribe `datos/webs-AAAA-MM-DD.json` con el mismo formato. Un aviso que salió del listado pasa a `retirado` solo si la tarjeta o la ficha dicen vendido, o si la ficha ya no existe. Si una web pierde de golpe más de la mitad de sus avisos, el script avisa "LECTURA INCOMPLETA" y no da bajas.
    - Recorre todas las páginas del listado. Las webs de Tokko siguen en `?p=2`, `?p=3`…; MAS muestra 30 avisos y el resto sale de su búsqueda (`POST /api/properties`).
    - Abre una sola vez la ficha de cada aviso nuevo (`FICHAS` dentro del script) y saca de ahí el mapa, la dirección, los dormitorios y las superficies. Lo leído pasa de una pasada a la otra.
    - Las casas quinta van como `casa`. No entran los complejos enteros, los locales, los galpones, los campos ni lo que está en otra localidad: los que descarta la ficha salen en la consola con "no entra" y conviene mirarlos.

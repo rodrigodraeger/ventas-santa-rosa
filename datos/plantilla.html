@@ -21,14 +21,14 @@
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; height: 100%; }
-  body { background: var(--fondo); color: var(--tinta); font: 15px/1.4 'Atkinson Hyperlegible', sans-serif; }
+  body { display: flex; flex-direction: column; background: var(--fondo); color: var(--tinta); font: 15px/1.4 'Atkinson Hyperlegible', sans-serif; }
   button, input, select { font: inherit; color: inherit; }
 
   .barra { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 24px; padding: 12px 16px; background: var(--azul); color: #fff; }
   .barra h1 { margin: 0; font-size: 20px; }
   .barra p { margin: 0; font-size: 14px; }
 
-  .app { display: grid; grid-template-columns: 420px 1fr; height: calc(100% - 50px); }
+  .app { display: grid; grid-template-columns: 420px 1fr; flex: 1; min-height: 0; }
   .panel { display: flex; flex-direction: column; min-height: 0; border-right: 1px solid var(--linea); background: var(--papel); }
   #mapa { min-height: 300px; }
 
@@ -66,18 +66,19 @@
   .comparar h2 { font-size: 16px; margin: 4px 0 8px; }
   .comparar p { font-size: 13px; color: var(--tenue); }
 
-  .pin { padding: 2px 6px; border-radius: 4px; font: 700 12px/1.3 'Atkinson Hyperlegible', sans-serif; white-space: nowrap; transform: translate(-50%, -100%); position: absolute; }
+  .pin { padding: 2px 6px; border-radius: 4px; font: 700 12px/1.3 'Atkinson Hyperlegible', sans-serif; white-space: nowrap; transform: translate(-50%, calc(-100% - 24px * var(--k))); position: absolute; }
   .pin::after { content: ''; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: inherit; }
   .pin.casa { background: var(--azul); color: #fff; border: 2px solid var(--azul); }
   .pin.depto { background: #fff; color: var(--azul); border: 2px solid var(--azul); }
   .pin.terreno { background: #fff; color: var(--tinta); border: 2px dashed var(--tinta); }
   .pin.aprox { opacity: .8; }
+  .pin.apilado::after { display: none; }
   .pin.activo { outline: 3px solid var(--tinta); z-index: 1000; }
   .leaflet-div-icon { background: none; border: 0; }
   .pin .corto { display: none; }
   .lejos .pin .largo { display: none; }
   .lejos .pin .corto { display: inline; }
-  .lejos .pin { padding: 0 4px; font-size: 11px; }
+  .lejos .pin { padding: 0 4px; font-size: 11px; transform: translate(calc(-50% + 21px * var(--col)), calc(-100% - 20px * var(--fil))); }
 
   .pop h3 { margin: 0 0 4px; font-size: 16px; }
   .pop p { margin: 4px 0; }
@@ -90,18 +91,22 @@
   .leyenda .pin::after { display: none; }
 
   @media (max-width: 800px) {
-    .app { grid-template-columns: 1fr; grid-template-rows: 55vh auto; height: auto; }
+    body { display: block; }
+    .app { grid-template-columns: 1fr; grid-template-rows: 55vh auto; }
     #mapa { order: -1; height: 55vh; }
     .panel { border-right: 0; }
     .lista, .comparar { overflow: visible; }
+    .comparar table { font-size: 13px; }
     .barra { padding: 10px 16px; }
+    .pop { max-height: calc(55vh - 90px); overflow-y: auto; }
+    #mapa:has(.leaflet-popup) :is(.leyenda, .leaflet-control-zoom) { display: none; }
   }
 </style>
 </head>
 <body>
 <header class="barra">
   <h1>Casas, departamentos y terrenos en venta en Santa Rosa y Toay</h1>
-  <p>Relevado el __FECHA__ en Zonaprop, MercadoLibre y las webs de las inmobiliarias de Santa Rosa y Toay.</p>
+  <p>Avisos de Zonaprop, MercadoLibre, Instagram y las webs de las inmobiliarias, relevados hasta el __FECHA__.</p>
 </header>
 <main class="app">
   <section class="panel">
@@ -155,7 +160,7 @@ const plata = (n, mon) => (mon === 'USD' ? 'US$ ' : '$ ') + Math.round(n).toLoca
 const corto = (n, mon) => (mon === 'USD' ? 'US$' : '$') + (n >= 1e6 ? (n / 1e6).toFixed(n % 1e6 ? 1 : 0).replace('.', ',') + ' M' : Math.round(n / 1000) + ' mil');
 const fechaTxt = f => { const [a, m, d] = f.split('-'); return `${+d} de ${['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'][m - 1]}`; };
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const superficie = f => [f.sup_total ? `${f.sup_total.toLocaleString('es-AR')} m² de terreno` : '', f.tipo !== 'terreno' && f.sup_cubierta ? `${f.sup_cubierta.toLocaleString('es-AR')} m² cubiertos` : ''].filter(Boolean).join(', ');
+const superficie = f => [f.sup_total ? `${f.sup_total.toLocaleString('es-AR')} m² ${f.tipo === 'depto' ? 'totales' : 'de terreno'}` : '', f.tipo !== 'terreno' && f.sup_cubierta ? `${f.sup_cubierta.toLocaleString('es-AR')} m² cubiertos` : ''].filter(Boolean).join(', ');
 
 const mapa = L.map('mapa', { zoomControl: true }).setView([PLAZA.lat, PLAZA.lon], 13);
 // Los mosaicos de OpenStreetMap se bloquean al abrir el archivo con doble clic; los de Esri no
@@ -186,11 +191,12 @@ function popup(f) {
   return `<div class="pop">
     <h3>${f.precio ? plata(f.precio, f.moneda) : 'Sin precio publicado'}</h3>
     <p>${TIPO[f.tipo]}${f.dorm ? `, ${f.dorm} dormitorio${f.dorm > 1 ? 's' : ''}` : ''}${superficie(f) ? `. ${superficie(f)}` : ''}</p>
-    ${f.usd_m2 ? `<p>US$ ${f.usd_m2.toLocaleString('es-AR')} por m² de terreno</p>` : ''}
+    ${f.usd_m2 ? `<p>US$ ${f.usd_m2.toLocaleString('es-AR')} por m²${f.tipo === 'depto' ? '' : ' de terreno'}</p>` : ''}
+    ${f.negociacion ? '<p>En negociación, según su web</p>' : ''}
     <p>${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ' (Toay)' : ''}</p>
     ${f.titulo ? `<p>${esc(f.titulo)}</p>` : ''}
     <p>${esc(f.inmobiliaria || 'Anunciante sin dato')}, en ${donde(f)} desde el ${fechaTxt(f.publicado || f.primera_vez)}${otros.length ? `<br>También lo publica ${otros.map(o => esc(o.inmobiliaria) + ' en ' + donde(o)).join(', ')}` : ''}</p>
-    ${f.precision && f.precision !== 'exacta' ? `<p>Ubicación aproximada (${f.precision === 'esquina' ? 'por esquina' : f.precision === 'calle' ? 'sobre la calle' : 'por barrio'})</p>` : ''}
+    ${f.precision && f.precision !== 'exacta' ? `<p>${{ altura: 'Ubicación aproximada (por la altura de la calle)', esquina: 'Ubicación aproximada (por esquina)', calle: 'Ubicación aproximada (sobre la calle)', barrio: 'Ubicación aproximada (por barrio)', ficha: 'Ubicación según el mapa de su web' }[f.precision]}</p>` : ''}
     <p><a href="${esc(f.url)}" target="_blank" rel="noopener">Ver aviso en ${donde(f)}</a></p>
   </div>`;
 }
@@ -214,15 +220,18 @@ function ordenar(a, b) {
   return usd(a) - usd(b);
 }
 
+// En el teléfono el mapa está arriba de la lista: tocar un pin no baja hasta la fila y tocar una fila sube hasta el mapa
+const angosto = matchMedia('(max-width: 800px)');
 function seleccionar(id, desdeMapa) {
   document.querySelectorAll('.fila.activa').forEach(e => e.classList.remove('activa'));
   document.querySelectorAll('.pin.activo').forEach(e => e.classList.remove('activo'));
   const fila = document.querySelector(`.fila[data-id="${CSS.escape(id)}"]`);
-  if (fila) { fila.classList.add('activa'); if (desdeMapa) fila.scrollIntoView({ block: 'nearest' }); }
+  if (fila) { fila.classList.add('activa'); if (desdeMapa && !angosto.matches) fila.scrollIntoView({ block: 'nearest' }); }
   const mk = marcadores[id];
   if (mk) {
     mk.getElement()?.querySelector('.pin')?.classList.add('activo');
     if (!desdeMapa) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 16));
+    if (!desdeMapa && angosto.matches) mapa.getContainer().scrollIntoView();
     mk.openPopup();
   }
 }
@@ -234,10 +243,14 @@ function dibujar() {
 
   capa.clearLayers();
   for (const k in marcadores) delete marcadores[k];
+  // Los avisos que caen en el mismo punto (un edificio, un barrio) se apilan para poder tocarlos todos
+  const pila = {};
   for (const f of sel) {
     if (f.lat == null) continue;
     const txt = `${LETRA[f.tipo]} ${f.precio ? corto(f.precio, f.moneda) : 's/p'}`;
-    const mk = L.marker([f.lat, f.lon], { icon: L.divIcon({ html: `<div class="pin ${f.tipo}${f.precision === 'barrio' ? ' aprox' : ''}"><span class="largo">${txt}</span><span class="corto">${LETRA[f.tipo]}</span></div>`, iconSize: [0, 0] }), riseOnHover: true })
+    const punto = `${f.lat.toFixed(5)},${f.lon.toFixed(5)}`;
+    const k = pila[punto] = (pila[punto] ?? -1) + 1;
+    const mk = L.marker([f.lat, f.lon], { icon: L.divIcon({ html: `<div class="pin ${f.tipo}${f.precision === 'barrio' ? ' aprox' : ''}${k ? ' apilado' : ''}" style="--k:${k};--col:${k % 4};--fil:${k >> 2}"><span class="largo">${txt}</span><span class="corto">${LETRA[f.tipo]}</span></div>`, iconSize: [0, 0] }), riseOnHover: true })
       .bindPopup(() => popup(f), { maxWidth: 300 });
     mk.on('click', () => seleccionar(f.id, true));
     mk.addTo(capa);
@@ -249,7 +262,7 @@ function dibujar() {
   $('#resumen').textContent = `${sel.length} propiedades: ${n('casa')} casas, ${n('depto')} deptos y ${n('terreno')} terrenos. ${sinMapa ? sinMapa + ' sin dirección quedan solo en la lista.' : ''}`;
 
   $('#lista').innerHTML = sel.map(f => `<div class="fila" data-id="${esc(f.id)}">
-      <div><span class="etq ${f.tipo}">${TIPO[f.tipo]}</span>${f.dorm ? `<span class="etq">${f.dorm} dorm.</span>` : ''}${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}</div>
+      <div><span class="etq ${f.tipo}">${TIPO[f.tipo]}</span>${f.dorm ? `<span class="etq">${f.dorm} dorm.</span>` : ''}${f.negociacion ? '<span class="etq">En negociación</span>' : ''}${f.lat == null ? '<span class="etq">Sin mapa</span>' : ''}</div>
       <div class="precio">${f.precio ? plata(f.precio, f.moneda) : 'Sin precio'}</div>
       ${superficie(f) || f.usd_m2 ? `<div class="total">${superficie(f)}${f.usd_m2 ? `${superficie(f) ? ', ' : ''}US$ ${f.usd_m2.toLocaleString('es-AR')} el m²` : ''}</div>` : ''}
       <div class="dir">${esc(f.direccion || 'Sin dirección')}${f.localidad === 'Toay' ? ', Toay' : ''}</div>

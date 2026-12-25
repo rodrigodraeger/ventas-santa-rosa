@@ -16,24 +16,24 @@
   "sup_total": 950
  },
  "web-pspropiedades-loteo-altos-del-kamal-en-toay-terrenos-totalmente-financiado": {
-  "titulo": "Loteo Altos del Kamal, con financiación"
+  "titulo": "Loteo Altos del Kamal, con financiación",
+  "direccion": "Lher, a 700 m de la YPF de Toay"
  },
  "web-pspropiedades-loteo-la-quinta-terrenos-en-venta-con-amplia-financiacion-en": {
   "titulo": "Loteo La Quinta, con financiación"
  },
  "web-perloinmobiliaria-25": {
   "precio": null,
-  "moneda": null
+  "moneda": null,
+  "direccion": "Carancho, Lowo Che"
  },
  "web-tierrabuenainmobiliaria-#p-villaclara": {
-  "direccion": "Loteo Villa Clara",
+  "direccion": "Loteo Villa Clara, a 400 m de Av. Perón",
   "lat": null,
   "lon": null
  },
  "web-tierrabuenainmobiliaria-#p-portalasis": {
-  "direccion": "Portal del Sur, acceso por Ruta Nacional 35",
-  "lat": null,
-  "lon": null
+  "direccion": "San Francisco de Asís, Portal del Sur"
  },
  "web-leonardolang.inmobiliaria-14547741-Casa-en-Venta-en-Los-Hornos-Labate-al-3000": {
   "direccion": "L. Labate 3055"
@@ -49,7 +49,7 @@
   "duplicadoDe": "zp-58431793"
  },
  "ml-MLA3726894734": {
-  "duplicadoDe": "zp-59791444"
+  "duplicadoDe": "web-fernandezpropiedades-7381987-Casa-en-Venta-en-Santa-Rosa-Catriló-al-3100"
  },
  "ml-MLA1948798355": {
   "duplicadoDe": "zp-59791445"
@@ -58,9 +58,6 @@
   "duplicadoDe": "zp-59791440"
  },
  "web-fernandezpropiedades-6481741-Casa-en-Venta-en-Centro-Garibaldi-62": {
-  "duplicadoDe": "zp-59791440"
- },
- "web-pinogalant-9488557": {
   "duplicadoDe": "zp-59791440"
  },
  "web-fernandezpropiedades-13969504-Casa-en-Venta-en-Centro-1-de-mayo--33": {
@@ -76,7 +73,11 @@
   "duplicadoDe": "zp-59791454"
  },
  "web-fernandezpropiedades-8080121-Departamento-en-Venta-en-Villa-Alonso-Norte-y-Centro": {
-  "duplicadoDe": "zp-59791454"
+  "duplicadoDe": "zp-59791454",
+  "direccion": "Av. Circunvalación Santiago Marzo Este 164",
+  "lat": -36.61912,
+  "lon": -64.27005,
+  "precision": "altura"
  },
  "web-fernandezpropiedades-13730196-Departamento-en-Venta-en-Butaló-1,-2,-3-Los-Chañare": {
   "duplicadoDe": "zp-60647854"
@@ -121,60 +122,26 @@
   "duplicadoDe": "ig-pampaurbana.lp-Dgz5aLrEXcc"
  },
  "web-pampaurbana-saavedra-n532": {
-  "duplicadoDe": "ig-inmorivera-DfI9aC3lE2v",
-  "lat": -36.663092,
-  "lon": -64.3713921,
-  "precision": "calle"
+  "duplicadoDe": "ig-inmorivera-DfI9aC3lE2v"
  },
  "ig-pampaurbana.lp-DhAvjwuERhR": {
   "duplicadoDe": "web-pampaurbana-argentino-valle-756-3"
  },
  "web-moranvillabr-apostol-juan-y-savioli-santa-rosa": {
-  "direccion": "Apóstol Juan y Savioli"
+  "direccion": "Apóstol Juan y Savioli",
+  "duplicadoDe": "web-mariapicoinmobiliaria-8609370-Terreno-en-Venta-en-Santa-Rosa-Apóstol-Juan-y-J.-Savioli"
  },
  "web-yoffe_propiedades-5266861-Terreno-en-Venta-en-Santa-Rosa-Plumerillo,-Paul-Harr": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
- },
- "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios-2": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
- },
- "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
+  "direccion": "Plumerillo, Paul Harris y Fernández Mendía"
  },
  "web-inmobiliaria.normavilla-terreno-en-venta-medidas-225x50-lowo-che": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
- },
- "web-inmobiliaria.normavilla-departamento-en-venta-1-dormitorio": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
- },
- "web-inmobiliaria.normavilla-casa-mas-2-locales-comerciales-en-venta": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
+  "direccion": "Carancho 5052, Lowo Che"
  },
  "web-pellegrinobienesraices-lote-en-villa-angela": {
-  "direccion": "Centauro, Villa Ángela",
-  "sup_total": 1000
+  "direccion": "Centauro esquina Corona Boreal, Villa Ángela"
  },
  "web-pellegrinobienesraices-loteo-cuesta-la-malvina-colonos-pampeanos": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
- },
- "web-francofiordapropiedades-14547657-Terreno-en-Venta-en-Toay-España-entre-Belgrano-y-Mo": {
-  "direccion": null,
-  "lat": null,
-  "lon": null
+  "direccion": "Av. Uruguay y Juventud Agraria"
  },
  "ig-trenelserviciosinmobiliarios-De143Ubj3cj": {
   "duplicadoDe": "ig-diegotrotta83-De0aDaykaWz"
@@ -215,20 +182,14 @@
   "lon": -64.2912082,
   "precision": "esquina"
  },
- "web-pampaurbana-jujuy-944": {
-  "lat": null,
-  "lon": null,
-  "precision": null
- },
  "zp-59791445": {
-  "lat": null,
-  "lon": null,
-  "precision": null
+  "direccion": "Miguel Ángel Vigne al 7700"
  },
  "ig-inmobiliaria.monicaemilio-Df9uhXTjfXC": {
   "lat": -36.6167094,
   "lon": -64.2759739,
-  "precision": "esquina"
+  "precision": "esquina",
+  "duplicadoDe": "web-masinmobiliaria-243177"
  },
  "ig-gallegocazauxnegocios-DfA9Lr5DG2s": {
   "lat": -36.619847,
@@ -241,5 +202,986 @@
   "lon": -64.349904,
   "precision": "esquina",
   "nota": "Jilguero y Martineta, Toay (OSM)"
+ },
+ "web-yoffe_propiedades-6864154-Terreno-en-Venta-en-Toay-13-de-Caballería-Oeste-1": {
+  "direccion": "Av. 13 de Caballería Oeste entre Falucho y 25 de Mayo",
+  "sup_total": 89300
+ },
+ "web-yoffe_propiedades-9876015-Terreno-en-Venta-en-Santa-Rosa-Fernandez-Mendía": {
+  "direccion": "Fernández Mendía"
+ },
+ "web-francofiordapropiedades-7068755-Terreno-en-Venta-en-Toay-Av-13-de-Caballería-Oeste-y": {
+  "direccion": "Av. 13 de Caballería Oeste casi Av. 13 de Caballería Norte"
+ },
+ "web-fernandezpropiedades-8146679-Casa-en-Venta-en-Toay-CLUB-DE-CAMPO-CUESTA-DEL-SUR-1": {
+  "direccion": "La Cuesta del Sur",
+  "sup_total": null,
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "ml-MLA3726894748": {
+  "direccion": "La Cuesta del Sur",
+  "sup_total": null,
+  "duplicadoDe": "web-fernandezpropiedades-8146679-Casa-en-Venta-en-Toay-CLUB-DE-CAMPO-CUESTA-DEL-SUR-1"
+ },
+ "web-fernandezpropiedades-7391459-Terreno-en-Venta-en-Toay-Martin-pescador-a-metros-de": {
+  "direccion": "Martín Pescador, a metros de Av. Perón"
+ },
+ "web-pellegrinobienesraices-lote-sobre-calle-jv-gonzalez-centro": {
+  "direccion": "J. V. González entre 9 de Julio y Quintana"
+ },
+ "web-pellegrinobienesraices-loteo-en-lowo-che-siete-colores-pato-colorado-chingolo-misto": {
+  "direccion": "Siete Colores, Pato Colorado, Chingolo y Misto, Lowo Che"
+ },
+ "web-pellegrinobienesraices-terreno-2-de-abril-y-aconcagua-frente-al-nuevo-hospital": {
+  "direccion": "2 de Abril y Aconcagua"
+ },
+ "web-pellegrinobienesraices-loteo-villa-del-sol-colonos-pampeanos": {
+  "direccion": "Villa del Sol, Colonos Pampeanos"
+ },
+ "web-pellegrinobienesraices-loteo-amanecer-toay": {
+  "direccion": "Cabildo, Uspallata, 25 de Mayo y Balcarce"
+ },
+ "web-pellegrinobienesraices-loteo-sobre-calle-uruguay-esq-bulzani-colonos-pampeanos": {
+  "direccion": "Av. Uruguay esquina Bulzani"
+ },
+ "web-pellegrinobienesraices-casa-a-terminar-en-la-cuesta-del-sur": {
+  "direccion": "Águila esquina Puma Sur, La Cuesta del Sur",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-pellegrinobienesraices-9-de-julio-735-centro": {
+  "sup_total": 300
+ },
+ "web-pellegrinobienesraices-bolivar-451-villa-elvina": {
+  "sup_total": 300
+ },
+ "web-perloinmobiliaria-10": {
+  "direccion": "Mitre, frente a la plaza",
+  "sup_total": 456,
+  "lat": -36.67564,
+  "lon": -64.37851,
+  "precision": "altura"
+ },
+ "web-perloinmobiliaria-38": {
+  "direccion": "Paraná, Tomás Mason Norte"
+ },
+ "web-moranvillabr-casa-departamento-en-venta-jose-luro-1559-santa-rosa": {
+  "tipo": "casa",
+  "sup_total": 510,
+  "sup_cubierta": 127.8,
+  "dorm": 4
+ },
+ "web-moranvillabr-savioli-entre-apostol-juan-y-calo-santa-rosa": {
+  "direccion": "Savioli entre Apóstol Juan y Calo",
+  "duplicadoDe": "web-mariapicoinmobiliaria--Calo-y-Apóstol-Juan"
+ },
+ "web-moranvillabr-churrinche-entre-cardenal-amarillo-y-misto": {
+  "direccion": "Churrinche entre Cardenal Amarillo y Misto, Lowo Che"
+ },
+ "web-moranvillabr-soloa-entre-catamarca-y-jujuy-en-una-zona-de-expansion-con-g": {
+  "direccion": "Soloa entre Catamarca y Jujuy"
+ },
+ "web-moranvillabr-moreno-a-metros-de-av-13-de-caballeria-asfalto": {
+  "direccion": "Moreno, a metros de Av. 13 de Caballería",
+  "duplicadoDe": "zp-60027580"
+ },
+ "web-moranvillabr-altos-de-payun": {
+  "direccion": "Altos del Payún"
+ },
+ "web-moranvillabr-2-terrenos-en-venta-la-cuesta-del-sur": {
+  "direccion": "La Cuesta del Sur"
+ },
+ "web-moranvillabr-loteo-en-toay-sobre-calle-lher": {
+  "direccion": "Lher"
+ },
+ "web-leonardolang.inmobiliaria-8697860-Terreno-en-Venta-en-Villa-Tomás-Mason-Norte-y-Sur-An": {
+  "direccion": "Antártida Argentina 1503"
+ },
+ "web-masinmobiliaria-242388": {
+  "direccion": "Av. 13 de Caballería Oeste"
+ },
+ "web-dominguezdai-10327608-Terreno-en-Venta-en-Toay-Loteo-La-33,-Cabildo-entre": {
+  "direccion": "Cabildo entre Falucho y Rivera"
+ },
+ "web-dominguezdai-10332063-Terreno-en-Venta-en-Toay-Loteo-Don-Angel-en-Paraje-": {
+  "direccion": "Valle Nereco y Médano Cortado, loteo Don Ángel",
+  "lat": -36.68607,
+  "lon": -64.38145,
+  "precision": "barrio"
+ },
+ "web-dominguezdai-14347968-Terreno-en-Venta-en-Toay-Carbonerito-entre-Chuña-y-": {
+  "lat": -36.647898,
+  "lon": -64.341981,
+  "precision": "esquina"
+ },
+ "web-dominguezdai-12025907-Departamento-en-Venta-en-Capital-Uruguay-y-Mitre,-1": {
+  "lat": -36.6253171,
+  "lon": -64.2912082,
+  "precision": "esquina"
+ },
+ "web-dominguezdai-14420903-Terreno-en-Venta-en-Toay-Rafael-Soloa-entre-Falucho": {
+  "lat": -36.6632128,
+  "lon": -64.3799093,
+  "precision": "esquina"
+ },
+ "web-inmobiliaria.robertoflores-10472138": {
+  "direccion": "Av. 13 de Caballería Oeste y 25 de Mayo",
+  "sup_total": 1069.47
+ },
+ "web-inmobiliaria.robertoflores-10074918": {
+  "localidad": "Toay"
+ },
+ "web-pinogalant-8417188": {
+  "localidad": "Toay",
+  "direccion": "Lher"
+ },
+ "web-pinogalant-9087295": {
+  "localidad": "Toay",
+  "duplicadoDe": "web-ascheribienesraices-terreno-en-calle-pato-argentino"
+ },
+ "web-pinogalant-13195284": {
+  "direccion": "La Cuesta del Sur",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-pinogalant-12422640": {
+  "direccion": "Tero y Loica Pampeana"
+ },
+ "web-inmobiliaria.cairnie-departamentos-av-espana-esquina-dante-alighieri": {
+  "dorm": 2,
+  "sup_total": 168.64,
+  "sup_cubierta": null
+ },
+ "web-ascheribienesraices-casa-a-metros-de-av-belgrano": {
+  "dorm": 3,
+  "direccion": "A metros de Av. Belgrano y Av. Argentino Valle"
+ },
+ "web-ascheribienesraices-casa-en-cuesta-del-sur": {
+  "direccion": "La Cuesta del Sur",
+  "sup_cubierta": 220,
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-ascheribienesraices-terreno-en-cuesta-del-sur": {
+  "direccion": "La Cuesta del Sur",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-ascheribienesraices-duplex-en-calle-ohiggins-410": {
+  "direccion": "O'Higgins 410"
+ },
+ "web-ascheribienesraices-terreno-en-calles-pato-argentino-y-siete-colores": {
+  "direccion": "Cerca de Pato Colorado y Siete Colores",
+  "lat": -36.65366,
+  "lon": -64.32306,
+  "precision": "barrio"
+ },
+ "web-ascheribienesraices-terrenos-sobre-av-peron-y-calle-hernandez": {
+  "direccion": "Av. Perón y Hernández"
+ },
+ "web-ascheribienesraices-loteo-villa-amadeo-a-metros-de-palacios": {
+  "direccion": "Villa Amadeo, a metros de Av. Palacios",
+  "lat": -36.6294,
+  "lon": -64.2578,
+  "precision": "barrio"
+ },
+ "web-ascheribienesraices-duplex-en-barrio-procrear": {
+  "direccion": "Barrio Procrear"
+ },
+ "web-ascheribienesraices-casa-en-empleados-de-comercio": {
+  "direccion": "Barrio Empleados de Comercio"
+ },
+ "web-ascheribienesraices-terreno-en-calle-rafael-soloa": {
+  "direccion": "Soloa esquina Falucho"
+ },
+ "web-ascheribienesraices-terreno-en-calles-san-juan-y-manuel-gomez-ortiz": {
+  "localidad": "Toay"
+ },
+ "web-ascheribienesraices-terreno-en-lemu-cuyen": {
+  "direccion": "Lemu Cuyen"
+ },
+ "web-tierrabuenainmobiliaria-#p-gonzalez": {
+  "lat": -36.6238755,
+  "lon": -64.2962482,
+  "precision": "ficha"
+ },
+ "web-tierrabuenainmobiliaria-#p-schmidt": {
+  "lat": -36.6294522,
+  "lon": -64.2593449,
+  "precision": "ficha"
+ },
+ "web-tierrabuenainmobiliaria-#p-lowoche": {
+  "direccion": "Carancho entre Golondrina y Cardenal Amarillo, Lowo Che"
+ },
+ "web-tierrabuenainmobiliaria-#p-nvesquina": {
+  "direccion": "J. L. Borges esquina E. Civit, Nueva Vista",
+  "lat": -36.6462321,
+  "lon": -64.3099796,
+  "precision": "ficha"
+ },
+ "web-tierrabuenainmobiliaria-#p-nuevavista": {
+  "direccion": "Loteo Nueva Vista"
+ },
+ "web-tierrabuenainmobiliaria-#p-portalsur": {
+  "direccion": "Savioli Sur entre San Cayetano y Madre María"
+ },
+ "web-tierrabuenainmobiliaria-#p-cuesta": {
+  "direccion": "Aguilucho Sur, La Cuesta del Sur",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "ig-inmorivera-DfI9aC3lE2v": {
+  "lat": -36.6666306,
+  "lon": -64.3759628,
+  "precision": "ficha"
+ },
+ "web-inmobiliaria.cairnie-casa-roque-saenz-pena-n-786-santa-rosa-la-pampa": {
+  "estado": "reservado"
+ },
+ "ig-lachacrainmobiliarios-DgXo6QqkQEv": {
+  "direccion": "Sarmiento, a la altura de Sáenz Peña"
+ },
+ "ig-bonjourneginmobiliarios-DgKu8jRnJWD": {
+  "direccion": "Av. Felice 15 esquina Av. Perón"
+ },
+ "ig-ascheribienesraices-Dgixu4EAJhX": {
+  "direccion": "José Luro y México",
+  "duplicadoDe": "web-ascheribienesraices-casa-en-calle-jose-luro"
+ },
+ "ig-kenfnegociosinmobiliarios-Dfr2Ym-lqnC": {
+  "localidad": "Toay"
+ },
+ "ig-moranvillabr-DhQALk1pO_m": {
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio",
+  "duplicadoDe": "web-moranvillabr-la-cuesta-del-sur-preciosa-forestacion"
+ },
+ "ig-inmobiliaria.robertoflores-DgJA-j0hxyh": {
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "ig-marcelamercadoinmo-Dgus2A1JHyo": {
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio",
+  "duplicadoDe": "web-pellegrinobienesraices-casa-a-terminar-en-la-cuesta-del-sur"
+ },
+ "ig-ascheribienesraices-DhEGGUVsnG5": {
+  "lat": -36.6294,
+  "lon": -64.2578,
+  "precision": "barrio",
+  "duplicadoDe": "web-ascheribienesraices-loteo-villa-amadeo-a-metros-de-palacios"
+ },
+ "ig-bonjourneginmobiliarios-Dfm5dGsiZAy": {
+  "lat": -36.6294,
+  "lon": -64.2578,
+  "precision": "barrio"
+ },
+ "ig-solbeascoecheasi-Dg8Xov6m_G6": {
+  "direccion": "Lher"
+ },
+ "ig-jesicamorenoinmo-Dekiqf8D_pV": {
+  "localidad": "Toay"
+ },
+ "ig-rhnegociosinmobiliarios-DgcZkK8pTHC": {
+  "localidad": "Toay"
+ },
+ "ig-inmobiliaria.monicaemilio-DfcP8abClnM": {
+  "lat": -36.62307,
+  "lon": -64.291854,
+  "precision": "esquina",
+  "duplicadoDe": "ig-quehueinmobiliaria-DgvK2rKybk3"
+ },
+ "web-pinogalant-6683706": {
+  "lat": -36.65539,
+  "lon": -64.34136,
+  "precision": "exacta"
+ },
+ "web-mariapicoinmobiliaria-14583481-Departamento-en-Venta-en-Villa-Alonso-Santa-Fe-al-3": {
+  "direccion": "Santa Fe 346",
+  "lat": -36.6173,
+  "lon": -64.28,
+  "precision": "altura"
+ },
+ "zp-59791454": {
+  "direccion": "Av. Circunvalación Santiago Marzo Este 164",
+  "lat": -36.61912,
+  "lon": -64.27005,
+  "precision": "altura"
+ },
+ "ig-inmobiliariarohwain-DerSUs_EeER": {
+  "lat": -36.654527,
+  "lon": -64.322045,
+  "precision": "calle"
+ },
+ "ig-nicolashus_-DfUgqxRFrv1": {
+  "lat": -36.668876,
+  "lon": -64.384422,
+  "precision": "barrio"
+ },
+ "web-pellegrinobienesraices-avda-santiago-marzo-sur-nro-96-barrio-jardin": {
+  "lat": -36.62837,
+  "lon": -64.30517,
+  "precision": "altura",
+  "duplicadoDe": "web-masinmobiliaria-243169"
+ },
+ "web-rhnegociosinmobiliarios-casa-en-venta-a-estrenar-en-toay-en-calle-uspallata-no-357-e": {
+  "direccion": "Uspallata 357, entre Alvear y Catamarca",
+  "lat": -36.66325,
+  "lon": -64.37545,
+  "precision": "altura"
+ },
+ "web-pinogalant-7898595": {
+  "direccion": "Rondeau esquina Brown"
+ },
+ "ig-marcelamercadoinmo-DgLEoJ5mgQu": {
+  "lat": -36.6704,
+  "lon": -64.3797,
+  "precision": "calle"
+ },
+ "ig-moranvillabr-DhD7tApkdto": {
+  "direccion": "Tito Furst casi Pato Argentino",
+  "sup_total": 2465,
+  "lat": -36.658573,
+  "lon": -64.3666,
+  "precision": "ficha",
+  "duplicadoDe": "web-moranvillabr-cabildo-casi-pato-argentino"
+ },
+ "ig-perloinmobiliaria-DgufxXkTSfW": {
+  "lat": -36.659,
+  "lon": -64.352,
+  "precision": "altura"
+ },
+ "web-ascheribienesraices-terreno-en-calle-martin-pescador-287": {
+  "lat": -36.64715,
+  "lon": -64.33634,
+  "precision": "altura"
+ },
+ "ig-ascheribienesraices-DeMh20ERfFu": {
+  "lat": -36.655,
+  "lon": -64.3536,
+  "precision": "altura"
+ },
+ "ig-moranvillabr-DhN24OcH9Cn": {
+  "lat": -36.6437,
+  "lon": -64.3367,
+  "precision": "altura"
+ },
+ "web-perloinmobiliaria-15": {
+  "lat": -36.586,
+  "lon": -64.2886,
+  "precision": "altura"
+ },
+ "web-leonardolang.inmobiliaria-8700627-Terreno-en-Venta-en-Santa-Rosa-Eva-Perón-al-2800": {
+  "lat": -36.588,
+  "lon": -64.2813,
+  "precision": "altura"
+ },
+ "web-ascheribienesraices-casa-en-calle-sansinanea": {
+  "lat": -36.6455,
+  "lon": -64.26215,
+  "precision": "altura"
+ },
+ "ig-inmobiliaria.normavilla-Df4yrgOHK8H": {
+  "duplicadoDe": "web-inmobiliaria.normavilla-casa-nuevo-origen-llave-en-mano"
+ },
+ "web-moranvillabr-antartida-argentina-370-entre-gobernador-duval-y-catamarca": {
+  "tipo": "terreno"
+ },
+ "web-inmobiliaria.robertoflores-10207067": {
+  "direccion": "Federico Lher"
+ },
+ "web-inmobiliaria.robertoflores-10108088": {
+  "direccion": "Pecho Colorado 656"
+ },
+ "web-inmobiliaria.robertoflores-9102337": {
+  "direccion": "La Cuesta del Sur"
+ },
+ "web-inmobiliaria.robertoflores-6769238": {
+  "direccion": "Pincén y Jones"
+ },
+ "web-franconegociosinmobiliarios-depto-dos-dorm-c-cochera-credil-38-2": {
+  "direccion": "Villegas 260"
+ },
+ "web-leonardolang.inmobiliaria-13714567-Casa-en-Venta-en-Centro-Leguizamón-y-Av.-España": {
+  "direccion": "Leguizamón y Av. España"
+ },
+ "web-leonardolang.inmobiliaria-n---Club-de-Campo-La-Macarena": {
+  "direccion": "Limonera Grande, Club de Campo La Macarena"
+ },
+ "web-masinmobiliaria-242940": {
+  "direccion": "Doering 1215",
+  "titulo": "Casa quinta en Doering 1215"
+ },
+ "web-masinmobiliaria-244149": {
+  "excluir": "complejo de 4 departamentos"
+ },
+ "web-masinmobiliaria-244499": {
+  "excluir": "local y dos departamentos"
+ },
+ "web-pampaurbana-ayala-327": {
+  "excluir": "complejo de departamentos"
+ },
+ "ig-alberdi.inmo-DfstRnkPWxy": {
+  "excluir": "complejo de departamentos"
+ },
+ "ig-realenegociosinmobiliarios-DgKsQ_plS41": {
+  "excluir": "complejo de 4 departamentos"
+ },
+ "web-pellegrinobienesraices-hilario-lagos-725-centro": {
+  "excluir": "estudio comercial"
+ },
+ "web-moranvillabr-%f0%9f%8f%a2-departamentos-2-ambientes-cocheras-en-venta-villa-del-busto": {
+  "sup_total": null,
+  "direccion": "Tomás Mason 539"
+ },
+ "ig-llaullincampos_inmobiliaria-Dc1M2JODZlV": {
+  "direccion": "General Pico, Edificio Malena"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-hornero-6183": {
+  "localidad": "Toay"
+ },
+ "web-masinmobiliaria-242975": {
+  "localidad": "Santa Rosa"
+ },
+ "web-masinmobiliaria-242995": {
+  "localidad": "Toay",
+  "lat": -36.6465497,
+  "lon": -64.3344221,
+  "precision": "esquina"
+ },
+ "web-dominguezdai-12441329-Terreno-en-Venta-en-Toay-Loteo-Don-Angel-sobre-Valle-Nereco": {
+  "lat": -36.68607,
+  "lon": -64.38145,
+  "precision": "barrio"
+ },
+ "web-ascheribienesraices-casa-quinta-en-la-cuesta-del-sur": {
+  "direccion": "La Cuesta del Sur",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242362": {
+  "lat": -36.6294,
+  "lon": -64.2578,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242363": {
+  "lat": -36.6294,
+  "lon": -64.2578,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242380": {
+  "lat": -36.732099,
+  "lon": -64.2813734,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242438": {
+  "lat": -36.732099,
+  "lon": -64.2813734,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242446": {
+  "lat": -36.732099,
+  "lon": -64.2813734,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242410": {
+  "direccion": "Raúl D'Atri entre M. E. Walsh y Violeta Parra, El Faro",
+  "lat": -36.63591,
+  "lon": -64.32854,
+  "precision": "altura"
+ },
+ "web-masinmobiliaria-242430": {
+  "lat": -36.6661567,
+  "lon": -64.3775095,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242431": {
+  "lat": -36.6661567,
+  "lon": -64.3775095,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242425": {
+  "lat": -36.6628557,
+  "lon": -64.381344,
+  "precision": "calle",
+  "duplicadoDe": "web-dominguezdai-10340915-Terreno-en-Venta-en-Toay-Rosignolo-entre-Falucho-y-Rivera,-Cortaderas-III"
+ },
+ "web-masinmobiliaria-242426": {
+  "lat": -36.6618746,
+  "lon": -64.3823686,
+  "precision": "calle",
+  "duplicadoDe": "web-dominguezdai-10340923-Terreno-en-Venta-en-Toay-Frank-entre-Falucho-y-Rivera,-Cortaderas-III"
+ },
+ "web-masinmobiliaria-242466": {
+  "direccion": "Lía Martín entre Lher y Crespo, Villa Pilar",
+  "lat": -36.6813773,
+  "lon": -64.3729407,
+  "precision": "calle",
+  "duplicadoDe": "web-dominguezdai-10332259-Terreno-en-Venta-en-Toay-Lia-Martin-entre-Lher-y-Crespo.-Lote-9-Villa-Pilar-Primera-etapa"
+ },
+ "web-masinmobiliaria-242480": {
+  "lat": -36.6236375,
+  "lon": -64.3314844,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242487": {
+  "lat": -36.6316525,
+  "lon": -64.2584378,
+  "precision": "barrio"
+ },
+ "web-masinmobiliaria-242458": {
+  "direccion": "Mara Sur, La Cuesta del Sur",
+  "lat": -36.71962,
+  "lon": -64.27843,
+  "precision": "calle"
+ },
+ "web-masinmobiliaria-242472": {
+  "direccion": "Yarará Sur, La Cuesta del Sur",
+  "lat": -36.71795,
+  "lon": -64.2717,
+  "precision": "calle"
+ },
+ "web-masinmobiliaria-242941": {
+  "lat": -36.7229,
+  "lon": -64.2819,
+  "precision": "calle"
+ },
+ "web-masinmobiliaria-242488": {
+  "lat": -36.65904,
+  "lon": -64.37009,
+  "precision": "calle"
+ },
+ "web-masinmobiliaria-242503": {
+  "direccion": "Bolívar, Uspallata y O'Higgins"
+ },
+ "web-perloinmobiliaria-64": {
+  "direccion": "Guillermo Evangelista",
+  "localidad": "Santa Rosa"
+ },
+ "web-inmobiliaria.cairnie-casa-catrilo-3155-santa-rosa-la-pampa": {
+  "duplicadoDe": "web-fernandezpropiedades-7381987-Casa-en-Venta-en-Santa-Rosa-Catriló-al-3100"
+ },
+ "web-masinmobiliaria-242968": {
+  "duplicadoDe": "web-fernandezpropiedades-7381987-Casa-en-Venta-en-Santa-Rosa-Catriló-al-3100"
+ },
+ "web-fernandezpropiedades-7381987-Casa-en-Venta-en-Santa-Rosa-Catriló-al-3100": {
+  "direccion": "Catriló 3155"
+ },
+ "ig-gallegocazauxnegocios-DfA6wQjjmVO": {
+  "duplicadoDe": "zp-60677572"
+ },
+ "ig-gracielaperezinmobiliaria-DgYsFXjGBNL": {
+  "duplicadoDe": "ml-MLA2343081395"
+ },
+ "ig-rhnegociosinmobiliarios-DgfRiUDJUzq": {
+  "duplicadoDe": "ml-MLA2343081395"
+ },
+ "ml-MLA2343081395": {
+  "direccion": "José Ingenieros 958"
+ },
+ "zp-59791449": {
+  "duplicadoDe": "zp-57947209"
+ },
+ "ig-yoffe_propiedades-DgfbHRPDc_O": {
+  "duplicadoDe": "web-yoffe_propiedades-6877618-Casa-en-Venta-en-Santa-Rosa-Almirante-Brown--entre-Neuquén-y-Mendoza"
+ },
+ "ig-yoffe_propiedades-DgfVS6YjdR9": {
+  "duplicadoDe": "web-yoffe_propiedades-8073758-Casa-en-Venta-en-Villa-Alonso-Mocca--al-200"
+ },
+ "web-masinmobiliaria-242682": {
+  "duplicadoDe": "web-dominguezdai-12422276-Casa-en-Venta-en-Santa-Rosa-Rivero-y-Ferrando,-Plan-5000"
+ },
+ "web-dominguezdai-12422276-Casa-en-Venta-en-Santa-Rosa-Rivero-y-Ferrando,-Plan-5000": {
+  "lat": -36.6464515,
+  "lon": -64.2875187,
+  "precision": "esquina"
+ },
+ "web-moranvillabr-casa-en-venta-pedro-pico-1885": {
+  "duplicadoDe": "web-mariapicoinmobiliaria-14549488-Casa-en-Venta-en-Santa-Rosa-Pedro-Pico-al-1800"
+ },
+ "web-mariapicoinmobiliaria-14549488-Casa-en-Venta-en-Santa-Rosa-Pedro-Pico-al-1800": {
+  "direccion": "Pedro Pico 1858, entre Anza y Varela"
+ },
+ "web-alberdi.inmo-dos-unidades-funcionales-en-una-ubicacion-ideal": {
+  "duplicadoDe": "web-alberdi.inmo-casa-en-venta-en-dante-alighieri-1144"
+ },
+ "web-alberdi.inmo-casa-en-venta-toay": {
+  "duplicadoDe": "ig-alberdi.inmo-Dewg50EFq4u"
+ },
+ "ig-ascheribienesraices-Dg7izpkAJ82": {
+  "duplicadoDe": "web-ascheribienesraices-casa-en-calle-sansinanea"
+ },
+ "web-pinogalant-13740749": {
+  "duplicadoDe": "web-ascheribienesraices-casa-en-bella-vista"
+ },
+ "ig-pellegrinobienesraices-DhSjf2OiB0s": {
+  "duplicadoDe": "web-pellegrinobienesraices-sturba-esquina-nicanoff-villa-martita"
+ },
+ "ig-pellegrinobienesraices-DggS5P_jJ4U": {
+  "duplicadoDe": "web-pellegrinobienesraices-martin-pescador-al-200-lowo-che"
+ },
+ "ig-agustinmoranbr-DgfG4THFce6": {
+  "duplicadoDe": "web-perloinmobiliaria-65"
+ },
+ "web-masinmobiliaria-242709": {
+  "duplicadoDe": "web-mariapicoinmobiliaria-8515879-Casa-en-Venta-en-Toay-Benteveo-al-5400"
+ },
+ "web-mariapicoinmobiliaria-8515879-Casa-en-Venta-en-Toay-Benteveo-al-5400": {
+  "direccion": "Benteveo 5412, entre Tordo y Pecho Colorado"
+ },
+ "ig-bonjourneginmobiliarios-DeKjFc2oGdr": {
+  "duplicadoDe": "web-masinmobiliaria-242676"
+ },
+ "web-masinmobiliaria-242175": {
+  "duplicadoDe": "web-masinmobiliaria-243348"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-jujuy-944": {
+  "duplicadoDe": "web-pampaurbana-jujuy-944"
+ },
+ "web-pampaurbana-venta-av-peron-n4225": {
+  "duplicadoDe": "web-pinogalant-9488571"
+ },
+ "web-pinogalant-9488571": {
+  "direccion": "Av. Perón 4225 esquina Túpac Amaru",
+  "sup_total": 7800,
+  "lat": -36.645565,
+  "lon": -64.3290825,
+  "precision": "exacta"
+ },
+ "web-moranvillabr-zenon-mariani-entre-juana-azurduy-y-pedro-imaz": {
+  "duplicadoDe": "zp-57947450"
+ },
+ "web-pampaurbana-claro-en-el-monte-esquina-camino-del-arriero": {
+  "duplicadoDe": "zp-60027580"
+ },
+ "web-moranvillabr-av-ameghino-entre-cerro-negro-y-cerro-bayo": {
+  "duplicadoDe": "zp-60145838"
+ },
+ "web-dominguezdai-14420358-Terreno-en-Venta-en-Toay-Frank-entre-Rivera-y-Faluc": {
+  "lat": -36.6619125,
+  "lon": -64.3822969,
+  "precision": "ficha"
+ },
+ "ig-moranvillabr-DhTOL4xFgS0": {
+  "duplicadoDe": "web-moranvillabr-churrinche-entre-cardenal-amarillo-y-misto"
+ },
+ "ig-moranvillabr-DhJIvf5nzCW": {
+  "duplicadoDe": "web-moranvillabr-liberato-rosas-y-rubio-sur"
+ },
+ "web-masinmobiliaria-242401": {
+  "duplicadoDe": "web-ascheribienesraices-terreno-en-calle-pato-argentino"
+ },
+ "web-pampaurbana-pato-argentino": {
+  "duplicadoDe": "web-ascheribienesraices-terreno-en-calle-pato-argentino"
+ },
+ "ig-pellegrinobienesraices-DhEWexmFIXQ": {
+  "duplicadoDe": "web-pellegrinobienesraices-loteo-amanecer-toay"
+ },
+ "web-pellegrinobienesraices-loteo-don-angel-toay": {
+  "duplicadoDe": "ig-pellegrinobienesraices-DhMEphSAvYo"
+ },
+ "web-franconegociosinmobiliarios-venta-terreno-s-petitero-entre-siete-colores-y-chingolo-toay": {
+  "duplicadoDe": "web-franconegociosinmobiliarios-dos-terrenos-s-pepitero-casi-siete-colores"
+ },
+ "web-pinogalant-7898257": {
+  "duplicadoDe": "web-pampaurbana-av-pedro-luro-esquina-gaich"
+ },
+ "web-moranvillabr-departamento-en-venta-calle-gonzalez-683%f0%9f%93%8d-entre-d": {
+  "duplicadoDe": "web-tierrabuenainmobiliaria-#p-gonzalez"
+ },
+ "web-fernandezpropiedades-8405936-Departamento-en-Venta-en-Santa-Rosa-Villegas-al-200": {
+  "duplicadoDe": "zp-60847721"
+ },
+ "web-dominguezdai-11181388-Departamento-en-Venta-en-Santa-Rosa-Villegas-260,-Edificio-Credil-": {
+  "duplicadoDe": "web-pellegrinobienesraices-villegas-260-dpto-credil-centro"
+ },
+ "ig-franco_negocios_inmobiliarios-DeTSxDWAgOk": {
+  "duplicadoDe": "web-franconegociosinmobiliarios-depto-dos-dorm-c-cochera-credil-38-2"
+ },
+ "web-yoffe_propiedades-7481913-Departamento-en-Venta-en-Bella-Vista-Argentino-Valle-al-700": {
+  "duplicadoDe": "web-masinmobiliaria-243125"
+ },
+ "ig-moranvillabr-DhQzUlXBNaM": {
+  "duplicadoDe": "web-moranvillabr-departamento-de-categoria-en-venta-edificio-caraman-ii"
+ },
+ "ig-moranvillabr-DhQRXsnlupd": {
+  "duplicadoDe": "web-moranvillabr-%f0%9f%8f%a2-departamentos-2-ambientes-cocheras-en-venta-villa-del-busto"
+ },
+ "web-moranvillabr-plumerillo-156": {
+  "duplicadoDe": "web-mariapicoinmobiliaria-8686910-Departamento-en-Venta-en-Santa-Rosa-Plumerillo-al-100"
+ },
+ "web-mariapicoinmobiliaria-8686910-Departamento-en-Venta-en-Santa-Rosa-Plumerillo-al-100": {
+  "direccion": "Plumerillo 156, 2.º piso E"
+ },
+ "ig-moranvillabr-DhF-NLnFq5P": {
+  "duplicadoDe": "web-moranvillabr-bolivia-1455-complejo-la-marianita-duplex-1-dormitorio"
+ },
+ "ig-alberdi.inmo-DezXMTZj1oq": {
+  "duplicadoDe": "web-alberdi.inmo-departamento-en-av-uruguay-660"
+ },
+ "web-alberdi.inmo-departamento-en-av-uruguay-660": {
+  "sup_cubierta": 28,
+  "titulo": "Monoambiente en Av. Uruguay 660"
+ },
+ "web-pinogalant-12431515": {
+  "duplicadoDe": "web-masinmobiliaria-243166"
+ },
+ "web-pampaurbana-santiago-alvarez-2074": {
+  "duplicadoDe": "web-ascheribienesraices-departamento-en-calle-santiago-alvarez-2074"
+ },
+ "web-pampaurbana-av-ameghino-1465": {
+  "duplicadoDe": "web-ascheribienesraices-departamento-en-cooperativa-de-viviendas-pb"
+ },
+ "web-pellegrinobienesraices-leandro-n-alem-171-1e-centro": {
+  "duplicadoDe": "web-masinmobiliaria-243182"
+ },
+ "web-francofiordapropiedades-8040639-Departamento-en-Venta-en-Centro-Centeno-&amp;-Av.-Sa": {
+  "duplicadoDe": "web-mariapicoinmobiliaria-8148652-Departamento-en-Venta-en-Centro-Centeno-esq.-Avenida"
+ },
+ "web-mariapicoinmobiliaria-14988259-Departamento-en-Venta-en-Centro-Don-Bosco-55": {
+  "duplicadoDe": "web-masinmobiliaria-244234"
+ },
+ "ig-inmobiliariaarpigiani-DesT3v_Dvm-": {
+  "duplicadoDe": "web-masinmobiliaria-243193"
+ },
+ "web-masinmobiliaria-242478": {
+  "lat": -36.6419908,
+  "lon": -64.3084443,
+  "precision": "esquina"
+ },
+ "web-masinmobiliaria-242612": {
+  "lat": -36.6172336,
+  "lon": -64.2702162,
+  "precision": "altura"
+ },
+ "web-masinmobiliaria-242641": {
+  "lat": -36.63045,
+  "lon": -64.2832,
+  "precision": "exacta"
+ },
+ "web-masinmobiliaria-242483": {
+  "lat": -36.6020285,
+  "lon": -64.3029039,
+  "precision": "altura"
+ },
+ "web-masinmobiliaria-242482": {
+  "lat": -36.6020285,
+  "lon": -64.3029039,
+  "precision": "altura"
+ },
+ "web-masinmobiliaria-242962": {
+  "lat": -36.65885,
+  "lon": -64.34384,
+  "precision": "altura"
+ },
+ "web-masinmobiliaria-242999": {
+  "lat": -36.6432058,
+  "lon": -64.3397812,
+  "precision": "altura"
+ },
+ "zp-56034182": {
+  "lat": -36.6056158,
+  "lon": -64.2897839,
+  "precision": "esquina"
+ },
+ "zp-60932948": {
+  "lat": -36.6532,
+  "lon": -64.2743,
+  "precision": "altura"
+ },
+ "ig-bonjourneginmobiliarios-Dfr_R5AoKud": {
+  "lat": -36.6212446,
+  "lon": -64.2820881,
+  "precision": "exacta"
+ },
+ "ig-alberdi.inmo-DgaaYRmDPMQ": {
+  "lat": -36.6503379,
+  "lon": -64.2724288,
+  "precision": "esquina"
+ },
+ "web-pinogalant-8699693": {
+  "direccion": "Doradillo, Altos del Payún",
+  "localidad": "Toay",
+  "lat": -36.732099,
+  "lon": -64.2813734,
+  "precision": "barrio"
+ },
+ "web-yoffe_propiedades-7858977-Casa-en-Venta-en-Lowo-Ché-Benteveo-y-Gallinera": {
+  "direccion": "Benteveo y Gallareta",
+  "lat": -36.6481848,
+  "lon": -64.3404044,
+  "precision": "esquina"
+ },
+ "ig-yoffe_propiedades-DgfWHv6DS4J": {
+  "duplicadoDe": "web-yoffe_propiedades-7858977-Casa-en-Venta-en-Lowo-Ché-Benteveo-y-Gallinera"
+ },
+ "zp-59474901": {
+  "localidad": "Toay"
+ },
+ "web-masinmobiliaria-244147": {
+  "dorm": null,
+  "sup_total": null,
+  "sup_cubierta": null,
+  "direccion": "Oliver 556, edificio DÜM",
+  "lat": -36.62263,
+  "lon": -64.2834,
+  "precision": "altura"
+ },
+ "web-masinmobiliaria-244234": {
+  "dorm": 0,
+  "titulo": "Monoambiente en Don Bosco 55"
+ },
+ "web-masinmobiliaria-243166": {
+  "dorm": 0,
+  "titulo": "Monoambiente en Rivadavia 266"
+ },
+ "web-ascheribienesraices-salones-departamentos-en-calle-leguizamon-1520": {
+  "excluir": "salones comerciales con departamentos"
+ },
+ "ig-inmobiscayart-DhBT4GKFoYY": {
+  "lat": -36.62245,
+  "lon": -64.29105,
+  "precision": "altura"
+ },
+ "zp-59433653": {
+  "lat": -36.60539,
+  "lon": -64.27458,
+  "precision": "altura"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-alemania-3150": {
+  "lat": -36.58422,
+  "lon": -64.29974,
+  "precision": "altura"
+ },
+ "ig-ascheribienesraices-DgdD3HmAIly": {
+  "lat": -36.6088492,
+  "lon": -64.2930484,
+  "precision": "altura"
+ },
+ "ig-rhnegociosinmobiliarios-DgZ_WIwpYNO": {
+  "lat": -36.6504489,
+  "lon": -64.345028,
+  "precision": "altura"
+ },
+ "ig-alberdi.inmo-DgXrS4zCdM-": {
+  "lat": -36.6632128,
+  "lon": -64.3799093,
+  "precision": "esquina"
+ },
+ "ig-inmobiscayart-Df17MTWxUM5": {
+  "lat": -36.6805384,
+  "lon": -64.3894921,
+  "precision": "esquina"
+ },
+ "ig-inmorivera-Df0qAbPFP_D": {
+  "lat": -36.6349745,
+  "lon": -64.2716664,
+  "precision": "altura"
+ },
+ "ig-agustinmoranbr-DfkXtyeFtYI": {
+  "lat": -36.628792,
+  "lon": -64.2871736,
+  "precision": "altura"
+ },
+ "ig-inmobiliariapabloemilio.ventas-DgSsEgTxt__": {
+  "lat": -36.6527162,
+  "lon": -64.2747065,
+  "precision": "altura"
+ },
+ "ig-cumobienesraices-DerHqvdoAGk": {
+  "lat": -36.6328215,
+  "lon": -64.3201957,
+  "precision": "altura"
+ },
+ "ig-segurarodriguezinmo-DhBV-nxkhgH": {
+  "lat": -36.6413392,
+  "lon": -64.2793348,
+  "precision": "altura"
+ },
+ "ig-nicolashus_-Dgzkk1JDdV0": {
+  "lat": -36.6578275,
+  "lon": -64.373181,
+  "precision": "altura"
+ },
+ "ig-inmobiliaria.monicaemilio-Dfe0oDtiGwI": {
+  "lat": -36.6289091,
+  "lon": -64.3328777,
+  "precision": "altura"
+ },
+ "ig-alvarez.inmobiliaria1-DggbOVcERr6": {
+  "lat": -36.6311236,
+  "lon": -64.2834209,
+  "precision": "altura"
+ },
+ "ig-pablostaudinger-Dfz6kukGoRd": {
+  "lat": -36.6291032,
+  "lon": -64.2534643,
+  "precision": "altura"
+ },
+ "ig-weigelinmobiliaria-Dg-3KmIn5gt": {
+  "lat": -36.6423894,
+  "lon": -64.3079645,
+  "precision": "altura"
+ },
+ "ig-agustinmoranbr-DgXioU0lc80": {
+  "lat": -36.6002833,
+  "lon": -64.305688,
+  "precision": "altura"
+ },
+ "ig-inmobiscayart-DgVbEKbRL3J": {
+  "lat": -36.6255163,
+  "lon": -64.2755371,
+  "precision": "esquina"
+ },
+ "ig-agustinmoranbr-DgPupglFZmB": {
+  "lat": -36.640076,
+  "lon": -64.2897662,
+  "precision": "esquina"
+ },
+ "ig-weigelinmobiliaria-DhTSIhhEf3f": {
+  "lat": -36.6523066,
+  "lon": -64.2887166,
+  "precision": "esquina"
+ },
+ "web-ascheribienesraices-terreno-en-calle-frotadora-y-medialuna-comun": {
+  "lat": -36.6569696,
+  "lon": -64.3704058,
+  "precision": "esquina"
+ },
+ "web-pinogalant-9488557": {
+  "sup_total": 400
+ },
+ "zp-59791440": {
+  "duplicadoDe": "web-pinogalant-9488557"
+ },
+ "web-dominguezdai-10328777-Quinta-en-Venta-en-Santa-Rosa-MONSEÑOR-SERAFINI--2840": {
+  "duplicadoDe": "web-masinmobiliaria-242973"
+ },
+ "web-pinogalant-8563413": {
+  "direccion": "Pasaje Gatica 144",
+  "sup_total": 200,
+  "lat": -36.6305238,
+  "lon": -64.30685609999999,
+  "precision": "ficha"
+ },
+ "web-masinmobiliaria-242683": {
+  "duplicadoDe": "web-pinogalant-8563413"
+ },
+ "zp-54455684": {
+  "direccion": "Zitarrosa"
+ },
+ "web-masinmobiliaria-243191": {
+  "direccion": "Lisandro de la Torre 46"
  }
 }

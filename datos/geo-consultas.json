@@ -9,7 +9,7 @@
   "a": "D. Gentili 900"
  },
  "web-fernandezpropiedades-13969504-Casa-en-Venta-en-Centro-1-de-mayo--33": {
-  "a": "1 de mayo 33"
+  "a": "1 de Mayo 33"
  },
  "web-fernandezpropiedades-13730196-Departamento-en-Venta-en-Butaló-1,-2,-3-Los-Chañare": {
   "a": "Los Chañares 100"
@@ -63,10 +63,13 @@
   "a": "Coronel Gil 200"
  },
  "web-yoffe_propiedades-6754379-Terreno-en-Venta-en-Santa-Rosa-Robotti-Casi-Uruguay": {
-  "a": "calles Felice y a 30"
+  "x": [
+   "Robotti",
+   "Uruguay"
+  ]
  },
  "web-yoffe_propiedades-5266861-Terreno-en-Venta-en-Santa-Rosa-Plumerillo,-Paul-Harr": {
-  "a": "s10.000 y saldo hasta 48"
+  "a": "Plumerillo, Paul Harris, Fernandez Mendía"
  },
  "web-yoffe_propiedades-6647904-Terreno-en-Venta-en-Santa-Rosa-Corona-Martinez--al-2": {
   "a": "Corona Martinez 200"
@@ -75,7 +78,7 @@
   "a": "Independencia 1100, Toay"
  },
  "web-yoffe_propiedades-9876015-Terreno-en-Venta-en-Santa-Rosa-Fernandez-Mendía": {
-  "a": "Parcela 17"
+  "a": "Fernandez Mendía"
  },
  "web-dominguezdai-10327608-Terreno-en-Venta-en-Toay-Loteo-La-33,-Cabildo-entre": {
   "a": "La 33, Toay"
@@ -87,10 +90,14 @@
   "a": "Savioli 2140"
  },
  "web-inmobiliaria.robertoflores-10590106": {
-  "a": "Edmundo Ribero 1968"
+  "a": "Edmundo Rivero 1968"
  },
  "web-inmobiliaria.robertoflores-10472138": {
-  "a": "Av. 13 de Caballeria Oeste y 25, Toay"
+  "x": [
+   "13 de Caballeria Oeste",
+   "25"
+  ],
+  "toay": true
  },
  "web-inmobiliaria.robertoflores-10450004": {
   "a": "Alelíes 912"
@@ -99,25 +106,23 @@
   "a": "Alberdi 2024"
  },
  "web-inmobiliaria.robertoflores-10088058": {
-  "a": "Avda San Martin 718, Toay"
+  "x": [
+   "Juan D. Perón",
+   "Gallareta"
+  ],
+  "toay": true
  },
  "web-inmobiliaria.robertoflores-5989510": {
   "a": "Larrea 435"
  },
- "web-inmobiliaria.robertoflores-5368142": {
-  "a": "Avda San Martin 718"
- },
  "web-moranvillabr-casa-en-venta-pedro-pico-1885": {
-  "a": "PEDRO PICO 1885"
+  "a": "Pedro Pico 1885"
  },
  "web-moranvillabr-departamento-de-categoria-en-venta-edificio-caraman-ii": {
   "a": "Villegas 36"
  },
  "web-moranvillabr-caraman-ii-villegas-36-entre-alsina-y-sarmiento-7-piso-a": {
   "a": "Villegas 36"
- },
- "web-moranvillabr-terreno-en-venta-altos-del-faro": {
-  "a": "Falucho 717"
  },
  "web-moranvillabr-sarmiento-428-%c2%b7-edificio-caraman-iii-%c2%b7-5-piso-dto-": {
   "a": "Sarmiento 428"
@@ -126,7 +131,7 @@
   "a": "Paul Harris 701"
  },
  "web-moranvillabr-casa-departamento-en-venta-jose-luro-1559-santa-rosa": {
-  "a": "JOSÉ LURO 1559"
+  "a": "José Luro 1559"
  },
  "web-moranvillabr-falucho-717-entre-av-uruguay-y-don-bosco": {
   "a": "Falucho 717"
@@ -135,28 +140,19 @@
   "a": "Antártida Argentina 370"
  },
  "web-moranvillabr-departamento-en-venta-calle-gonzalez-683%f0%9f%93%8d-entre-d": {
-  "a": "GONZÁLEZ 683"
+  "a": "González 683"
  },
  "web-moranvillabr-melvin-jones-2827-entre-montaldo-y-valerga": {
   "a": "Melvin Jones 2827"
  },
  "web-moranvillabr-moreno-a-metros-de-av-13-de-caballeria-asfalto": {
-  "a": "metros de Av. 13"
+  "a": "metros de Av. 13, Toay"
  },
  "web-moranvillabr-almirante-brown-140-3-b-santa-rosa-la-pampa": {
   "a": "Almirante Brown 140"
  },
- "web-moranvillabr-churrinche-entre-cardenal-amarillo-y-misto": {
-  "a": "WhatsApp 7 8 9 10"
- },
  "web-moranvillabr-plumerillo-156": {
   "a": "Plumerillo 156"
- },
- "web-moranvillabr-2-terrenos-en-venta-la-cuesta-del-sur": {
-  "a": "Villa Bienes Raíces 9 10, Toay"
- },
- "web-moranvillabr-soloa-entre-catamarca-y-jujuy-en-una-zona-de-expansion-con-g": {
-  "a": "Morán Villa Bienes Raíces 10, Toay"
  },
  "web-moranvillabr-villegas-36-entre-alsina-y-sarmiento-5-piso-a": {
   "a": "Villegas 36"
@@ -166,9 +162,6 @@
  },
  "web-moranvillabr-avenida-pedro-luro-2468-esquina-borrego": {
   "a": "Avenida Pedro Luro 2468"
- },
- "web-moranvillabr-la-cuesta-del-sur-en-esquina": {
-  "a": "Morán Villa Bienes Raíces 13, Toay"
  },
  "web-rhnegociosinmobiliarios-casa-en-venta-a-estrenar-en-toay-en-calle-uspallata-no-357-e": {
   "a": "Uspallata 357, Toay"
@@ -195,22 +188,16 @@
   "a": "Namuncura 495"
  },
  "web-alberdi.inmo-departamento-en-venta-san-luis-al-800": {
-  "a": "SAN LUIS 800"
+  "a": "San Luis 800"
  },
  "web-alberdi.inmo-departamento-en-av-uruguay-660": {
-  "a": "AV URUGUAY 660"
+  "a": "Av Uruguay 660"
  },
  "web-alberdi.inmo-casa-en-alamos-de-primavera-655": {
   "a": "Álamos de Primavera 655"
  },
  "web-alberdi.inmo-casa-en-venta-en-dante-alighieri-1144": {
   "a": "Dante Alighieri 1144"
- },
- "web-ascheribienesraices-departamento-en-calle-sarachaga-369": {
-  "a": "Sarachaga 369"
- },
- "web-ascheribienesraices-departamento-en-calle-las-dunas-36": {
-  "a": "Las Dunas 36"
  },
  "web-ascheribienesraices-casa-en-calle-sansinanea": {
   "a": "Sansinanea 1648"
@@ -234,7 +221,7 @@
   "a": "Rivadavia 335"
  },
  "web-ascheribienesraices-casa-en-calle-berutti": {
-  "a": "Berutti 178, Toay"
+  "a": "Beruti 178, Toay"
  },
  "web-ascheribienesraices-departamento-en-calle-rivadavia-335-2": {
   "a": "Rivadavia 335"
@@ -243,7 +230,7 @@
   "a": "Paul Harris 458"
  },
  "web-ascheribienesraices-terreno-en-calle-martin-pescador-287": {
-  "a": "Martin Pescador 287"
+  "a": "Martin Pescador 287, Toay"
  },
  "web-ascheribienesraices-casa-en-calle-constituyentes-1130": {
   "a": "Constituyentes 1130"
@@ -258,7 +245,7 @@
   "a": "Olascoaga 356"
  },
  "web-ascheribienesraices-departamentos-en-calle-vuelta-de-obligados-1688": {
-  "a": "Vuelta de Obligados 1688"
+  "a": "Vuelta de Obligado 1688"
  },
  "web-ascheribienesraices-casa-en-calle-general-acha-26": {
   "a": "General Acha 26"
@@ -269,11 +256,8 @@
  "web-ascheribienesraices-departamento-en-calle-ferreyra-norte-547": {
   "a": "Ferreyra Norte 547"
  },
- "web-ascheribienesraices-casa-en-calle-general-roca-468": {
-  "a": "General Roca 468"
- },
  "web-ascheribienesraices-duplex-en-calle-ohiggins-410": {
-  "a": "Higgins 410, Toay"
+  "a": "O'Higgins 410, Toay"
  },
  "web-ascheribienesraices-salones-departamentos-en-calle-leguizamon-1520": {
   "a": "Leguizamón 1520"
@@ -297,82 +281,62 @@
   "a": "Alem 354"
  },
  "web-inmobiliaria.normavilla-casa-nuevo-origen-llave-en-mano": {
-  "a": "MANO enero 12"
+  "a": "Alberdi 2855"
  },
  "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios-2": {
-  "a": "BA... septiembre 30"
+  "a": "Garibaldi 267"
  },
  "web-inmobiliaria.normavilla-departamento-en-venta-2-dormitorios": {
-  "a": "BA... septiembre 30"
+  "a": "Garibaldi 267"
  },
  "web-inmobiliaria.normavilla-terreno-en-venta-medidas-225x50-lowo-che": {
-  "a": "LOWO CH... septiembre 30, Toay"
+  "a": "Carancho, Toay"
  },
  "web-inmobiliaria.normavilla-departamento-en-venta-1-dormitorio": {
-  "a": "septiembre 15"
+  "a": "Leandro N. Alem 234"
  },
  "web-inmobiliaria.normavilla-casa-mas-2-locales-comerciales-en-venta": {
-  "a": "septiembre 15"
+  "a": "Avenida General San Martín 624"
  },
  "web-pellegrinobienesraices-villegas-260-dpto-credil-centro": {
-  "a": "VILLEGAS 260"
+  "a": "Villegas 260"
  },
  "web-pellegrinobienesraices-de-ibarbourou-n-85-b-butalo-iii": {
-  "a": "De Ibarbourou 85"
+  "p": "Butaló III"
  },
  "web-pellegrinobienesraices-leandro-n-alem-171-1e-centro": {
-  "a": "LEANDRO N. ALEM 171"
+  "a": "Alem 171"
  },
  "web-pellegrinobienesraices-tomas-mason-al-700-villa-del-busto": {
-  "a": "TOMAS MASON 700"
+  "a": "Tomas Mason 700"
  },
  "web-pellegrinobienesraices-formosa-743-villa-del-busto": {
-  "a": "FORMOSA 743"
+  "a": "Formosa 743"
  },
  "web-pellegrinobienesraices-lisandro-de-la-torre-530-centro": {
-  "a": "LISANDRO DE LA TORRE 530"
+  "a": "Lisandro de la Torre 530"
  },
  "web-pellegrinobienesraices-9-de-julio-735-centro": {
-  "a": "9 de JULIO 735"
+  "a": "9 de Julio 735"
  },
  "web-pellegrinobienesraices-avda-edison-al-800-ntra-sra-de-lujan": {
-  "a": "AVDA EDISON 800"
- },
- "web-pellegrinobienesraices-lote-sobre-calle-jv-gonzalez-centro": {
-  "a": "Gonzalez J. V 270"
+  "a": "Boulevard Tomás Edison 800"
  },
  "web-pellegrinobienesraices-bolivar-451-villa-elvina": {
-  "a": "BOLIVAR 451"
- },
- "web-pellegrinobienesraices-avda-santiago-marzo-sur-nro-96-barrio-jardin": {
-  "a": "Avda Santiago Marzo SUR 96"
+  "a": "Bolivar 451"
  },
  "web-pellegrinobienesraices-avda-luro-265-villa-alonso": {
-  "a": "AVDA LURO 265"
- },
- "web-pellegrinobienesraices-loteo-en-lowo-che-siete-colores-pato-colorado-chingolo-misto": {
-  "a": "Telén 4699, Toay"
- },
- "web-pellegrinobienesraices-terreno-2-de-abril-y-aconcagua-frente-al-nuevo-hospital": {
-  "a": "Aconcagua 798"
- },
- "web-pellegrinobienesraices-polo-productivo-585-loteo-industrial-sobre-r5": {
-  "a": "POLO PRODUCTIVO 585"
- },
- "web-pellegrinobienesraices-lote-en-villa-angela": {
-  "a": "gmail.com Av. España 285, Toay"
- },
- "web-pellegrinobienesraices-loteo-amanecer-toay": {
-  "a": "Cabildo 1001, Toay"
- },
- "web-pellegrinobienesraices-loteo-cuesta-la-malvina-colonos-pampeanos": {
-  "a": "gmail.com Av. España 285"
+  "a": "Avda Luro 265"
  },
  "web-francofiordapropiedades-14553867-Casa-en-Venta-en-Santa-Rosa-Congreso--entre-J.Scmid": {
   "a": "Congreso 386"
  },
  "web-francofiordapropiedades-14547657-Terreno-en-Venta-en-Toay-España-entre-Belgrano-y-Mo": {
-  "a": "Medidas 10, Toay"
+  "x": [
+   "España",
+   "Belgrano"
+  ],
+  "toay": true
  },
  "web-francofiordapropiedades-8638078-Casa-en-Venta-en-Santa-Rosa-Catulo-Castillo--al-600": {
   "a": "Catulo Castillo 600"
@@ -381,10 +345,17 @@
   "a": "Rio Negro 100"
  },
  "web-francofiordapropiedades-9572757-Terreno-en-Venta-en-Santa-Rosa-F.-Gomez-Miranda-&amp": {
-  "a": "dos canchas de Futbol 11"
+  "x": [
+   "Gomez Miranda",
+   "Diego E. Pulcini"
+  ]
  },
  "web-francofiordapropiedades-7068755-Terreno-en-Venta-en-Toay-Av-13-de-Caballería-Oeste-y": {
-  "a": "Av 13 de Caballería Oeste y Av. 13, Toay"
+  "x": [
+   "13 de Caballería Oeste",
+   "13"
+  ],
+  "toay": true
  },
  "web-francofiordapropiedades-8638032-Casa-en-Venta-en-Centro-Pampa--al-700": {
   "a": "Pampa 700"
@@ -392,23 +363,23 @@
  "web-francofiordapropiedades-8047227-Casa-en-Venta-en-Santa-Rosa-Pavon--al-700": {
   "a": "Pavon 700"
  },
- "web-masinmobiliaria-246380-delfin-767": {
-  "a": "delfin 767, Toay"
+ "web-masinmobiliaria-246380": {
+  "a": "Delfin 767, Toay"
  },
- "web-masinmobiliaria-243191-lisandro-de-la-torre-46": {
+ "web-masinmobiliaria-243191": {
   "a": "lisandro de la torre 46"
  },
- "web-masinmobiliaria-242709-benteveo-5412-lowo-che": {
-  "a": "benteveo 5412, Toay"
+ "web-masinmobiliaria-242709": {
+  "a": "Benteveo 5412, Toay"
  },
- "web-masinmobiliaria-244754-dean-funes-675-santa-rosa": {
-  "a": "dean funes 675"
+ "web-masinmobiliaria-244754": {
+  "a": "Dean Funes 675"
  },
- "web-masinmobiliaria-242388-avenida-de-circunvalacion-13-de-caballeria-oeste": {
-  "a": "avenida de circunvalacion 13, Toay"
+ "web-masinmobiliaria-242388": {
+  "a": "Avenida de Circunvalacion 13, Toay"
  },
- "web-masinmobiliaria-244934-corbatita-335": {
-  "a": "corbatita 335, Toay"
+ "web-masinmobiliaria-244934": {
+  "a": "Corbatita 335, Toay"
  },
  "web-pampaurbana-juan-xxiii-1446": {
   "a": "juan xxiii 1446"
@@ -421,9 +392,6 @@
  },
  "web-pampaurbana-sargento-cabral-615": {
   "a": "sargento cabral 615"
- },
- "web-pampaurbana-punta-mogotes-1674": {
-  "a": "punta mogotes 1674"
  },
  "web-pampaurbana-francia-2521": {
   "a": "francia 2521"
@@ -447,7 +415,7 @@
   "a": "Rubio 231"
  },
  "web-pampaurbana-venta-av-peron-n4225": {
-  "a": "AV. PERÓN 4225"
+  "a": "Av. Perón 4225"
  },
  "web-pampaurbana-venta-forchieri-n1149": {
   "a": "Forchieri 1139"
@@ -480,22 +448,22 @@
   "a": "Roque Sáenz Peña 319, Toay"
  },
  "web-pampaurbana-maipu-n1140": {
-  "a": "MAIPÚ 1140"
+  "a": "Maipú 1140"
  },
  "web-pampaurbana-saavedra-n532": {
   "a": "SAAVEDRA 532"
  },
  "web-pampaurbana-pje-el-alpataco-no155": {
-  "a": "PJE EL ALPATACO 155"
+  "a": "Pje El Alpataco 155"
  },
  "web-pampaurbana-falucho": {
-  "a": "La 33, Toay"
+  "a": "Falucho, Toay"
  },
  "web-pampaurbana-falucho-entre-av-13-de-caballeria": {
   "a": "av 13, Toay"
  },
  "web-pampaurbana-casa-e-v-alonso-n1148": {
-  "a": "E. V. ALONSO 1148"
+  "a": "E. V. Alonso 1148"
  },
  "web-pampaurbana-av-ameghino-1465": {
   "a": "av ameghino 1465"
@@ -504,10 +472,10 @@
   "a": "san pablo 186"
  },
  "web-franconegociosinmobiliarios-terrenos-en-toscano-sur-al-600": {
-  "a": "toscano sur 600"
+  "a": "Toscano Sur 600"
  },
  "web-franconegociosinmobiliarios-casa-s-centeno-n-755": {
-  "a": "casa s centeno n 755"
+  "a": "Centeno 755"
  },
  "web-pampaurbana-roque-saenz-pena-941": {
   "a": "Roque Saenz Peña 941"
@@ -516,43 +484,44 @@
   "a": "Urquiza 417"
  },
  "web-pampaurbana-j-newbery-no147": {
-  "a": "J. NEWBERY 147"
+  "a": "J. Newbery 147"
  },
  "web-pampaurbana-roque-saenz-pena-n-o1400": {
-  "a": "ROQUE SÁENZ PEÑA 1400"
+  "a": "Roque Sáenz Peña 1400"
  },
  "web-pampaurbana-lisandro-de-la-torre-n46": {
-  "a": "LISANDRO DE LA TORRE 46"
+  "a": "Lisandro de la Torre 46"
  },
  "web-pampaurbana-argentino-valle-n756": {
-  "a": "ARGENTINO VALLE 756"
+  "a": "Argentino Valle 756"
  },
  "web-pampaurbana-argentino-valle-756-3": {
-  "a": "ARGENTINO VALLE 756"
+  "a": "Argentino Valle 756"
  },
  "web-pampaurbana-santiago-alvarez-2074": {
-  "a": "SANTIAGO ALVAREZ 2074"
+  "a": "Santiago Alvarez 2074"
  },
  "web-perloinmobiliaria-56": {
-  "a": "Plan 3000"
+  "a": "Rio Colorado 1100"
  },
  "web-perloinmobiliaria-10": {
-  "a": "el mercado inmobiliario desde 2023, Toay"
- },
- "web-moranvillabr-savioli-entre-apostol-juan-y-calo-santa-rosa": {
-  "a": "Villegas 36"
+  "a": "Mitre, Toay"
  },
  "web-moranvillabr-hotel-en-venta-cuprum-santa-rosa": {
   "a": "Cuartos de baño 43"
  },
  "web-pampaurbana-ayala-327": {
-  "a": "AYALA 327"
+  "a": "Ayala 327"
  },
  "ml-MLA2263142103": {
-  "a": "Av. 13 De Caballeria Norte - Ara San Juan - Julio Corbalán, Toay"
+  "x": [
+   "Corbalán",
+   "ARA San Juan"
+  ],
+  "toay": true
  },
  "ml-MLA1626289025": {
-  "p": "Calle Soloa, Toay"
+  "a": "Rafael Soloa, Toay"
  },
  "ml-MLA4044675604": {
   "a": "Av. Peron Al 8000, Toay"
@@ -579,7 +548,10 @@
   ]
  },
  "ig-pellegrinobienesraices-DhSjf2OiB0s": {
-  "p": "Sturba esquina Nicanoff, Villa Martita"
+  "x": [
+   "Sturba",
+   "Nicanoff"
+  ]
  },
  "ig-moranvillabr-DhQzUlXBNaM": {
   "a": "Villegas 36"
@@ -606,7 +578,11 @@
   "a": "Coronel Gil 19"
  },
  "ig-ascheribienesraices-DhIxj90gC58": {
-  "a": "Av. 9 de Julio y 13 de Caballería Oeste, Toay"
+  "x": [
+   "9 de Julio",
+   "13 de Caballería Oeste"
+  ],
+  "toay": true
  },
  "ig-konradinversiones-DhGTfA3o20z": {
   "a": "9 de Julio 499"
@@ -626,21 +602,18 @@
    "Gardel"
   ]
  },
- "ig-lachacrainmobiliarios-DhAhGyTEYaZ": {
-  "a": "Av. Santiago Marzo Este 2512"
- },
  "ig-inmobiliaria.robertoflores-Dg2sjfGBma3": {
   "p": "Lowo Che, Toay"
  },
  "ig-lachacrainmobiliarios-Dg-l6WqDzvZ": {
-  "p": "Gatica, barrio Butaló"
+  "p": "Butaló"
  },
  "ig-perloinmobiliaria-Dg8iMK-z3cP": {
   "a": "Paraná 655"
  },
  "ig-gallegocazauxnegocios-Dg8EOo5RLVI": {
   "x": [
-   "M. Luther King",
+   "Luther King",
    "San Pablo"
   ]
  },
@@ -670,18 +643,21 @@
  },
  "ig-ascheribienesraices-Dgixu4EAJhX": {
   "x": [
-   "J. Luro",
+   "José Luro",
    "México"
   ]
  },
  "ig-inmobiliaria.normavilla-Dgh7B2Xlbva": {
-  "a": "Marcelo T. de Alvear 616"
+  "a": "Alvear 616"
  },
  "ig-realenegociosinmobiliarios-Dgh4Lb0lTV-": {
-  "p": "Barrio Atuel I"
+  "p": "Atuel"
  },
  "ig-operacionesinmobiliariastorres-DggU_mtuiSM": {
-  "a": "Pasaje Coronel Pringles 1066"
+  "x": [
+   "Pringles",
+   "Chile"
+  ]
  },
  "ig-rhnegociosinmobiliarios-DgfRiUDJUzq": {
   "x": [
@@ -726,7 +702,10 @@
   "a": "Av. Uruguay 871"
  },
  "ig-bonjourneginmobiliarios-DgKu8jRnJWD": {
-  "a": "Av. Felices 15 esquina Av. Perón"
+  "x": [
+   "Felice",
+   "Perón"
+  ]
  },
  "ig-realenegociosinmobiliarios-DgKsQ_plS41": {
   "a": "Don Bosco 223"
@@ -762,7 +741,7 @@
   "a": "San Luis, Toay"
  },
  "ig-inmobiliaria.robertoflores-DfUg6FNlk2_": {
-  "p": "Barrio Malvinas Argentinas"
+  "p": "Malvinas Argentinas"
  },
  "ig-claveropropiedades-DfYUqOTkbpe": {
   "a": "Apóstol Juan 465"
@@ -840,7 +819,10 @@
   "a": "Macachín 2233"
  },
  "ig-pampaurbana.lp-DgZ-KakEQ8N": {
-  "a": "J. D. Filiberto"
+  "x": [
+   "Filiberto",
+   "Tito Fuertes"
+  ]
  },
  "ig-perloinmobiliaria-DgufxXkTSfW": {
   "a": "Martineta 337, Toay"
@@ -852,7 +834,7 @@
   "a": "Macachin Al 2200"
  },
  "ml-MLA3633227648": {
-  "a": "Gral. Pico 459"
+  "a": "General Pico 459"
  },
  "ml-MLA2343081395": {
   "a": "Jose Ingenieros Al 900"
@@ -864,7 +846,10 @@
   "p": "Maria Elena Walsh, Santa Rosa"
  },
  "ml-MLA1847445997": {
-  "a": "Chile 494 Casi Esquina Brasil."
+  "x": [
+   "Chile",
+   "Brasil"
+  ]
  },
  "ml-MLA1847433511": {
   "a": "San Luis 1075"
@@ -924,7 +909,7 @@
   "a": "1 De Mayo  33"
  },
  "ml-MLA2061627325": {
-  "a": "Datri Al 1500"
+  "a": "Isidoro D'atri 1500"
  },
  "ml-MLA2268226447": {
   "a": "Los Chañares Al 100"
@@ -939,7 +924,7 @@
   "a": "Catriló Al 3100"
  },
  "ml-MLA3726991550": {
-  "a": "D. Gentili Al 900"
+  "a": "Domingo Gentili 900"
  },
  "ml-MLA1948798357": {
   "a": "Chile Al 1100"
@@ -968,8 +953,8 @@
  "web-moranvillabr-cabildo-casi-pato-argentino": {
   "a": "Morán Villa Bienes Raíces 14"
  },
- "web-masinmobiliaria-242669-av-belgrano-norte-620": {
-  "a": "av belgrano norte 620"
+ "web-masinmobiliaria-242669": {
+  "a": "Av Belgrano Norte 620"
  },
  "web-leonardolang.inmobiliaria-15048653-Casa-en-Venta-en-Villa-Elvina-Maestros-Pampeanos-42": {
   "a": "Maestros Pampeanos 421"
@@ -993,7 +978,7 @@
   "a": "Armesto 385"
  },
  "web-leonardolang.inmobiliaria-8697860-Terreno-en-Venta-en-Villa-Tomás-Mason-Norte-y-Sur-An": {
-  "a": "A. Argentina 1035"
+  "a": "Antártida Argentina 1503"
  },
  "web-leonardolang.inmobiliaria-8700627-Terreno-en-Venta-en-Santa-Rosa-Eva-Perón-al-2800": {
   "a": "Eva Perón 2800"
@@ -1059,7 +1044,7 @@
   "a": "Belgrano sur 400"
  },
  "web-pinogalant-7898595": {
-  "a": "BROWN 500, Toay"
+  "a": "Brown 500, Toay"
  },
  "web-pinogalant-8484815": {
   "a": "Alberdi 2148"
@@ -1068,7 +1053,7 @@
   "a": "Rio de La Plata 675"
  },
  "web-pinogalant-8563413": {
-  "a": "GATICA 144"
+  "a": "Gatica 144"
  },
  "web-pinogalant-8696577": {
   "a": "Pedro Pico 1926"
@@ -1086,13 +1071,13 @@
   "a": "Garibaldi 62"
  },
  "web-pinogalant-9612827": {
-  "a": "CONSTITUYENTES 1130"
+  "a": "Constituyentes 1130"
  },
  "web-pinogalant-12431160": {
   "a": "Holgado 1100"
  },
  "web-pinogalant-12431515": {
-  "a": "rivadavia 200"
+  "a": "Rivadavia 200"
  },
  "web-pinogalant-13195209": {
   "a": "Estrada 1100"
@@ -1104,13 +1089,13 @@
   "a": "Cavero 530"
  },
  "web-pinogalant-13740749": {
-  "a": "PAUL HARRIS 400"
+  "a": "Paul Harris 400"
  },
  "web-pinogalant-13744249": {
-  "a": "BROWN 1400, Toay"
+  "a": "Brown 1400, Toay"
  },
  "web-pinogalant-14526667": {
-  "a": "CIVIT 900"
+  "a": "Civit 900"
  },
  "web-pinogalant-14535470": {
   "a": "Pasaje Sfondrini 900"
@@ -1123,9 +1108,6 @@
  },
  "web-tierrabuenainmobiliaria-#p-cuesta": {
   "a": "La Cuesta del Sur 50, Toay"
- },
- "web-moranvillabr-altos-de-payun": {
-  "a": "Morán Villa Bienes Raíces 15"
  },
  "ig-ascheribienesraices-Df2rC8VGSTT": {
   "x": [
@@ -1245,7 +1227,11 @@
   "a": "Avenida San Martín 437"
  },
  "ig-gestionmauriciocalvo-DhI3Yg5IFuV": {
-  "a": "Ganzo, Toay"
+  "x": [
+   "Ganso",
+   "Benteveo"
+  ],
+  "toay": true
  },
  "ig-pspropiedades-Dga__S5RzyD": {
   "a": "San Luis, Toay"
@@ -1533,10 +1519,7 @@
   "a": "General Pico 459"
  },
  "ig-trenelserviciosinmobiliarios-DgXz3LCAAm-": {
-  "x": [
-   "Selva",
-   "Maestros Pampeanos"
-  ]
+  "a": "Jorge Selva Norte"
  },
  "ig-trenelserviciosinmobiliarios-DgPoTzatJfe": {
   "a": "José Ingenieros 1046"
@@ -1596,7 +1579,10 @@
   "a": "Manuel Savio 1426"
  },
  "ig-francofiordapropiedades-DhIr6QqxP2P": {
-  "a": "Berton 2873"
+  "x": [
+   "Bertón",
+   "Mercedes Sosa"
+  ]
  },
  "ig-rodolforosainmobiliaria-DdBymhqOGNV": {
   "x": [
@@ -1629,7 +1615,10 @@
   "a": "Alvear 573"
  },
  "ig-bonjourneginmobiliarios-Df4_GtkILLR": {
-  "a": "Hipólito Yrigoyen 686"
+  "x": [
+   "Yrigoyen",
+   "Oliver"
+  ]
  },
  "ig-ciudadnegociosinmobiliarios-DgLVztSEspu": {
   "a": "Telén 1725"
@@ -1662,7 +1651,10 @@
   ]
  },
  "ig-konradinversiones-DhTG3XKo3yL": {
-  "a": "Cayupán 336"
+  "x": [
+   "Cayupán",
+   "Juana Azurduy"
+  ]
  },
  "ig-konradinversiones-Dg-kzcfIzb8": {
   "x": [
@@ -1671,10 +1663,7 @@
   ]
  },
  "ig-konradinversiones-Dg8PSRvIyIH": {
-  "x": [
-   "Perón",
-   "Circunvalación"
-  ]
+  "p": "Jardín"
  },
  "ig-konradinversiones-DgajC0lo6qr": {
   "a": "Constituyentes 1118"
@@ -1796,12 +1785,6 @@
  "ig-moranvillabr-DhF-NLnFq5P": {
   "a": "Bolivia 1455"
  },
- "ig-moranvillabr-DhD7tApkdto": {
-  "x": [
-   "Cabildo",
-   "Pato Argentino"
-  ]
- },
  "ig-moranvillabr-DhBFv73lvwN": {
   "a": "Avenida Perón 2475"
  },
@@ -1811,17 +1794,14 @@
    "Edison"
   ]
  },
- "ig-marcelamercadoinmo-DgLEoJ5mgQu": {
-  "a": "Yanketruz, Toay"
- },
  "ig-ciudadnegociosinmobiliarios-DfAw1I4knQ_": {
   "a": "Pasteur 1066"
  },
  "ig-inmobiliaria.robertoflores-DfjUfc5DuRE": {
-  "p": "Barrio Malvinas Argentinas"
+  "p": "Malvinas Argentinas"
  },
  "ig-realenegociosinmobiliarios-Df-ESX7FYnz": {
-  "p": "Barrio Nuestra Señora de Luján"
+  "p": "Nuestra Señora de Luján"
  },
  "ig-inmorivera-Df0qAbPFP_D": {
   "a": "Neveu"
@@ -1835,8 +1815,9 @@
  "ig-pellegrinobienesraices-DhEWexmFIXQ": {
   "x": [
    "Cabildo",
-   "Uspallata"
-  ]
+   "25 de Mayo"
+  ],
+  "toay": true
  },
  "ig-gallegocazauxnegocios-Dg_QMHUokoV": {
   "x": [
@@ -1866,13 +1847,16 @@
   "a": "Santiago Marzo 2785"
  },
  "ig-konradinversiones-Dgfn_B3pdwn": {
-  "a": "Avenida Santiago Marzo Este 205"
+  "p": "Villa Amalia"
  },
  "ig-alvarez.inmobiliaria1-DggbOVcERr6": {
   "a": "Pestalozzi"
  },
  "ig-sb_negociosinmobiliarios-Dgdv80zoG2k": {
-  "a": "Utracán 1551"
+  "x": [
+   "Utracán",
+   "Julio Sosa"
+  ]
  },
  "ig-sb_negociosinmobiliarios-Df45AuJIBdn": {
   "a": "Pasaje Mansilla 1100, Toay"
@@ -1902,7 +1886,7 @@
   "a": "Mitre 853, Toay"
  },
  "ig-gonzalez.serviciosinmob-DhQO3pYoGjS": {
-  "a": "Pasaje Triunvirato 509"
+  "a": "Triunvirato 509"
  },
  "ig-mlluchadministracion-DghuSguEX4v": {
   "a": "Rivadavia 235"
@@ -1926,9 +1910,2009 @@
   "a": "Independencia 500"
  },
  "ig-weigelinmobiliaria-DgaL1ENHW1K": {
-  "a": "Pasaje Rojas 500"
+  "p": "Aeropuerto"
  },
  "ig-weigelinmobiliaria-DgQuVooGZzB": {
   "a": "Rivadavia 335"
+ },
+ "web-fernandezpropiedades-8146679-Casa-en-Venta-en-Toay-CLUB-DE-CAMPO-CUESTA-DEL-SUR-1": {
+  "a": "Club de Campo Cuesta del Sur, Toay"
+ },
+ "web-fernandezpropiedades-6502758-Terreno-en-Venta-en-El-Faro-Alelíes": {
+  "a": "Alelíes"
+ },
+ "web-fernandezpropiedades-7391459-Terreno-en-Venta-en-Toay-Martin-pescador-a-metros-de": {
+  "a": "Martin pescador, Toay"
+ },
+ "web-yoffe_propiedades-5401867-Terreno-en-Venta-en-Villa-Santillán-Oeste-Circunvala": {
+  "x": [
+   "Circunvalación",
+   "Policías Territorios Nacionales"
+  ]
+ },
+ "web-yoffe_propiedades-7098030-Terreno-en-Venta-en-Toay-Urquiza-1": {
+  "a": "Urquiza, Toay"
+ },
+ "web-yoffe_propiedades-6864154-Terreno-en-Venta-en-Toay-13-de-Caballería-Oeste-1": {
+  "a": "13 de Caballería Oeste, Toay"
+ },
+ "web-yoffe_propiedades-6893598-Terreno-en-Venta-en-Toay-Calandria-esquina-Puma---La": {
+  "x": [
+   "Calandria",
+   "Puma - La Cuesta"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-10347299-Terreno-en-Venta-en-Toay-Lote-4-Mza-12-La-Macarena": {
+  "a": "Lote 4 Mza 12 La Macarena, Toay"
+ },
+ "web-dominguezdai-10332124-Terreno-en-Venta-en-Toay-Algarrobo-y-Chañar--Villa-": {
+  "x": [
+   "Algarrobo",
+   "Chañar- Villa Pilar Quinta Etapa"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-14420903-Terreno-en-Venta-en-Toay-Rafael-Soloa-entre-Falucho": {
+  "x": [
+   "Rafael Soloa",
+   "Falucho"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-14420358-Terreno-en-Venta-en-Toay-Frank-entre-Rivera-y-Faluc": {
+  "x": [
+   "Frank",
+   "Rivera"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-14347968-Terreno-en-Venta-en-Toay-Carbonerito-entre-Chuña-y-": {
+  "x": [
+   "Carbonerito",
+   "Chuña"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-12025907-Departamento-en-Venta-en-Capital-Uruguay-y-Mitre,-1": {
+  "x": [
+   "Uruguay",
+   "Mitre"
+  ]
+ },
+ "web-inmobiliaria.robertoflores-9969006": {
+  "x": [
+   "Perón",
+   "Felipe Juárez"
+  ],
+  "toay": true
+ },
+ "web-moranvillabr-casa-en-venta-excelente-oportunidad-de-inversion": {
+  "a": "Avenida Antonio Felice"
+ },
+ "web-moranvillabr-la-cuesta-del-sur-preciosa-forestacion": {
+  "a": "La Cuesta del Sur, Toay"
+ },
+ "web-moranvillabr-loteo-barrio-las-artes": {
+  "a": "Eva Perón Este"
+ },
+ "web-moranvillabr-schmidt-entre-chopin-y-verne-villa-amalia": {
+  "a": "Enriqueta Schmidt"
+ },
+ "web-moranvillabr-av-ameghino-entre-cerro-negro-y-cerro-bayo": {
+  "a": "Avenida Ameghino"
+ },
+ "web-moranvillabr-misiones-entre-formosa-y-chaco-cooperativa-de-viviendas": {
+  "a": "Misiones"
+ },
+ "web-moranvillabr-zenon-mariani-entre-juana-azurduy-y-pedro-imaz": {
+  "a": "Zenon Mariani"
+ },
+ "web-moranvillabr-hucal-a-metros-de-telen-entre-alberdi-y-telen": {
+  "a": "Hucal"
+ },
+ "web-moranvillabr-tellez-entre-olga-orozco-y-grassi": {
+  "a": "Baldomero Tellez"
+ },
+ "web-inmobiliaria.cairnie-terreno-festa-santa-rosa-la-pampa": {
+  "x": [
+   "Festa",
+   "Onischuk"
+  ]
+ },
+ "web-inmobiliaria.cairnie-terreno-onischuk-santa-rosa-la-pampa": {
+  "x": [
+   "Onischuck",
+   "Festa"
+  ]
+ },
+ "web-inmobiliaria.cairnie-terreno-luther-king-entre-madre-maria-y-san-cayetano-santa-r": {
+  "x": [
+   "Luther King",
+   "Madre María"
+  ]
+ },
+ "web-inmobiliaria.cairnie-departamentos-av-espana-esquina-dante-alighieri": {
+  "x": [
+   "Dante Alighieri",
+   "España"
+  ]
+ },
+ "web-inmobiliaria.cairnie-terreno-en-barrio-lowo-che-toay": {
+  "x": [
+   "Paloma Torcaza",
+   "Benteveo"
+  ],
+  "toay": true
+ },
+ "web-inmobiliaria.cairnie-terreno-en-calle-camarero-villa-martita": {
+  "x": [
+   "Camarero",
+   "Evangelista"
+  ]
+ },
+ "web-ascheribienesraices-casa-en-calle-jose-luro": {
+  "x": [
+   "José Luro",
+   "México"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calle-tueros": {
+  "x": [
+   "Tueros",
+   "Harris"
+  ]
+ },
+ "web-ascheribienesraices-departamento-en-calle-victoria": {
+  "x": [
+   "Victoria",
+   "Pueyrredón"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calle-rafael-soloa": {
+  "a": "Rafael Soloa, Toay"
+ },
+ "web-ascheribienesraices-terreno-en-calle-haiti": {
+  "x": [
+   "Curacó",
+   "Sánchez"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calle-pasteur": {
+  "x": [
+   "Pasteur",
+   "Quiroga"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calle-antartida-argentina": {
+  "x": [
+   "Caseros",
+   "Antártida Argentina"
+  ]
+ },
+ "web-ascheribienesraices-departamento-en-calle-rivadavia": {
+  "x": [
+   "Rivadavia",
+   "Yrigoyen"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calle-san-juan": {
+  "x": [
+   "San Juan",
+   "Italia"
+  ],
+  "toay": true
+ },
+ "web-ascheribienesraices-terreno-en-calle-pato-argentino": {
+  "x": [
+   "Pato Argentino",
+   "Lechuza"
+  ],
+  "toay": true
+ },
+ "web-ascheribienesraices-terreno-en-calle-jujuy-cortaderas": {
+  "x": [
+   "Jujuy",
+   "cabildo"
+  ],
+  "toay": true
+ },
+ "web-ascheribienesraices-terrenos-en-barrio-villa-martita": {
+  "x": [
+   "Rojas",
+   "Fernández Herrero"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calle-frotadora-y-medialuna-comun": {
+  "a": "Frotadora, Toay"
+ },
+ "web-ascheribienesraices-departamento-en-cooperativa-de-viviendas-pb": {
+  "a": "Av. Ameghino 1465"
+ },
+ "web-ascheribienesraices-terreno-en-calles-san-juan-y-manuel-gomez-ortiz": {
+  "x": [
+   "San Juan",
+   "Gómez Ortiz"
+  ],
+  "toay": true
+ },
+ "web-ascheribienesraices-terreno-en-calle-cayupan-esquina-imaz": {
+  "x": [
+   "Cayupan",
+   "Imaz"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-la-macarena": {
+  "x": [
+   "Limoncito",
+   "Monarca"
+  ],
+  "toay": true
+ },
+ "web-ascheribienesraices-venta-terrenos-en-barrio-portal-del-sur": {
+  "x": [
+   "Ramona Pereyra",
+   "Padre Ermesino"
+  ]
+ },
+ "web-pellegrinobienesraices-casa-a-terminar-en-la-cuesta-del-sur": {
+  "x": [
+   "Águila",
+   "Puma Sur"
+  ],
+  "toay": true
+ },
+ "web-pellegrinobienesraices-loteo-don-angel-toay": {
+  "x": [
+   "Médano Cortado",
+   "Valle Chapalco"
+  ],
+  "toay": true
+ },
+ "web-pellegrinobienesraices-loteo-sobre-calle-uruguay-esq-bulzani-colonos-pampeanos": {
+  "x": [
+   "Uruguay",
+   "Bulzani"
+  ]
+ },
+ "web-francofiordapropiedades-8040639-Departamento-en-Venta-en-Centro-Centeno-&amp;-Av.-Sa": {
+  "x": [
+   "Centeno",
+   "San Martin"
+  ]
+ },
+ "web-francofiordapropiedades--Saavedra-y-Cabildo": {
+  "x": [
+   "Sarmiento",
+   "Saavedra"
+  ],
+  "toay": true
+ },
+ "web-francofiordapropiedades-8431757-Departamento-en-Venta-en-Santa-Rosa-Medici-&amp;-Con": {
+  "x": [
+   "Medici",
+   "Constituyentes"
+  ]
+ },
+ "web-francofiordapropiedades-8431142-Casa-en-Venta-en-Santa-Rosa-Facundo-Quiroga-&amp;-Ru": {
+  "x": [
+   "Facundo Quiroga",
+   "Rucanelo"
+  ]
+ },
+ "web-masinmobiliaria-245691": {
+  "a": "Loteo Don Angel F. Lher, Toay"
+ },
+ "web-masinmobiliaria-245834": {
+  "a": "Barrio Rio Atuel, Allan Kardec"
+ },
+ "web-masinmobiliaria-242421": {
+  "x": [
+   "Uspallata",
+   "Rivera"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-245299": {
+  "x": [
+   "Independencia",
+   "San Juan"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242413": {
+  "a": "Federico Lher, Toay"
+ },
+ "web-masinmobiliaria-242219": {
+  "x": [
+   "Sergio López",
+   "Marquez"
+  ]
+ },
+ "web-masinmobiliaria-244880": {
+  "a": "La Cuesta del sur, Toay"
+ },
+ "web-pampaurbana-j-d-filiberto-y-tito-fuertes-2-da-etapa": {
+  "x": [
+   "Filiberto",
+   "Tito Fuertes 2 da etapa"
+  ]
+ },
+ "web-pampaurbana-j-d-filiberto-y-tito-fuertes": {
+  "x": [
+   "D Filiberto",
+   "Tito Fuertes"
+  ]
+ },
+ "web-pampaurbana-escalante": {
+  "a": "Escalante"
+ },
+ "web-pampaurbana-claro-en-el-monte-esquina-camino-del-arriero": {
+  "x": [
+   "Claro en el Monte",
+   "Camino del Arriero"
+  ],
+  "toay": true
+ },
+ "web-pampaurbana-venta-terreno-poetas-pampeanos-y-andrada": {
+  "x": [
+   "Terreno Poetas Pampeanos",
+   "Andrada"
+  ]
+ },
+ "web-pampaurbana-olascoaga-no356-edificio-magdalena-iii-departamento-a-estrenar-monoambiente": {
+  "a": "Olascoaga 356"
+ },
+ "web-pampaurbana-olascoaga-no356-edificio-magdalena-iii-departamento-a-estrenar-1-dormitorio": {
+  "a": "Olascoaga 356"
+ },
+ "web-pampaurbana-av-pedro-luro-esquina-gaich": {
+  "x": [
+   "Pedro Luro",
+   "Gaich"
+  ]
+ },
+ "web-pampaurbana-pato-argentino": {
+  "a": "Pato Argentino, Toay"
+ },
+ "web-pampaurbana-villa-amadeo": {
+  "a": "Villa Amadeo I"
+ },
+ "web-pampaurbana-altos-del-payun": {
+  "a": "Altos del Payun, Toay"
+ },
+ "web-pampaurbana-zorzal": {
+  "a": "Zorzal, Toay"
+ },
+ "web-pampaurbana-altos-del-kamal": {
+  "a": "Altos del Kamal, Toay"
+ },
+ "web-pampaurbana-loteo-don-pile-2": {
+  "a": "Loteo Pilé"
+ },
+ "web-pampaurbana-loteo-don-pile": {
+  "a": "Loteo Pilé"
+ },
+ "web-pampaurbana-loteo-en-villa-hilda": {
+  "x": [
+   "F Pérez",
+   "Liberato Rosas"
+  ]
+ },
+ "web-pampaurbana-lote-don-angel": {
+  "a": "Lote Don Angel, Toay"
+ },
+ "web-pampaurbana-altos-del-faro": {
+  "a": "Altos del Faro"
+ },
+ "web-pampaurbana-la-macarena-2": {
+  "a": "La Macarena, Toay"
+ },
+ "web-perloinmobiliaria-67": {
+  "a": "Pueyrredon 600"
+ },
+ "web-perloinmobiliaria-61": {
+  "a": "Juan B. Justo"
+ },
+ "web-perloinmobiliaria-59": {
+  "a": "Santiago del Estero 500"
+ },
+ "web-perloinmobiliaria-58": {
+  "a": "Pampa 300"
+ },
+ "web-perloinmobiliaria-55": {
+  "a": "Victorica 2000"
+ },
+ "web-perloinmobiliaria-46": {
+  "a": "Chacabuco 1000"
+ },
+ "web-perloinmobiliaria-42": {
+  "a": "Garibaldi 700"
+ },
+ "web-perloinmobiliaria-38": {
+  "a": "Paraná"
+ },
+ "web-perloinmobiliaria-25": {
+  "a": "Carancho, Toay"
+ },
+ "web-perloinmobiliaria-19": {
+  "a": "Calegaris"
+ },
+ "web-perloinmobiliaria-15": {
+  "a": "Giachino 3000"
+ },
+ "web-franconegociosinmobiliarios-dos-terrenos-s-pepitero-casi-siete-colores": {
+  "x": [
+   "Pepitero",
+   "Siete Colores"
+  ],
+  "toay": true
+ },
+ "web-franconegociosinmobiliarios-venta-terreno-s-petitero-entre-siete-colores-y-chingolo-toay": {
+  "x": [
+   "Petitero",
+   "Siete Colores"
+  ],
+  "toay": true
+ },
+ "web-mariapicoinmobiliaria-8148652-Departamento-en-Venta-en-Centro-Centeno-esq.-Avenida": {
+  "x": [
+   "Centeno",
+   "San Martín"
+  ]
+ },
+ "web-pinogalant-7793689": {
+  "x": [
+   "Castelli",
+   "Libertad"
+  ]
+ },
+ "web-pinogalant-7898257": {
+  "x": [
+   "Luro",
+   "Gaich"
+  ]
+ },
+ "web-pinogalant-8417188": {
+  "a": "Federico Lher, Toay"
+ },
+ "web-pinogalant-8557703": {
+  "x": [
+   "Pato Colorado",
+   "Chingolo"
+  ],
+  "toay": true
+ },
+ "web-pinogalant-8696483": {
+  "x": [
+   "Curaco",
+   "Berton"
+  ]
+ },
+ "web-pinogalant-8696615": {
+  "x": [
+   "Tulipanes- Berton",
+   "Saluzzi"
+  ]
+ },
+ "web-pinogalant-8699693": {
+  "a": "Doradillo"
+ },
+ "web-pinogalant-9087295": {
+  "a": "Pato Argentino"
+ },
+ "web-pinogalant-12422640": {
+  "x": [
+   "Tero",
+   "Loica Pampeana"
+  ],
+  "toay": true
+ },
+ "web-pinogalant-12872896": {
+  "a": "13 de Caballeria Oeste, Toay"
+ },
+ "web-pinogalant-13164667": {
+  "a": "Cabecita Negra, Toay"
+ },
+ "web-pinogalant-13195284": {
+  "a": "La cuesta, Toay"
+ },
+ "web-alberdi.inmo-casa-en-venta-toay": {
+  "x": [
+   "Rivera",
+   "España"
+  ],
+  "toay": true
+ },
+ "web-alberdi.inmo-terreno-en-venta-en-barrio-portal-del-sur": {
+  "x": [
+   "Sequeira",
+   "Padre Ermesino"
+  ]
+ },
+ "web-alberdi.inmo-casa-en-venta-en-colonia-escalante-sur": {
+  "x": [
+   "Garay Vivas",
+   "Corona Martínez"
+  ]
+ },
+ "web-alberdi.inmo-departamento-en-venta-pasaje-chilladora-y-chanares": {
+  "x": [
+   "Chilladora",
+   "Chañares"
+  ]
+ },
+ "web-alberdi.inmo-loteo-en-venta-wilde-entre-s-alvarez-y-ferrando": {
+  "x": [
+   "Wilde",
+   "Alvarez"
+  ]
+ },
+ "web-alberdi.inmo-casa-en-venta-pasaje-fels": {
+  "x": [
+   "Fels",
+   "Castro"
+  ]
+ },
+ "web-alberdi.inmo-terrenos-en-venta": {
+  "x": [
+   "Madre María",
+   "Luther King"
+  ]
+ },
+ "web-alberdi.inmo-loteo-en-venta-padre-ermesino": {
+  "a": "Padre Ermesino, San José, Sequeira y Ramona Pereyra"
+ },
+ "web-alberdi.inmo-terrenos-en-venta-san-cayetano-entre-rio-v-y-sequeira": {
+  "x": [
+   "San Cayetano",
+   "Río V"
+  ]
+ },
+ "web-alberdi.inmo-terreno-en-venta-en-maria-elena-walsh": {
+  "x": [
+   "María Elena Walsh",
+   "Cayupan"
+  ]
+ },
+ "web-alberdi.inmo-loteo-en-venta-portal-del-sur": {
+  "a": "Portal del Sur"
+ },
+ "web-alberdi.inmo-departamento-en-venta-microcentro-en-9-de-julio-y-pellegrini": {
+  "x": [
+   "9 de Julio",
+   "Pellegrini"
+  ]
+ },
+ "web-alberdi.inmo-venta-loteo-verbenas": {
+  "a": "Barrio Portal Sur"
+ },
+ "web-pellegrinobienesraices-lote-en-villa-angela": {
+  "x": [
+   "Centauro",
+   "Corona Boreal"
+  ],
+  "toay": true
+ },
+ "web-pellegrinobienesraices-loteo-cuesta-la-malvina-colonos-pampeanos": {
+  "x": [
+   "Uruguay",
+   "Juventud Agraria"
+  ]
+ },
+ "web-pellegrinobienesraices-lote-sobre-calle-jv-gonzalez-centro": {
+  "x": [
+   "González",
+   "9 de Julio"
+  ]
+ },
+ "web-pellegrinobienesraices-loteo-en-lowo-che-siete-colores-pato-colorado-chingolo-misto": {
+  "x": [
+   "Pato Colorado",
+   "Chingolo"
+  ],
+  "toay": true
+ },
+ "web-pellegrinobienesraices-terreno-2-de-abril-y-aconcagua-frente-al-nuevo-hospital": {
+  "x": [
+   "2 de Abril",
+   "Aconcagua"
+  ]
+ },
+ "web-pellegrinobienesraices-loteo-villa-del-sol-colonos-pampeanos": {
+  "p": "Colonos Pampeanos"
+ },
+ "web-pellegrinobienesraices-loteo-amanecer-toay": {
+  "x": [
+   "Cabildo",
+   "25 de Mayo"
+  ],
+  "toay": true
+ },
+ "web-moranvillabr-loteo-en-toay-sobre-calle-lher": {
+  "a": "Federico Lher, Toay"
+ },
+ "web-pspropiedades-loteo-altos-del-kamal-en-toay-terrenos-totalmente-financiado": {
+  "p": "Altos de Kamal, Toay"
+ },
+ "web-ascheribienesraices-terrenos-sobre-av-peron-y-calle-hernandez": {
+  "x": [
+   "Perón",
+   "Hernández"
+  ]
+ },
+ "web-ascheribienesraices-duplex-en-barrio-procrear": {
+  "p": "Procrear"
+ },
+ "web-ascheribienesraices-casa-en-empleados-de-comercio": {
+  "p": "CEC"
+ },
+ "web-tierrabuenainmobiliaria-#p-lowoche": {
+  "x": [
+   "Carancho",
+   "Golondrina"
+  ],
+  "toay": true
+ },
+ "web-tierrabuenainmobiliaria-#p-nuevavista": {
+  "p": "Nueva Vista"
+ },
+ "web-tierrabuenainmobiliaria-#p-portalasis": {
+  "a": "San Francisco de Asís"
+ },
+ "web-tierrabuenainmobiliaria-#p-portalsur": {
+  "x": [
+   "Savioli Sur",
+   "San Cayetano"
+  ]
+ },
+ "ig-boulenaz_bienes_raices-DfX9pT9AsuN": {
+  "x": [
+   "Perón",
+   "Ferro"
+  ],
+  "toay": true
+ },
+ "ig-lachacrainmobiliarios-DgXo6QqkQEv": {
+  "x": [
+   "Sarmiento",
+   "Sáenz Peña"
+  ],
+  "toay": true
+ },
+ "ig-sb_negociosinmobiliarios-Dfm4KCKoF6J": {
+  "x": [
+   "San Juan",
+   "Cabildo"
+  ],
+  "toay": true
+ },
+ "ig-sb_negociosinmobiliarios-DeFvhfEICDW": {
+  "x": [
+   "13 de Caballería Oeste",
+   "Rivera"
+  ],
+  "toay": true
+ },
+ "ig-garciafiorini-De2eW8MGfjo": {
+  "x": [
+   "Bracamonte",
+   "Corbalán"
+  ],
+  "toay": true
+ },
+ "ig-lucas_simoni_realestate-Dgf9fqUGl_8": {
+  "x": [
+   "Cabildo",
+   "Belgrano"
+  ],
+  "toay": true
+ },
+ "ig-weigelinmobiliaria-DgI24NZmLMu": {
+  "x": [
+   "Chaco",
+   "Catamarca"
+  ]
+ },
+ "ig-weigelinmobiliaria-Df8IGT6llsQ": {
+  "x": [
+   "Ferrando",
+   "Pestalozzi"
+  ]
+ },
+ "ig-invierta_inmobiliaria-Df2-U7mGcvm": {
+  "p": "El Faro"
+ },
+ "ig-invierta_inmobiliaria-Df2-9UXmf_P": {
+  "p": "Lowo Che, Toay"
+ },
+ "ig-pellegrinobienesraices-Df3FQ_SjXfs": {
+  "p": "Lowo Che, Toay"
+ },
+ "ig-boulenaz_bienes_raices-DfWxpxUj2gP": {
+  "p": "Colonia Escalante"
+ },
+ "ig-boulenaz_bienes_raices-DfPm3C_koKO": {
+  "p": "Colonia Escalante"
+ },
+ "ig-kenfnegociosinmobiliarios-Dfr2Ym-lqnC": {
+  "p": "Villa Ángela, Toay"
+ },
+ "ig-nicomartinez.inmobiliaria-DfpKpJeFgbL": {
+  "p": "Villa Ángela, Toay"
+ },
+ "ig-kenfnegociosinmobiliarios-DdkIsp8BB7D": {
+  "p": "Villa Ale"
+ },
+ "ig-francofiordapropiedades-De_zu66ulGS": {
+  "p": "Villa Alonso"
+ },
+ "ig-pellegrinobienesraices-DhBsiVHjyqH": {
+  "p": "Villa Alonso"
+ },
+ "ig-negocios.inmobiliiariosmgv-DezdvisEdzt": {
+  "p": "Villa Alonso"
+ },
+ "ig-inmobiliariasuarezpuente-DfGPqxBjwPP": {
+  "p": "Villa Alonso"
+ },
+ "ig-inmobiliariasantarosa_-DcpFq4WGrqb": {
+  "p": "Inti Hue"
+ },
+ "ig-lachacrainmobiliarios-Df9t860m75W": {
+  "p": "Inti Hue"
+ },
+ "ig-yoffe_propiedades-DfZ3Qu0MRA6": {
+  "p": "Inti Hue"
+ },
+ "ig-aimettainmobiliaria-DgfuImmk5gZ": {
+  "p": "Chadileuvú"
+ },
+ "ig-negocios.inmobiliiariosmgv-DeKRujYETV5": {
+  "p": "Jardín"
+ },
+ "ig-pampaurbana.lp-DfVFlV4Nyae": {
+  "p": "Villa Amalia"
+ },
+ "ig-lachacrainmobiliarios-DfC6JaqFDyG": {
+  "p": "Villa del Busto"
+ },
+ "ig-pampaurbana.lp-DgPoFB_R6TJ": {
+  "p": "Villa Martita"
+ },
+ "ig-solbeascoecheasi-DgP1VxWmwRb": {
+  "p": "Esperanza"
+ },
+ "ig-negocios.inmobiliiariosmgv-DgQa0GAxaTN": {
+  "p": "Butaló"
+ },
+ "ig-inmobiliariasuarezpuente-Df0hR8aBZI7": {
+  "p": "Butaló"
+ },
+ "ig-negocios.inmobiliiariosmgv-DeKTp8gkbTg": {
+  "p": "Aeropuerto"
+ },
+ "ig-solbeascoecheasi-Dg8Xov6m_G6": {
+  "a": "Federico Lher, Toay"
+ },
+ "ig-jesicamorenoinmo-Dekiqf8D_pV": {
+  "a": "Pato Argentino, Toay"
+ },
+ "ig-lachacrainmobiliarios-Df2ETjxkTkD": {
+  "a": "Delfín Gallo"
+ },
+ "ig-operacionesinmobiliariastorres-DggUMVGuLbB": {
+  "a": "Benteveo, Toay"
+ },
+ "ig-weigelinmobiliaria-DhOoAgKGZ0n": {
+  "a": "Roque Sáenz Peña 1400"
+ },
+ "ig-inmobiliaria.monicaemilio-DgxOUsHjX_9": {
+  "a": "Yrigoyen"
+ },
+ "zp-59791445": {
+  "a": "Miguel Ángel Vigne 7700, Toay"
+ },
+ "web-ascheribienesraices-casa-a-metros-de-av-belgrano": {
+  "x": [
+   "Belgrano",
+   "Argentino Valle"
+  ]
+ },
+ "ig-lachacrainmobiliarios-DhAhGyTEYaZ": {
+  "a": "Colectora Santiago Marzo Este 2512"
+ },
+ "ig-inmobiliaria.monicaemilio-DfPe3SGCKmu": {
+  "a": "25 de Mayo"
+ },
+ "ig-jesicamorenoinmo-DfQKHbOPzcT": {
+  "a": "Avenida San Martín Oeste"
+ },
+ "zp-59791454": {
+  "a": "Av Circunvalacion al 100"
+ },
+ "ml-MLA4346967830": {
+  "a": "Maestros Pampeanos Al 600"
+ },
+ "web-fernandezpropiedades-7381987-Casa-en-Venta-en-Santa-Rosa-Catriló-al-3100": {
+  "a": "Catriló 3100"
+ },
+ "web-fernandezpropiedades-6449039-Casa-en-Venta-en-Toay-Vigne-al-7700": {
+  "a": "Vigne 7700, Toay"
+ },
+ "web-daianareinhard_ni-12362839-Quinta-en-Venta-en-Lowo-Ché-Calandria--al-700": {
+  "a": "Calandria 700, Toay"
+ },
+ "web-yoffe_propiedades-6877618-Casa-en-Venta-en-Santa-Rosa-Almirante-Brown--entre-Neuquén-y-Mendoza": {
+  "x": [
+   "Almirante Brown",
+   "Neuquén"
+  ]
+ },
+ "web-yoffe_propiedades-7858977-Casa-en-Venta-en-Lowo-Ché-Benteveo-y-Gallinera": {
+  "x": [
+   "Benteveo",
+   "Gallinera"
+  ],
+  "toay": true
+ },
+ "web-yoffe_propiedades-7676982-Casa-en-Venta-en-Inti-Hué-Avenida-Perón-al-2800": {
+  "a": "Avenida Perón 2800"
+ },
+ "web-yoffe_propiedades-6788880-Casa-en-Venta-en-Centro-General-Pico--al-400": {
+  "a": "General Pico 400"
+ },
+ "web-yoffe_propiedades-7896324-Casa-en-Venta-en-Villa-Santillán-Chile-1106-esquina-Lope-de-Vega": {
+  "a": "Chile 1106"
+ },
+ "web-yoffe_propiedades-7481913-Departamento-en-Venta-en-Bella-Vista-Argentino-Valle-al-700": {
+  "a": "Argentino Valle 700"
+ },
+ "web-yoffe_propiedades-4028601-Casa-en-Venta-en-Bella-Vista-Argentino-Valle-al-600": {
+  "a": "Argentino Valle 600"
+ },
+ "web-yoffe_propiedades-4370179-Terreno-en-Venta-en-Toay-Pecho-Colorado-(Chacras)": {
+  "a": "Pecho Colorado, Toay"
+ },
+ "web-yoffe_propiedades-1045880-Terreno-en-Venta-en-Toay-Pecho-Colorado-(Chacras)": {
+  "a": "Pecho Colorado, Toay"
+ },
+ "web-yoffe_propiedades-7373457-Casa-en-Venta-en-Lowo-Ché-Hornero-6411": {
+  "a": "Hornero 6411, Toay"
+ },
+ "web-yoffe_propiedades-3514285-Terreno-en-Venta-en-Zona-Quintas-Sur-Colectora-Ruta-35-Sur": {
+  "a": "Colectora Ruta 35"
+ },
+ "web-yoffe_propiedades-2406848-Terreno-en-Venta-en-Villa-Amalia-Plumerillo---Paul-Harris---F.-Mendia---Evangelista": {
+  "a": "Plumerillo - Paul Harris - F. Mendia - Evangelista"
+ },
+ "web-yoffe_propiedades-7728241-Terreno-en-Venta-en-Toay-9-de-Julio-": {
+  "a": "9 de Julio, Toay"
+ },
+ "web-yoffe_propiedades-8073758-Casa-en-Venta-en-Villa-Alonso-Mocca--al-200": {
+  "a": "Mocca 200"
+ },
+ "web-dominguezdai-12426538-Terreno-en-Venta-en-Santa-Rosa-Santiago-Álvarez-1633": {
+  "a": "Santiago Álvarez 1633"
+ },
+ "web-dominguezdai-10332063-Terreno-en-Venta-en-Toay-Loteo-Don-Angel-en-Paraje-": {
+  "x": [
+   "Loteo Don Angel en Paraje La Araña",
+   "Valle Nereco"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-10328777-Quinta-en-Venta-en-Santa-Rosa-MONSEÑOR-SERAFINI--2840": {
+  "a": "Monseñor Serafini 2840"
+ },
+ "web-dominguezdai-12425255-Terreno-en-Venta-en-Toay-Club-de-Campo-La-Macarena,-lote-13-Mza-25": {
+  "a": "Club de Campo La Macarena, lote 13 Mza 25, Toay"
+ },
+ "web-dominguezdai-12422276-Casa-en-Venta-en-Santa-Rosa-Rivero-y-Ferrando,-Plan-5000": {
+  "x": [
+   "Rivero",
+   "Ferrando"
+  ]
+ },
+ "web-dominguezdai-11181388-Departamento-en-Venta-en-Santa-Rosa-Villegas-260,-Edificio-Credil-": {
+  "a": "Villegas 260"
+ },
+ "web-dominguezdai-10337216-Departamento-en-Venta-en-Santa-Rosa-Alberdi--1711": {
+  "a": "Alberdi 1711"
+ },
+ "web-dominguezdai-10332259-Terreno-en-Venta-en-Toay-Lia-Martin-entre-Lher-y-Crespo.-Lote-9-Villa-Pilar-Primera-etapa": {
+  "x": [
+   "Lia Martin",
+   "Lher"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-10340915-Terreno-en-Venta-en-Toay-Rosignolo-entre-Falucho-y-Rivera,-Cortaderas-III": {
+  "x": [
+   "Rosignolo",
+   "Falucho"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-10340923-Terreno-en-Venta-en-Toay-Frank-entre-Falucho-y-Rivera,-Cortaderas-III": {
+  "x": [
+   "Frank",
+   "Falucho"
+  ],
+  "toay": true
+ },
+ "web-dominguezdai-10487059-Terreno-en-Venta-en-Santa-Rosa-Circunvalación-Santiago-Marzo-2785": {
+  "a": "Circunvalación Santiago Marzo 2785"
+ },
+ "web-dominguezdai-11167977-Departamento-en-Venta-en-Santa-Rosa-Brasil-y-Castelli": {
+  "x": [
+   "Brasil",
+   "Castelli"
+  ]
+ },
+ "web-dominguezdai-10337260-Quinta-en-Venta-en-Toay-Treken-Kimei-515--Villa-Emilio": {
+  "a": "Treken Kimei 515, Toay"
+ },
+ "web-dominguezdai-10488891-Terreno-en-Venta-en-Santa-Rosa-Club-de-Campo-La-Macarena,-Lote-12": {
+  "a": "Club de Campo La Macarena, Lote 12, Toay"
+ },
+ "web-dominguezdai-10325658-Terreno-en-Venta-en-Santa-Rosa-Borges-y-lope-de-Vega": {
+  "x": [
+   "Borges",
+   "lope de Vega"
+  ]
+ },
+ "web-dominguezdai-10337348-Quinta-en-Venta-en-Toay-Cachirla-5147": {
+  "a": "Cachirla 5147, Toay"
+ },
+ "web-dominguezdai-10328761-Terreno-en-Venta-en-Toay-Lher--": {
+  "a": "Lher, Toay"
+ },
+ "web-moranvillabr-l-v-mansilla-467-santa-rosa-la-pampa": {
+  "a": "Mansilla 467"
+ },
+ "web-moranvillabr-savioli-entre-apostol-juan-y-calo-santa-rosa": {
+  "a": "Juan Savioli Sur"
+ },
+ "web-moranvillabr-terreno-en-venta-altos-del-faro": {
+  "a": "Francisco Mena"
+ },
+ "web-moranvillabr-casa-quinta-en-venta-loro-barranquero-560-lowo-che": {
+  "a": "Loro Barranquero 560, Toay"
+ },
+ "web-moranvillabr-sarmiento-220-entre-gral-pico-y-villegas": {
+  "a": "Sarmiento 220"
+ },
+ "web-moranvillabr-savio-entre-enriqueta-schmidt-y-floricel-perez": {
+  "x": [
+   "Savio",
+   "Enriqueta Schmidt"
+  ]
+ },
+ "web-moranvillabr-%f0%9f%8f%a2%e2%9c%a8-oportunidad-unica-en-zona-comercial-%e2%9c%a8%f0%9f%8f%a2%f0%9f%93%8d-hilario-lagos-542": {
+  "a": "Zona Comercial Hilario Lagos 542"
+ },
+ "web-moranvillabr-almirante-brown-140-5-a": {
+  "a": "Almirante Brown 140"
+ },
+ "web-moranvillabr-churrinche-entre-cardenal-amarillo-y-misto": {
+  "a": "Lowo Che, Toay"
+ },
+ "web-moranvillabr-liberato-rosas-y-rubio-sur": {
+  "x": [
+   "Liberato Rosas",
+   "Rubio Sur"
+  ]
+ },
+ "web-moranvillabr-borges-y-trenel": {
+  "x": [
+   "Borges",
+   "Trenel"
+  ]
+ },
+ "web-moranvillabr-nicolino-locche-629-entre-pampa-y-tucuman-santa-rosa-la-pampa": {
+  "a": "Nicolino Locche 629"
+ },
+ "web-moranvillabr-2da-etapa-villa-ale": {
+  "a": "Villa Ale"
+ },
+ "web-moranvillabr-av-peron-n-2475": {
+  "a": "Av. Peron 2475"
+ },
+ "web-moranvillabr-soloa-entre-catamarca-y-jujuy-en-una-zona-de-expansion-con-g": {
+  "a": "Catamarca, Toay"
+ },
+ "web-moranvillabr-eje-historico-jujuy-libertad-toay-la-pampa": {
+  "a": "Eje Histórico, Toay"
+ },
+ "web-moranvillabr-bolivia-1455-complejo-la-marianita-duplex-1-dormitorio": {
+  "a": "Bolivia 1455"
+ },
+ "web-moranvillabr-bolivia-1455-complejo-la-marianita-duplex-2-dormitorios": {
+  "a": "Bolivia 1455"
+ },
+ "web-moranvillabr-velez-sarsfield-1852-entre-unanue-y-san-luis": {
+  "a": "Vélez Sarsfield 1852"
+ },
+ "web-moranvillabr-la-cuesta-del-sur-en-esquina": {
+  "a": "La Cuesta del Sur, Toay"
+ },
+ "web-moranvillabr-cervantes-55-entre-sarmiento-y-alsina": {
+  "a": "Cervantes 55"
+ },
+ "web-inmobiliaria.cairnie-casa-catrilo-3155-santa-rosa-la-pampa": {
+  "a": "Catriló 3155"
+ },
+ "web-alberdi.inmo-dos-unidades-funcionales-en-una-ubicacion-ideal": {
+  "a": "Dante Alighieri 1144"
+ },
+ "web-alberdi.inmo-casa-quinta-en-venta-cardenal-amarillo-y-flamenco": {
+  "x": [
+   "Cardenal Amarillo",
+   "Flamenco"
+  ],
+  "toay": true
+ },
+ "web-alberdi.inmo-casa-quinta-en-venta-monet-150": {
+  "a": "Monet 150"
+ },
+ "web-alberdi.inmo-loteo-en-venta-wilde-entre-castex-y-hucal": {
+  "x": [
+   "Wilde",
+   "Castex"
+  ]
+ },
+ "web-alberdi.inmo-casa-quinta-en-venta-en-cortaderas-1-uspallata": {
+  "x": [
+   "Uspallata",
+   "Jujuy"
+  ],
+  "toay": true
+ },
+ "web-alberdi.inmo-casa-quinta-en-venta-esquina-de-festa-y-evangelista": {
+  "x": [
+   "Festa",
+   "Evangelista"
+  ]
+ },
+ "web-alberdi.inmo-chalet-en-venta-en-padre-buodo-entre-sucre-y-las-heras": {
+  "x": [
+   "Padre Buodo",
+   "Sucre"
+  ]
+ },
+ "web-alberdi.inmo-propiedad-en-venta-en-nandu-y-evangelista": {
+  "x": [
+   "Ñandú",
+   "Evangelista"
+  ],
+  "toay": true
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-cabildo-1256": {
+  "a": "Cabildo 1256, Toay"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-hornero-6183": {
+  "a": "Hornero 6183, Toay"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-pecho-colorado-656": {
+  "a": "Pecho Colorado 656, Toay"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-jujuy-944": {
+  "a": "Jujuy 944, Toay"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-alemania-3150": {
+  "a": "Alemania 3150"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-paloma-torcaza-725": {
+  "a": "Paloma Torcaza 725, Toay"
+ },
+ "web-ascheribienesraices-casa-quinta-en-calle-lasalle-1832": {
+  "a": "Lasalle 1832"
+ },
+ "web-ascheribienesraices-terrenos-en-calle-victorica": {
+  "x": [
+   "Victorica",
+   "Borges"
+  ]
+ },
+ "web-ascheribienesraices-terreno-en-calles-pato-argentino-y-siete-colores": {
+  "x": [
+   "Pato Colorado",
+   "Siete Colores"
+  ],
+  "toay": true
+ },
+ "web-pellegrinobienesraices-sturba-esquina-nicanoff-villa-martita": {
+  "x": [
+   "Sturba",
+   "Nicanoff"
+  ]
+ },
+ "web-pellegrinobienesraices-hilario-lagos-725-centro": {
+  "a": "Hilario Lagos 725"
+ },
+ "web-pellegrinobienesraices-martin-pescador-al-200-lowo-che": {
+  "a": "Martin Pescador 200, Toay"
+ },
+ "web-pellegrinobienesraices-avda-santiago-marzo-sur-nro-96-barrio-jardin": {
+  "a": "Avda Santiago Marzo Sur 96"
+ },
+ "web-pellegrinobienesraices-casa-sobre-calle-cordoba-al-300-villa-alonso": {
+  "a": "Cordoba 300"
+ },
+ "web-pellegrinobienesraices-martineta-al-600-lowo-che": {
+  "a": "Martineta 600, Toay"
+ },
+ "web-masinmobiliaria-246363": {
+  "a": "Av. Uruguay 107"
+ },
+ "web-masinmobiliaria-245975": {
+  "a": "Garay Vivas 1167"
+ },
+ "web-masinmobiliaria-245655": {
+  "a": "Pio XII 134"
+ },
+ "web-masinmobiliaria-242999": {
+  "a": "Perdiz 4975, Toay"
+ },
+ "web-masinmobiliaria-245833": {
+  "a": "Independencia 455"
+ },
+ "web-masinmobiliaria-242695": {
+  "a": "Neveu 511"
+ },
+ "web-masinmobiliaria-245905": {
+  "a": "Joaquin Ferro 1180"
+ },
+ "web-masinmobiliaria-245890": {
+  "a": "La Cuesta del Sur, Toay"
+ },
+ "web-masinmobiliaria-245388": {
+  "a": "Catriló 3795"
+ },
+ "web-masinmobiliaria-244885": {
+  "a": "Acuña 1431"
+ },
+ "web-masinmobiliaria-242583": {
+  "a": "Almirante Brown 1541"
+ },
+ "web-masinmobiliaria-243369": {
+  "a": "Pasaje Andrada 1854"
+ },
+ "web-masinmobiliaria-242506": {
+  "x": [
+   "Chacabuco",
+   "Mendoza"
+  ]
+ },
+ "web-masinmobiliaria-242478": {
+  "x": [
+   "Telén",
+   "de Justo"
+  ]
+ },
+ "web-masinmobiliaria-242434": {
+  "a": "Avenida Pilcomayo"
+ },
+ "web-masinmobiliaria-244588": {
+  "x": [
+   "España",
+   "San Juan"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-244537": {
+  "a": "Av. San Martín 447"
+ },
+ "web-masinmobiliaria-242975": {
+  "a": "Ñandu 716, Toay"
+ },
+ "web-masinmobiliaria-244499": {
+  "a": "Antártida Argentina 1395"
+ },
+ "web-masinmobiliaria-242652": {
+  "a": "Piedras 1475"
+ },
+ "web-masinmobiliaria-243152": {
+  "a": "Villegas 442"
+ },
+ "web-masinmobiliaria-244353": {
+  "x": [
+   "Calle sin nombre",
+   "Hnos. Netri"
+  ]
+ },
+ "web-masinmobiliaria-243348": {
+  "a": "Av. de Circunvalacion 13 de Caballeria Nte. 571, Toay"
+ },
+ "web-masinmobiliaria-242493": {
+  "a": "Circunvalación Santiago Marzo 2785"
+ },
+ "web-masinmobiliaria-243173": {
+  "a": "Ayala 444"
+ },
+ "web-masinmobiliaria-244187": {
+  "x": [
+   "Blanco Encalada",
+   "San Francisco de Asís"
+  ]
+ },
+ "web-masinmobiliaria-244234": {
+  "a": "Don Bosco 55"
+ },
+ "web-masinmobiliaria-244178": {
+  "a": "Ayala 755"
+ },
+ "web-masinmobiliaria-244147": {
+  "a": "Oliver 556"
+ },
+ "web-masinmobiliaria-244149": {
+  "x": [
+   "Lordi",
+   "Zola"
+  ]
+ },
+ "web-masinmobiliaria-244167": {
+  "a": "Jose Luro 931"
+ },
+ "web-masinmobiliaria-244179": {
+  "a": "Republica de Cuba 935"
+ },
+ "web-masinmobiliaria-244180": {
+  "a": "25 de Mayo 135, Toay"
+ },
+ "web-masinmobiliaria-244181": {
+  "x": [
+   "Corona Martínez",
+   "Allan Kardec"
+  ]
+ },
+ "web-masinmobiliaria-244185": {
+  "a": "Pascual Crespo 235, Toay"
+ },
+ "web-masinmobiliaria-244246": {
+  "a": "Av. Ing Santiago Marzo 164"
+ },
+ "web-masinmobiliaria-242635": {
+  "a": "Roxana Falasca 1725"
+ },
+ "web-masinmobiliaria-244208": {
+  "x": [
+   "Tito Fuertes",
+   "Filiberto"
+  ]
+ },
+ "web-masinmobiliaria-244190": {
+  "x": [
+   "Tello Norte",
+   "Boero"
+  ]
+ },
+ "web-masinmobiliaria-242687": {
+  "a": "Pasaje Corralero 345"
+ },
+ "web-masinmobiliaria-242685": {
+  "a": "Bonnet 341"
+ },
+ "web-masinmobiliaria-242684": {
+  "a": "Calo 535"
+ },
+ "web-masinmobiliaria-242683": {
+  "a": "Pasaje Gatica 144"
+ },
+ "web-masinmobiliaria-242676": {
+  "a": "Civit 157"
+ },
+ "web-masinmobiliaria-242673": {
+  "a": "Stieben 550"
+ },
+ "web-masinmobiliaria-242670": {
+  "a": "Felice 15"
+ },
+ "web-masinmobiliaria-242665": {
+  "a": "Lope de Vega 325"
+ },
+ "web-masinmobiliaria-242662": {
+  "a": "J. B. Alberdi 2024"
+ },
+ "web-masinmobiliaria-242651": {
+  "a": "H. Lagos 520"
+ },
+ "web-masinmobiliaria-242650": {
+  "a": "8 de Octubre 1370"
+ },
+ "web-masinmobiliaria-242648": {
+  "a": "Independencia 115"
+ },
+ "web-masinmobiliaria-242642": {
+  "a": "Padre Ermesino 305"
+ },
+ "web-masinmobiliaria-242627": {
+  "a": "Constituyentes 1375"
+ },
+ "web-masinmobiliaria-242638": {
+  "a": "Sucre 157"
+ },
+ "web-masinmobiliaria-242637": {
+  "a": "Telén 2082"
+ },
+ "web-masinmobiliaria-242634": {
+  "a": "Wilde 1355"
+ },
+ "web-masinmobiliaria-242633": {
+  "x": [
+   "Telén",
+   "Hucal"
+  ]
+ },
+ "web-masinmobiliaria-242628": {
+  "a": "Estrada 124"
+ },
+ "web-masinmobiliaria-242632": {
+  "a": "Melvin Jones 3376"
+ },
+ "web-masinmobiliaria-242940": {
+  "a": "Doering 215"
+ },
+ "web-masinmobiliaria-242612": {
+  "a": "Circunvalación Santiago Marzo 351"
+ },
+ "web-masinmobiliaria-242527": {
+  "x": [
+   "Benteveo",
+   "Paloma Torcaza"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242367": {
+  "a": "Martín Pescador 767, Toay"
+ },
+ "web-masinmobiliaria-242373": {
+  "a": "I. Cayupan 220"
+ },
+ "web-masinmobiliaria-242384": {
+  "x": [
+   "España",
+   "9 de Julio"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242400": {
+  "x": [
+   "Maestros Puntanos",
+   "Salesianos"
+  ]
+ },
+ "web-masinmobiliaria-242401": {
+  "x": [
+   "Pato Argentino",
+   "Eje Histórico"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242412": {
+  "p": "La Macarena, Toay"
+ },
+ "web-masinmobiliaria-242415": {
+  "x": [
+   "Alelies",
+   "Berton"
+  ]
+ },
+ "web-masinmobiliaria-242416": {
+  "x": [
+   "Alelies",
+   "Berton"
+  ]
+ },
+ "web-masinmobiliaria-242418": {
+  "x": [
+   "Savioli",
+   "San Pablo"
+  ]
+ },
+ "web-masinmobiliaria-242428": {
+  "a": "Pje. Alelies 82"
+ },
+ "web-masinmobiliaria-242432": {
+  "x": [
+   "Rubio Sur",
+   "López"
+  ]
+ },
+ "web-masinmobiliaria-242437": {
+  "x": [
+   "Libertad",
+   "Uspallata"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242441": {
+  "x": [
+   "Blanco Encalada",
+   "Doering"
+  ]
+ },
+ "web-masinmobiliaria-242444": {
+  "p": "La Macarena, Toay"
+ },
+ "web-masinmobiliaria-242447": {
+  "x": [
+   "Alcorta",
+   "Uruguay"
+  ]
+ },
+ "web-masinmobiliaria-242449": {
+  "x": [
+   "Borges",
+   "Lope de Vega"
+  ]
+ },
+ "web-masinmobiliaria-242453": {
+  "a": "Timoteo Saluzzi 2608"
+ },
+ "web-masinmobiliaria-242454": {
+  "x": [
+   "Acuña",
+   "D' atri"
+  ]
+ },
+ "web-masinmobiliaria-242468": {
+  "x": [
+   "Antártida Argentina",
+   "Callaqueo"
+  ]
+ },
+ "web-masinmobiliaria-242495": {
+  "x": [
+   "Búho",
+   "Tero"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242494": {
+  "x": [
+   "Enriqueta Schmidt",
+   "Savio"
+  ]
+ },
+ "web-masinmobiliaria-242492": {
+  "p": "La Macarena, Toay"
+ },
+ "web-masinmobiliaria-242491": {
+  "p": "La Macarena, Toay"
+ },
+ "web-masinmobiliaria-242486": {
+  "a": "Cnia. Barón 452"
+ },
+ "web-masinmobiliaria-242484": {
+  "a": "Pedro Tueros 139"
+ },
+ "web-masinmobiliaria-242483": {
+  "x": [
+   "Paraná",
+   "Suipacha"
+  ]
+ },
+ "web-masinmobiliaria-242482": {
+  "x": [
+   "Paraná",
+   "Suipacha"
+  ]
+ },
+ "web-masinmobiliaria-242481": {
+  "a": "Callaqueo 1080"
+ },
+ "web-masinmobiliaria-242479": {
+  "x": [
+   "Rucanelo",
+   "Alemán"
+  ]
+ },
+ "web-masinmobiliaria-242476": {
+  "x": [
+   "Pascual Crespo",
+   "Lia Martin"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242474": {
+  "x": [
+   "Italia",
+   "Callaqueo"
+  ]
+ },
+ "web-masinmobiliaria-242473": {
+  "a": "Antártida Argentina 1503"
+ },
+ "web-masinmobiliaria-242471": {
+  "a": "Carancho, La Cuesta del Sur, Toay"
+ },
+ "web-masinmobiliaria-242502": {
+  "x": [
+   "D' Atri",
+   "Pedro Berton"
+  ]
+ },
+ "web-masinmobiliaria-242503": {
+  "x": [
+   "Bolívar",
+   "Uspallata"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242504": {
+  "x": [
+   "Pincen",
+   "Donatti"
+  ]
+ },
+ "web-masinmobiliaria-242505": {
+  "a": "Floricel Perez, Lote 14 Mza 10b - Villa Amadeo"
+ },
+ "web-masinmobiliaria-242510": {
+  "x": [
+   "Carbonerito",
+   "Chuña"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242511": {
+  "x": [
+   "Uspallata",
+   "Tucumán"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242513": {
+  "x": [
+   "Soloa",
+   "Falucho"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242514": {
+  "x": [
+   "Frank",
+   "Falucho"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242525": {
+  "a": "Túpac Amaru 418"
+ },
+ "web-masinmobiliaria-242529": {
+  "a": "Lote 1 Mza 13 - Loteo Las Cortaderas 3, Toay"
+ },
+ "web-masinmobiliaria-242530": {
+  "a": "Buira S/N al Norte de la Laguna Don Tomás"
+ },
+ "web-masinmobiliaria-242532": {
+  "a": "Lote 1 Mza 65 Altos del Faro"
+ },
+ "web-masinmobiliaria-242533": {
+  "x": [
+   "13 Caballeria Oeste",
+   "Balcarce"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242536": {
+  "a": "Loteo Don Angel, Toay"
+ },
+ "web-masinmobiliaria-242537": {
+  "x": [
+   "25 de mayo",
+   "S/N"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242538": {
+  "a": "Alazan Sur, Altos del Payun, Toay"
+ },
+ "web-masinmobiliaria-242539": {
+  "x": [
+   "Timoteo Dino Saluzzi",
+   "Fangio"
+  ]
+ },
+ "web-masinmobiliaria-242540": {
+  "a": "Lher, Toay"
+ },
+ "web-masinmobiliaria-242541": {
+  "a": "Loteo Villa Pilar Quinta Etapa, Toay"
+ },
+ "web-masinmobiliaria-242641": {
+  "a": "Roque Sáenz Peña 1375"
+ },
+ "web-masinmobiliaria-242644": {
+  "a": "San Luis 219, Toay"
+ },
+ "web-masinmobiliaria-242672": {
+  "a": "Independencia 1544, Toay"
+ },
+ "web-masinmobiliaria-242678": {
+  "a": "Fortineras 1748"
+ },
+ "web-masinmobiliaria-242682": {
+  "x": [
+   "Rivero",
+   "Ferrando"
+  ]
+ },
+ "web-masinmobiliaria-242926": {
+  "x": [
+   "Comadreja",
+   "Tero"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242939": {
+  "a": "Valerio Zocchi 2924"
+ },
+ "web-masinmobiliaria-242944": {
+  "a": "Carpintero 195, Toay"
+ },
+ "web-masinmobiliaria-242946": {
+  "a": "Cardo Ruso 415, Toay"
+ },
+ "web-masinmobiliaria-242948": {
+  "a": "Ganzo 493, Toay"
+ },
+ "web-masinmobiliaria-242949": {
+  "a": "Paloma Torcaza 513, Toay"
+ },
+ "web-masinmobiliaria-242951": {
+  "a": "Rucanelo 3015"
+ },
+ "web-masinmobiliaria-242953": {
+  "a": "Chuña 6091, Toay"
+ },
+ "web-masinmobiliaria-242954": {
+  "x": [
+   "Zorro",
+   "Mara"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242957": {
+  "a": "Catriel 537"
+ },
+ "web-masinmobiliaria-242959": {
+  "a": "Centauro 487, Toay"
+ },
+ "web-masinmobiliaria-242962": {
+  "a": "Hornero 6183, Toay"
+ },
+ "web-masinmobiliaria-242963": {
+  "a": "Eva Peron 2875"
+ },
+ "web-masinmobiliaria-242964": {
+  "a": "Trekén-Kimei 515, Toay"
+ },
+ "web-masinmobiliaria-242966": {
+  "a": "Callaqueo 1443"
+ },
+ "web-masinmobiliaria-242967": {
+  "a": "Cachirla 5147, Toay"
+ },
+ "web-masinmobiliaria-242973": {
+  "a": "Monseñor Serafini 2840"
+ },
+ "web-masinmobiliaria-242991": {
+  "a": "Alamos de Primavera 567"
+ },
+ "web-masinmobiliaria-242992": {
+  "a": "Evangelista Sur 40"
+ },
+ "web-masinmobiliaria-242993": {
+  "a": "Gral. Savio 1580"
+ },
+ "web-masinmobiliaria-242995": {
+  "x": [
+   "Zorzal",
+   "Carpintero"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-243003": {
+  "a": "Av. Pres. Arturo Illia 2020"
+ },
+ "web-masinmobiliaria-241052": {
+  "a": "Neuquén 1520"
+ },
+ "web-masinmobiliaria-241246": {
+  "a": "Garay Vivas 1543"
+ },
+ "web-masinmobiliaria-241230": {
+  "a": "San Francisco de Asís 416"
+ },
+ "web-masinmobiliaria-241222": {
+  "a": "Fiorucci 395"
+ },
+ "web-masinmobiliaria-242001": {
+  "a": "Giachino 2171"
+ },
+ "web-masinmobiliaria-242010": {
+  "a": "Juan Schmidt 1942"
+ },
+ "web-masinmobiliaria-242052": {
+  "a": "Juan XXlll 785"
+ },
+ "web-masinmobiliaria-242051": {
+  "a": "San Cayetano 255"
+ },
+ "web-masinmobiliaria-242056": {
+  "a": "Almirante Brown 802"
+ },
+ "web-masinmobiliaria-242145": {
+  "a": "Leguizamon 836"
+ },
+ "web-masinmobiliaria-242618": {
+  "a": "Juan XXIII 715"
+ },
+ "web-masinmobiliaria-242649": {
+  "a": "Arenales 376"
+ },
+ "web-masinmobiliaria-242653": {
+  "a": "Libertad 307"
+ },
+ "web-masinmobiliaria-242657": {
+  "a": "Pío XII 1856"
+ },
+ "web-masinmobiliaria-242659": {
+  "a": "Venezuela 896"
+ },
+ "web-masinmobiliaria-242689": {
+  "a": "Civit 636"
+ },
+ "web-masinmobiliaria-242692": {
+  "a": "E. Stieben 1996"
+ },
+ "web-masinmobiliaria-242696": {
+  "a": "Savioli 2140"
+ },
+ "web-masinmobiliaria-242697": {
+  "a": "José Ingenieros 524"
+ },
+ "web-masinmobiliaria-242699": {
+  "a": "Colombia 1242"
+ },
+ "web-masinmobiliaria-242834": {
+  "a": "Luther King 865"
+ },
+ "web-masinmobiliaria-242837": {
+  "a": "Martin Luther King 1366"
+ },
+ "web-masinmobiliaria-243177": {
+  "a": "Pueyrredón 477"
+ },
+ "web-masinmobiliaria-243125": {
+  "a": "Av. Argentino Valle 756"
+ },
+ "web-masinmobiliaria-243126": {
+  "a": "Cnel. Gil 287"
+ },
+ "web-masinmobiliaria-243128": {
+  "a": "Hilario Lagos 344"
+ },
+ "web-masinmobiliaria-243138": {
+  "a": "Cervantes 345"
+ },
+ "web-masinmobiliaria-243139": {
+  "a": "Plan Vial Edificio 9 El Molle"
+ },
+ "web-masinmobiliaria-242968": {
+  "a": "Catrilo 3155"
+ },
+ "web-masinmobiliaria-243143": {
+  "a": "Don Bosco 358"
+ },
+ "web-masinmobiliaria-243153": {
+  "a": "Garibaldi 267"
+ },
+ "web-masinmobiliaria-243154": {
+  "a": "Lisandro de la Torre 46"
+ },
+ "web-masinmobiliaria-243164": {
+  "a": "Alberdi J. B. 1711"
+ },
+ "web-masinmobiliaria-243166": {
+  "a": "Rivadavia 266"
+ },
+ "web-masinmobiliaria-243169": {
+  "a": "Av. Circunvalación Sur 96"
+ },
+ "web-masinmobiliaria-243172": {
+  "a": "Pasaje El Alpataco 155"
+ },
+ "web-masinmobiliaria-243176": {
+  "a": "Rivadavia 355"
+ },
+ "web-masinmobiliaria-243181": {
+  "a": "Hipólito Irigoyen 290"
+ },
+ "web-masinmobiliaria-243182": {
+  "a": "Leandro N. Alem 171"
+ },
+ "web-masinmobiliaria-243183": {
+  "a": "Salvador Pérez 145"
+ },
+ "web-masinmobiliaria-243186": {
+  "x": [
+   "Brasil",
+   "Castelli"
+  ]
+ },
+ "web-masinmobiliaria-243188": {
+  "a": "Villegas 260"
+ },
+ "web-masinmobiliaria-243189": {
+  "a": "O´Higgins 539"
+ },
+ "web-masinmobiliaria-243192": {
+  "x": [
+   "Uruguay",
+   "Mitre"
+  ]
+ },
+ "web-masinmobiliaria-243193": {
+  "a": "Cnel. Gil 267"
+ },
+ "web-masinmobiliaria-243247": {
+  "a": "Ameghino 1465"
+ },
+ "web-masinmobiliaria-242230": {
+  "x": [
+   "Alvarez",
+   "Gatica"
+  ]
+ },
+ "web-masinmobiliaria-242224": {
+  "x": [
+   "Calandra",
+   "Gato Montés"
+  ],
+  "toay": true
+ },
+ "web-masinmobiliaria-242214": {
+  "a": "Av. Luro 264"
+ },
+ "web-masinmobiliaria-242208": {
+  "a": "Rio Bermejo 726"
+ },
+ "web-masinmobiliaria-242182": {
+  "a": "Juan XXlll 1335"
+ },
+ "web-masinmobiliaria-242175": {
+  "a": "Avenida de Circunvalacion 13 de Caballeria Norte 567, Toay"
+ },
+ "web-masinmobiliaria-242055": {
+  "a": "Independencia 2218, Toay"
+ },
+ "web-masinmobiliaria-242012": {
+  "a": "Pio XXll 1533"
+ },
+ "web-masinmobiliaria-241986": {
+  "a": "Uspallata 768, Toay"
+ },
+ "web-masinmobiliaria-241217": {
+  "a": "España 1672, Toay"
+ },
+ "web-pampaurbana-pedro-berton": {
+  "a": "Pedro Berton, Toay"
+ },
+ "web-pampaurbana-quemu-quemu-n4320": {
+  "a": "Quemú Quemú 4320"
+ },
+ "web-pampaurbana-garibaldi-n780": {
+  "a": "Garibaldi 780"
+ },
+ "web-perloinmobiliaria-65": {
+  "a": "Martineta 330, Toay"
+ },
+ "web-perloinmobiliaria-64": {
+  "a": "Guillermo Evangelista"
+ },
+ "web-perloinmobiliaria-52": {
+  "a": "Cordoba 200"
+ },
+ "web-franconegociosinmobiliarios-depto-dos-dorm-c-cochera-credil-38": {
+  "a": "Villegas 260"
+ },
+ "web-franconegociosinmobiliarios-departamentos-en-complejo-sobre-neveu-casi-toscano-sur-2": {
+  "a": "Neveu 1557"
+ },
+ "web-franconegociosinmobiliarios-departamentos-en-complejo-sobre-neveu-casi-toscano-sur": {
+  "a": "Neveu 1557"
+ },
+ "web-leonardolang.inmobiliaria-14274446-Casa-en-Venta-en-El-Faro-Dino-Saluzzi-al-4400": {
+  "a": "Timoteo Saluzzi 4421"
+ },
+ "web-leonardolang.inmobiliaria-12362431-Terreno-en-Venta-en-Villa-Amalia-Mariano-Castex-al-1000": {
+  "a": "Doctor Mariano Castex 1000"
+ },
+ "web-mariapicoinmobiliaria-8686910-Departamento-en-Venta-en-Santa-Rosa-Plumerillo-al-100": {
+  "a": "Plumerillo 100"
+ },
+ "web-mariapicoinmobiliaria-9488840-Terreno-en-Venta-en-Toay-La-Macarena-Club-de-Campo": {
+  "a": "La Macarena, Toay"
+ },
+ "web-mariapicoinmobiliaria-9293541-Terreno-en-Venta-en-Santa-Rosa-F.-Mendia-esq.-M.-Avila": {
+  "x": [
+   "Mendia",
+   "Avila"
+  ]
+ },
+ "web-mariapicoinmobiliaria--Virgen-de-Fátima-y-Luther-King": {
+  "x": [
+   "Padre Ermesino",
+   "Virgen de Fátima"
+  ]
+ },
+ "web-mariapicoinmobiliaria--Calo-y-Apóstol-Juan": {
+  "x": [
+   "Savioli",
+   "Calo"
+  ]
+ },
+ "web-mariapicoinmobiliaria-8609370-Terreno-en-Venta-en-Santa-Rosa-Apóstol-Juan-y-J.-Savioli": {
+  "x": [
+   "Apóstol Juan",
+   "Savioli"
+  ]
+ },
+ "web-mariapicoinmobiliaria-8515879-Casa-en-Venta-en-Toay-Benteveo-al-5400": {
+  "a": "Benteveo 5400, Toay"
+ },
+ "web-mariapicoinmobiliaria-8471803-Terreno-en-Venta-en-Toay-Avenida-13-de-Caballería-Norte": {
+  "a": "Avenida 13 de Caballería Norte, Toay"
+ },
+ "web-mariapicoinmobiliaria--Ara-San-Juan-y-Haydee-Bracamonte": {
+  "x": [
+   "Julio Corbalán",
+   "Ara San Juan"
+  ],
+  "toay": true
+ },
+ "web-mariapicoinmobiliaria--Frotadora-y-Haydee-Bracamonte": {
+  "x": [
+   "Julio Corbalán",
+   "Frotadora"
+  ],
+  "toay": true
+ },
+ "web-mariapicoinmobiliaria-8160796-Terreno-en-Venta-en-Santa-Rosa-Toscano-Sur-esq.-Congreso": {
+  "x": [
+   "Toscano Sur",
+   "Congreso"
+  ]
+ },
+ "web-mariapicoinmobiliaria-8146271-Departamento-en-Venta-en-Centro-Marcelo-T.-de-Alvear-al-600": {
+  "a": "Marcelo T. de Alvear 600"
+ },
+ "web-pinogalant-9488571": {
+  "a": "Av. Perón 4225"
+ },
+ "web-pinogalant-9659129": {
+  "a": "Francisco Mena 700"
+ },
+ "web-pinogalant-13740716": {
+  "a": "Zorzal 6500, Toay"
+ },
+ "web-leonardolang.inmobiliaria-13714567-Casa-en-Venta-en-Centro-Leguizamón-y-Av.-España": {
+  "x": [
+   "Leguizamón",
+   "España"
+  ]
+ },
+ "web-leonardolang.inmobiliaria-n---Club-de-Campo-La-Macarena": {
+  "a": "Limonera Grande, Toay"
+ },
+ "ig-llaullincampos_inmobiliaria-Dc1M2JODZlV": {
+  "a": "General Pico"
+ },
+ "ig-pampaurbana.lp-Df2Lm0SEY8P": {
+  "a": "Sargento Cabral 615"
  }
 }

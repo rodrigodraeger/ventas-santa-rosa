@@ -40,7 +40,7 @@ const numero = v => v == null || v === '' ? null : +String(v).replace(/\./g, '')
 
 async function zonaprop() {
   const filas = {};
-  const TIPOS = { casas: 'casa', departamentos: 'depto', terrenos: 'terreno' };
+  const TIPOS = { casas: 'casa', 'quintas-vacacionales': 'casa', departamentos: 'depto', terrenos: 'terreno' };
   for (const [slug, tipo] of Object.entries(TIPOS)) {
     for (const loc of ['santa-rosa-la-pampa', 'toay']) {
       for (let pg = 1; pg < 30; pg++) {
@@ -51,7 +51,9 @@ async function zonaprop() {
         const nuevos = lista.filter(p => !filas['zp-' + p.postingId]);
         let agregados = 0;
         for (const p of nuevos) {
-          const g = p.postingLocation?.postingGeolocation?.geolocation;
+          let g = p.postingLocation?.postingGeolocation?.geolocation;
+          // El centro de Santa Rosa que pone el portal cuando no encuentra la dirección
+          if (g?.latitude === -36.620922 && g.longitude === -64.2912369) g = null;
           const nombres = [];
           for (let l = p.postingLocation?.location; l; l = l.parent) nombres.push(l.name);
           const enZona = g ? dentro(g.latitude, g.longitude) : nombres.includes('Santa Rosa') || nombres.includes('Toay');
@@ -61,8 +63,9 @@ async function zonaprop() {
           filas['zp-' + p.postingId] = {
             id: 'zp-' + p.postingId, fuente: 'Zonaprop', tipo,
             inmobiliaria: p.publisher?.publisherTypeId === '1' ? 'Particular' : p.publisher?.name || null,
-            titulo: p.title || p.generatedTitle || null,
-            direccion: p.postingLocation?.address?.name || null,
+            titulo: (p.title || p.generatedTitle || '').replace(/&sup2;/g, '²') || null,
+            // A veces trae la dirección de Google entera: "Urquiza 417, L6300EAI Santa Rosa, La Pampa, Argentina"
+            direccion: (p.postingLocation?.address?.name || '').replace(/(^|, )(L\d{4}\w* )?(Santa Rosa|Toay), La Pampa.*$/, '') || null,
             localidad: nombres.includes('Toay') ? 'Toay' : 'Santa Rosa',
             lat: g ? g.latitude : null, lon: g ? g.longitude : null,
             precision: g ? (p.postingLocation.address?.visibility === 'EXACT' ? 'exacta' : 'barrio') : null,
@@ -104,7 +107,7 @@ async function mercadolibre() {
         nuevos++;
         const comp = Object.fromEntries(p.components.map(c => [c.type, c[c.type]]));
         const cabeza = (comp.headline?.text || '').toLowerCase();
-        const tipo = /departamento/.test(cabeza) ? 'depto' : /casa/.test(cabeza) && !/quinta/.test(cabeza) ? 'casa' : /terreno|lote/.test(cabeza) ? 'terreno' : null;
+        const tipo = /departamento/.test(cabeza) ? 'depto' : /casa|quinta/.test(cabeza) ? 'casa' : /terreno|lote/.test(cabeza) ? 'terreno' : null;
         const lugar = comp.location?.text || '';
         if (!tipo || !/santa rosa|toay/i.test(lugar)) continue;
         const attr = (comp.attributes_list?.texts || []).join(' | ');

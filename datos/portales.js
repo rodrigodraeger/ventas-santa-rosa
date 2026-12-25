@@ -87,7 +87,7 @@ async function mercadolibre() {
     for (let desde = 1; desde < 2000; desde += 48) {
       const html = await bajar(`https://inmuebles.mercadolibre.com.ar/venta/la-pampa/${loc}/${desde > 1 ? `_Desde_${desde}_NoIndex_True` : ''}`);
       const vendedor = {}, publicado = {};
-      if (html.includes('abuse-captcha')) throw new Error('MercadoLibre pidió captcha');
+      if (/abuse-captcha|suspicious-traffic|account-verification/.test(html)) throw new Error('MercadoLibre pidió verificación anti-robot');
       // product_list es un arreglo de objetos con el vendedor y la fecha de publicación de cada aviso
       for (let k = html.indexOf('"product_list":[') + 16; k > 15 && html[k] === '{';) {
         const [o, fin] = objetoEn(html, k);
@@ -129,6 +129,8 @@ async function mercadolibre() {
       if (!nuevos) break;
     }
   }
+  // Cero avisos es una lectura fallida, no un portal vacío: sin esto se darían de baja todos
+  if (!Object.keys(filas).length) throw new Error('MercadoLibre no devolvió ningún aviso');
   return Object.values(filas);
 }
 

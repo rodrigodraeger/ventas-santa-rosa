@@ -206,7 +206,28 @@ async function leerWeb(web) {
   const salida = hoy.map(f => ({ ...f, primera_vez: viejo[f.id]?.primera_vez || FECHA, ultima_vez: FECHA }));
   // Lo que estaba en la web y ya no aparece se da por retirado, salvo que esa web no se haya podido leer hoy
   const vistos = new Set(hoy.map(f => f.id));
-  for (const f of antes) if (!vistos.has(f.id)) salida.push(!caidos.includes(f.inmobiliaria) && f.estado !== 'retirado' ? { ...f, estado: 'retirado', retirado: FECHA } : f);
+  // Si una web pierde de golpe más de la mitad de sus avisos (y eran 8 o más), el listado se cortó a mitad de camino: no se dan bajas
+  for (const web of WEBS) {
+    const tenia = antes.filter(f => f.inmobiliaria === web.nombre && f.estado !== 'retirado');
+    const siguen = tenia.filter(f => vistos.has(f.id)).length;
+    if (!caidos.includes(web.nombre) && tenia.length >= 8 && siguen < tenia.length / 2) {
+      caidos.push(web.nombre);
+      console.log(`LECTURA INCOMPLETA ${web.nombre}: siguen ${siguen} de ${tenia.length}; no se dan bajas`);
+    }
+  }
+  for (const f of antes) {
+    if (vistos.has(f.id)) continue;
+    if (caidos.includes(f.inmobiliaria) || f.estado === 'retirado') { salida.push(f); continue; }
+    // El listado a veces se saltea avisos: solo se da de baja si la ficha ya no existe o dice vendido
+    let baja = false;
+    try {
+      const html = await bajar(f.url);
+      const titulo = texto((html.match(/<title[^>]*>[\s\S]*?<\/title>/i) || [''])[0] + ' ' + (html.match(/<h1[\s\S]*?<\/h1>/i) || [''])[0]);
+      baja = /vendid[oa]|no encontrad|not found/i.test(titulo);
+    } catch (e) { baja = /\b(404|410)\b/.test(String(e.stderr || '')); }
+    if (baja) console.log(`BAJA ${f.inmobiliaria}: ${f.url}`);
+    salida.push(baja ? { ...f, estado: 'retirado', retirado: FECHA } : f);
+  }
   fs.writeFileSync(path.join(DIR, `webs-${FECHA}.json`), JSON.stringify(salida, null, 1));
 
   const consultasPath = path.join(DIR, 'geo-consultas.json');

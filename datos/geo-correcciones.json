@@ -318,9 +318,10 @@
   "precision": "esquina"
  },
  "web-dominguezdai-12025907-Departamento-en-Venta-en-Capital-Uruguay-y-Mitre,-1": {
-  "lat": -36.6253171,
-  "lon": -64.2912082,
-  "precision": "esquina"
+  "lat": -36.6253751,
+  "lon": -64.2912079,
+  "precision": "esquina",
+  "dorm": 2
  },
  "web-dominguezdai-14420903-Terreno-en-Venta-en-Toay-Rafael-Soloa-entre-Falucho": {
   "lat": -36.6632128,
@@ -1183,5 +1184,94 @@
  },
  "web-masinmobiliaria-243191": {
   "direccion": "Lisandro de la Torre 46"
+ },
+ "ig-palmaffacundo-DgJGByhheTq": {
+  "lat": -36.6338221,
+  "lon": -64.3154177,
+  "precision": "ficha"
+ },
+ "web-visioninmobiliariasurlp-7664249-Casa-en-Venta-en-Santa-Rosa-Dominguez": {
+  "direccion": "Domínguez al 300 (barrio Inti Hué)"
+ },
+ "web-visioninmobiliariasurlp-6049846-Casa-en-Venta-en-Inti-Hué-Dominguez--al-300": {
+  "direccion": "Domínguez al 300 (barrio Inti Hué)",
+  "duplicadoDe": "web-visioninmobiliariasurlp-7664249-Casa-en-Venta-en-Santa-Rosa-Dominguez"
+ },
+ "web-visioninmobiliariasurlp-6962130-Terreno-en-Venta-en-Santa-Rosa-Catamarca": {
+  "titulo": "Tres terrenos de 9,65 x 35 m, precio por lote",
+  "direccion": "Catamarca, entre Jujuy y Salta"
+ },
+ "web-visioninmobiliariasurlp-8501598-Casa-en-Venta-en-Santa-Rosa-Urquiza": {
+  "titulo": "Casa de 3 dormitorios con dos locales al frente",
+  "direccion": "Urquiza 445",
+  "sup_total": 337.5
+ },
+ "web-visioninmobiliariasurlp-6971845-Casa-en-Venta-en-Santa-Rosa-Gentilli": {
+  "direccion": "Gentili, entre Toscano Sur y Rubio Sur",
+  "sup_total": 540
+ },
+ "web-visioninmobiliariasurlp-7771051-Casa-en-Venta-en-Santa-Rosa-Monet-Barrio-Las-Artes": {
+  "direccion": "Monet (barrio Las Artes)",
+  "duplicadoDe": "web-alberdi.inmo-casa-quinta-en-venta-monet-150"
+ },
+ "web-visioninmobiliariasurlp-7585282-Casa-en-Venta-en-Toay-La-cuesta-del-Sur": {
+  "direccion": "La Cuesta del Sur",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-visioninmobiliariasurlp-7793035-Terreno-en-Venta-en-Toay-Cabecita-negra": {
+  "direccion": "Cabecita Negra, entre Siete Colores y Chingolo",
+  "sup_total": 1550
+ },
+ "web-visioninmobiliariasurlp-7829429-Terreno-en-Venta-en-Toay-Zorro-y-Urraca": {
+  "titulo": "Dos lotes en La Cuesta del Sur, precio por lote",
+  "direccion": "Zorro y Urraca (La Cuesta del Sur)",
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "web-visioninmobiliariasurlp-7821031-Terreno-en-Venta-en-Toay-Llorens-esquina-Zorzal": {
+  "direccion": "Llorens y Zorzal",
+  "sup_total": 579
+ },
+ "web-visioninmobiliariasurlp-6917767-Terreno-en-Venta-en-Toay-Rivera": {
+  "direccion": "Rivera, entre Quiroga y 13 de Caballería"
+ },
+ "web-visioninmobiliariasurlp-6102925-Terreno-en-Venta-en-Toay-Rivera": {
+  "direccion": "Rivera, entre Quiroga y 13 de Caballería",
+  "duplicadoDe": "web-visioninmobiliariasurlp-6917767-Terreno-en-Venta-en-Toay-Rivera"
+ },
+ "web-visioninmobiliariasurlp-7177848-Terreno-en-Venta-en-Toay-Bolivar-esquina-Uspallata": {
+  "direccion": "Bolívar y Uspallata",
+  "duplicadoDe": "ig-visioninmobiliariasurlp-DhQuf95hDLa_d"
+ },
+ "web-visioninmobiliariasurlp-6917692-Terreno-en-Venta-en-Toay-Vigne,-Archua,-L.-M.-Ferro": {
+  "direccion": "Vigne, J. Archua y L. M. Ferro",
+  "duplicadoDe": "ig-visioninmobiliariasurlp-DhQuf95hDLa"
+ },
+ "web-visioninmobiliariasurlp-5559324-Departamento-en-Venta-en-Villa-del-Busto-Neuquen--al-200": {
+  "direccion": "Neuquén 271, entre Tomás Mason y Estrada",
+  "dorm": 1
+ },
+ "web-visioninmobiliariasurlp-5111998-Casa-en-Venta-en-Capital-Estrada-al-1000": {
+  "direccion": "Estrada 1055",
+  "sup_total": 450
+ },
+ "web-visioninmobiliariasurlp-5529774-Terreno-en-Venta-en-Malvinas-Argentinas-Vaira-": {
+  "direccion": "Vaira, entre Callaqueo y Payne"
+ },
+ "ig-abel.bienesraices.lp-DezdUXjkWYp": {
+  "duplicadoDe": "web-dominguezdai-12025907-Departamento-en-Venta-en-Capital-Uruguay-y-Mitre,-1"
+ },
+ "ig-abel.bienesraices.lp-DdTrVU7kWRj": {
+  "lat": -36.7256,
+  "lon": -64.2809,
+  "precision": "barrio"
+ },
+ "ig-inmobiliria.karina-DfVMRaTGBNH": {
+  "lat": -36.63306,
+  "lon": -64.27687,
+  "precision": "calle"
  }
 }

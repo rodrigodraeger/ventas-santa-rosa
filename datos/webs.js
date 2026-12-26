@@ -63,6 +63,8 @@ const WEBS = [
   { clave: 'pinogalant', nombre: 'Pino Galant', corte: '<article class="pg-card">', titulo: 'pg-card-type|pg-card-bar-address', dir: 'pg-card-bar-address', precio: 'pg-card-price', pagina: n => `https://pinogalant.com.ar/propiedades?operation=venta${n > 1 ? '&page=' + n : ''}`, enlace: /href="(\/propiedades\/\d+)"/, base: 'https://pinogalant.com.ar' },
   { clave: 'pspropiedades', nombre: 'Pablo Segovia Propiedades', corte: '<a href="https://ps-propiedades.com.ar/propiedades/', titulo: 'bg-secondary text-white|text-gray-900 text-lg', precio: 'text-secondary font-semibold', pagina: n => `https://ps-propiedades.com.ar/propiedades/ventas${n > 1 ? '?page=' + n : ''}`, enlace: /^([^"]+)"\s+class="group/, base: 'https://ps-propiedades.com.ar/propiedades/' },
   { clave: 'tierrabuenainmobiliaria', nombre: 'Tierra Buena', corte: '<div class="aviso">', titulo: 'titulo', dir: 'dir', op: 'op', precio: 'precio', dorm: 'dorm', mapa: 'mapa', pagina: () => 'https://tierrabuena.com.ar/', hasta: 1, preparar: tarjetasTierraBuena, enlace: /href="(#p-[^"]+)"/, base: 'https://tierrabuena.com.ar/' },
+  // Sumada el 26/12/2026
+  { clave: 'visioninmobiliariasurlp', nombre: 'Visión Inmobiliaria Sur', ...TOKKO1, pagina: n => `https://www.visioninmo.ar/Venta?p=${n}`, enlace: /href="(\/p\/\d+-[^"]+)"/, base: 'https://www.visioninmo.ar' },
 ];
 
 // La ficha de cada aviso trae lo que la tarjeta del listado no muestra: mapa, dirección, dormitorios, superficies y precio.
@@ -76,7 +78,7 @@ const DIR_WP = /¶ ([^¶]*, (?:La Pampa|Argentina)[^¶]*) ¶/;
 const FICHA_TOKKO = { desde: /Detalles de la Propiedad ¶/, hasta: /¶ (?:SERVICIOS|AMBIENTES|ADICIONALES) ¶/, mapa: MAPA_TOKKO, dir: /Dirección ¶ ([^¶]+) ¶/ };
 const FICHA_TOKKO2 = { desde: /Volver a resultados ¶/, hasta: /¶ Servicios ¶|Mostrar más/, mapa: MAPA_TOKKO, dir: /¶ ([^¶|]+)\|[^¶]* ¶ Remover/ };
 const FICHAS = {
-  fernandezpropiedades: FICHA_TOKKO, daianareinhard_ni: FICHA_TOKKO, yoffe_propiedades: FICHA_TOKKO, francofiordapropiedades: FICHA_TOKKO, mariapicoinmobiliaria: FICHA_TOKKO,
+  fernandezpropiedades: FICHA_TOKKO, daianareinhard_ni: FICHA_TOKKO, yoffe_propiedades: FICHA_TOKKO, francofiordapropiedades: FICHA_TOKKO, mariapicoinmobiliaria: FICHA_TOKKO, visioninmobiliariasurlp: FICHA_TOKKO,
   dominguezdai: FICHA_TOKKO2, 'leonardolang.inmobiliaria': { ...FICHA_TOKKO2, dir: null },
   'inmobiliaria.robertoflores': { desde: /¶ Detalles del inmueble ¶ País/, hasta: /Avda\. San Martín \(Este\)|¶ Contáctanos/, mapa: /var latitude ='(-?[\d.]+)';\s*var longitude = '(-?[\d.]+)'/, prosa: true, dir: /VENTA:[^¶]*?(?:sobre calle|s\/calle|s\/|en calle|sobre) ([^¶]+?)(?: de| en)?,? (?:Santa Rosa|Toay)/ },
   moranvillabr: { desde: /¶ Inicio ¶ (?:(?:Santa Rosa|Toay|La Pampa) ¶|(?=[^¶]+ ¶ (?:Venta|Consultá)))/, hasta: /¶ (?:Propiedad Mapa|Propiedades Similares)/, mapa: MAPA_WP, dir: DIR_WP },

@@ -6115,5 +6115,166 @@
   "tipo": "place",
   "nombre": "615, Sargento Cabral, Villa Elvina, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
   "precision": "exacta"
+ },
+ "{\"a\":\"Arturo Castro 1300\"}": {
+  "lat": -36.6035462,
+  "lon": -64.2772525,
+  "tipo": "place",
+  "nombre": "1300, Arturo Castro, Aeropuerto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Catamarca\",\"Jujuy\"]}": {
+  "lat": -36.6141736,
+  "lon": -64.2950106,
+  "tipo": "esquina",
+  "nombre": "Catamarca y Jujuy",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Urquiza 445\"}": {
+  "lat": -36.6214804,
+  "lon": -64.2820934,
+  "tipo": "place",
+  "nombre": "445, Urquiza, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Gentili\",\"Toscano Sur\"]}": {
+  "lat": -36.6388451,
+  "lon": -64.2628937,
+  "tipo": "esquina",
+  "nombre": "Gentili y Toscano Sur",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Claude Monet\"}": {
+  "lat": -36.5786811,
+  "lon": -64.2790248,
+  "tipo": "living_street",
+  "nombre": "Claude Monet, Las Artes, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"Máximo Onischuk\"}": {
+  "lat": -36.638972,
+  "lon": -64.3228455,
+  "tipo": "living_street",
+  "nombre": "Máximo Onischuk, Inti Hue, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, L6302, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Cabecita Negra\",\"Chingolo\"],\"toay\":true}": {
+  "lat": -36.6559802,
+  "lon": -64.3236697,
+  "tipo": "esquina",
+  "nombre": "Cabecita Negra y Chingolo",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Manuel Llorens, Toay\"}": {
+  "lat": -36.6675269,
+  "lon": -64.3589062,
+  "tipo": "living_street",
+  "nombre": "Manuel Llorens, Aguas Buenas, Toay, Municipio de Toay, Departamento Toay, La Pampa, L6303, Argentina",
+  "precision": "calle"
+ },
+ "{\"x\":[\"Rivera\",\"Avenida 13 de Caballería\"],\"toay\":true}": {
+  "lat": -36.6721447,
+  "lon": -64.3688824,
+  "tipo": "esquina",
+  "nombre": "Rivera y Avenida 13 de Caballería",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Neuquén 271\"}": {
+  "lat": -36.6103492,
+  "lon": -64.285524,
+  "tipo": "place",
+  "nombre": "271, Neuquén, Tomás Mason Sur, Villa del Busto, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Santiago del Estero\",\"Malvinas Argentinas\"]}": {
+  "lat": -36.6052896,
+  "lon": -64.292371,
+  "tipo": "esquina",
+  "nombre": "Santiago del Estero y Malvinas Argentinas",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Vigne\",\"Ferro\"],\"toay\":true}": {
+  "lat": -36.6721587,
+  "lon": -64.3644552,
+  "tipo": "esquina",
+  "nombre": "Vigne y Ferro",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Luis Ferrando\"}": {
+  "lat": -36.6408752,
+  "lon": -64.2942579,
+  "tipo": "residential",
+  "nombre": "Luis Ferrando, 26 de Septiembre, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "calle"
+ },
+ "{\"a\":\"José Manuel Estrada 1055\"}": {
+  "lat": -36.60681042301791,
+  "lon": -64.28593057200811,
+  "tipo": "altura",
+  "nombre": "jose manuel estrada 1055",
+  "precision": "altura"
+ },
+ "{\"x\":[\"Vaira\",\"Callaqueo\"]}": {
+  "lat": -36.5849815,
+  "lon": -64.2875305,
+  "tipo": "esquina",
+  "nombre": "Vaira y Callaqueo",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Adrián Miranda\",\"Paloma Torcaza\"],\"toay\":true}": {
+  "lat": -36.6468436,
+  "lon": -64.3633395,
+  "tipo": "esquina",
+  "nombre": "Adrián Miranda y Paloma Torcaza",
+  "precision": "esquina"
+ },
+ "{\"a\":\"Coronel Gil 159\"}": {
+  "lat": -36.6183688,
+  "lon": -64.2898431,
+  "tipo": "place",
+  "nombre": "159, Coronel Gil, Centro, Santa Rosa, Municipio de Santa Rosa, Departamento Capital, La Pampa, 6300, Argentina",
+  "precision": "exacta"
+ },
+ "{\"x\":[\"Macachín\",\"Santiago Marzo Sur\"]}": {
+  "lat": -36.6285813,
+  "lon": -64.3050437,
+  "tipo": "esquina",
+  "nombre": "Macachín y Santiago Marzo Sur",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Padre Buodo\",\"Avenida Pedro Luro\"]}": {
+  "lat": -36.6221426,
+  "lon": -64.2813631,
+  "tipo": "esquina",
+  "nombre": "Padre Buodo y Avenida Pedro Luro",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Padre Farinatti\",\"Fortineras\"]}": {
+  "lat": -36.589459,
+  "lon": -64.2848054,
+  "tipo": "esquina",
+  "nombre": "Padre Farinatti y Fortineras",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Esmeralda\",\"2 de Abril\"]}": {
+  "lat": -36.5939045,
+  "lon": -64.2908358,
+  "tipo": "esquina",
+  "nombre": "Esmeralda y 2 de Abril",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Alberdi\",\"Armesto\"]}": {
+  "lat": -36.6466973,
+  "lon": -64.3123602,
+  "tipo": "esquina",
+  "nombre": "Alberdi y Armesto",
+  "precision": "esquina"
+ },
+ "{\"x\":[\"Jujuy\",\"San Luis\"],\"toay\":true}": {
+  "lat": -36.6643561,
+  "lon": -64.3711223,
+  "tipo": "esquina",
+  "nombre": "Jujuy y San Luis",
+  "precision": "esquina"
  }
 }

@@ -4,7 +4,7 @@ const path = require('path');
 const { cerrar } = require('./clave.js');
 
 const DIR = __dirname;
-const FECHA = '2026-12-25';
+const FECHA = '2026-12-26';
 const PLAZA = { lat: -36.62030, lon: -64.29060 }; // Plaza San Martín
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 

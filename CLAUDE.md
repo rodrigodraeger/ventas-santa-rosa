@@ -24,7 +24,7 @@ En la nube, Node sale por el proxy con `NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS
 
 La página publicada pide contraseña para abrir. `armar.js` la escribe cifrada con la parte pública de `datos/clave.json` (función `cerrar` de `datos/clave.js`), así que para actualizar el mapa no hace falta conocer la contraseña ni hay que pedirla, y no va escrita en ningún archivo del repo. La pantalla de entrada es `datos/entrada.html`.
 
-Para probar los cambios, `armar.js` deja además una copia abierta en `sin-clave.html`. No se sube: está en `.gitignore`.
+Para probar los cambios, `armar.js` deja además una copia abierta en `sin-clave.html`. No se sube: está en `.gitignore`. Para confirmar que lo publicado quedó al día alcanza con comparar el archivo en línea con el del repo, sin abrirlo.
 
 Para cambiarla: `CLAVE='...' node datos/clave.js`, copiar `datos/clave.json` al otro mapa (alquileres y ventas usan la misma, para que no la pida dos veces) y correr `node datos/armar.js` en los dos. `_config.yml` hace que GitHub Pages no sirva `datos/` ni este archivo.
 

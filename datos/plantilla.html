@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="leaflet/leaflet.min.css">
 <style>
   :root {
     --fondo: #F2F4F7;      /* gris frío */
@@ -146,7 +146,7 @@
   <div id="mapa"></div>
 </main>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="leaflet/leaflet.min.js"></script>
 <script>
 const DATOS = /*DATOS*/[];
 const FUERA = /*FUERA*/[];
@@ -230,7 +230,7 @@ function seleccionar(id, desdeMapa) {
   const mk = marcadores[id];
   if (mk) {
     mk.getElement()?.querySelector('.pin')?.classList.add('activo');
-    if (!desdeMapa) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 16));
+    if (!desdeMapa) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 16), { animate: false }); // con animación, la ficha se acomoda sobre la vista vieja y queda cortada
     if (!desdeMapa && angosto.matches) mapa.getContainer().scrollIntoView();
     mk.openPopup();
   }

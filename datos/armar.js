@@ -1,6 +1,7 @@
 // Uso: node armar.js  (junta portales-AAAA-MM-DD.json + geo-cache.json y escribe ../index.html)
 const fs = require('fs');
 const path = require('path');
+const { cerrar } = require('./clave.js');
 
 const DIR = __dirname;
 const FECHA = '2026-12-25';
@@ -96,7 +97,9 @@ const html = fs.readFileSync(path.join(DIR, 'plantilla.html'), 'utf8')
   .replace('/*FUERA*/[]', () => js(registro))
   .replace('/*PLAZA*/{}', () => js(PLAZA))
   .replace(/__FECHA__/g, `${+d} de ${MESES[m - 1]} de ${a}`);
-fs.writeFileSync(path.join(DIR, '..', 'index.html'), html);
+fs.writeFileSync(path.join(DIR, '..', 'index.html'), cerrar(html));
+// Copia abierta para probar en esta máquina; .gitignore la deja afuera del repo
+fs.writeFileSync(path.join(DIR, '..', 'sin-clave.html'), html);
 
 const unicos = disponibles.filter(f => !f.duplicadoDe);
 const cuenta = t => unicos.filter(f => f.tipo === t).length;

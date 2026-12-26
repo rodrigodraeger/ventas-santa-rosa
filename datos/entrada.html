@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ventas Santa Rosa y Toay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --fondo: #F2F4F7;      /* gris frío */
+    --papel: #FFFFFF;
+    --tinta: #16202E;      /* casi negro azulado */
+    --tenue: #46505F;      /* texto secundario */
+    --azul: #0B4F9C;       /* azul cartel de calle */
+    --linea: #C9D0DA;
+    --radio: 6px;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { display: flex; flex-direction: column; background: var(--fondo); color: var(--tinta); font: 15px/1.4 'Atkinson Hyperlegible', sans-serif; }
+  .barra { padding: 12px 16px; background: var(--azul); color: #fff; }
+  .barra h1 { margin: 0; font-size: 20px; }
+  form { flex: 1; width: 100%; max-width: 420px; padding: 16px; background: var(--papel); border-right: 1px solid var(--linea); }
+  label { display: block; margin-bottom: 6px; font-weight: 700; }
+  .renglon { display: flex; gap: 8px; }
+  input, button { min-height: 44px; border-radius: var(--radio); font: inherit; font-size: 16px; }
+  input { flex: 1; min-width: 0; padding: 0 10px; border: 1px solid var(--tenue); background: var(--papel); color: var(--tinta); }
+  button { padding: 0 16px; border: 0; background: var(--azul); color: #fff; font-weight: 700; cursor: pointer; }
+  button:disabled { cursor: wait; }
+  :focus-visible { outline: 3px solid var(--tinta); outline-offset: 1px; }
+  @media (max-width: 800px) {
+    form { max-width: none; border-right: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="barra"><h1>Casas, departamentos y terrenos en venta en Santa Rosa y Toay</h1></header>
+<form>
+  <label for="clave">Contraseña</label>
+  <div class="renglon">
+    <input type="password" id="clave" autocomplete="current-password" required autofocus>
+    <button>Ver el mapa</button>
+  </div>
+  <p id="aviso" role="alert"></p>
+</form>
+<script>
+(() => {
+  const sobre = /*SOBRE*/{};
+  const form = document.querySelector('form'), clave = document.getElementById('clave'), aviso = document.getElementById('aviso');
+  const boton = form.querySelector('button');
+  const bytes = t => Uint8Array.from(atob(t), c => c.charCodeAt(0));
+  const abrirAes = (llave, { iv, datos }) => crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(iv) }, llave, bytes(datos));
+
+  async function abrir(privada) {
+    const rsa = await crypto.subtle.importKey('pkcs8', privada, { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['decrypt']);
+    const llave = await crypto.subtle.importKey('raw', await crypto.subtle.decrypt('RSA-OAEP', rsa, bytes(sobre.llave)), 'AES-GCM', false, ['decrypt']);
+    const pagina = new Blob([await abrirAes(llave, sobre.pagina)]).stream().pipeThrough(new DecompressionStream('gzip'));
+    const html = await new Response(pagina).text();
+    document.open();
+    document.write(html);
+    document.close();
+  }
+
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    boton.disabled = true;
+    aviso.textContent = '';
+    const texto = await crypto.subtle.importKey('raw', new TextEncoder().encode(clave.value.trim()), 'PBKDF2', false, ['deriveKey']);
+    const llave = await crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: bytes(sobre.sal), iterations: sobre.vueltas }, texto, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+    const privada = await abrirAes(llave, sobre.privada).catch(() => null);
+    if (privada) {
+      sessionStorage.setItem('mapas', btoa(String.fromCharCode(...new Uint8Array(privada))));
+      return abrir(privada);
+    }
+    aviso.textContent = 'Contraseña incorrecta. Las mayúsculas cuentan.';
+    boton.disabled = false;
+    clave.select();
+  });
+
+  // Hasta cerrar la pestaña no se vuelve a pedir: vale para los dos mapas y para cuando el teléfono recarga la página
+  const guardada = sessionStorage.getItem('mapas');
+  if (!self.DecompressionStream) aviso.textContent = 'Este navegador es muy viejo para abrir el mapa.';
+  else if (guardada) {
+    form.hidden = true;
+    abrir(bytes(guardada)).catch(() => { sessionStorage.removeItem('mapas'); form.hidden = false; });
+  }
+})();
+</script>
+</body>
+</html>

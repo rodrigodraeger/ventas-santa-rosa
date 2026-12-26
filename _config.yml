@@ -1,0 +1,2 @@
+# GitHub Pages publica la página; los datos y las instrucciones no se sirven en la web
+exclude: [datos, CLAUDE.md]
